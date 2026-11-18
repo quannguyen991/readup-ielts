@@ -22,7 +22,8 @@ import { useTopicStudyStore } from '@/store/useTopicStudyStore';
 import { deckLook } from '@/components/vocab/deck-style';
 import { deckProgress, studiedPct } from '@/services/vocab/deck-library';
 import { currentStep, stepSummary } from '@/services/vocab/level-path';
-import { dueLemmasToday, studiedLemmas } from '@/services/vocab/topic-fsrs';
+import { dueBySlugToday, studiedLemmas } from '@/services/vocab/topic-fsrs';
+import { dueWordPool } from '@/services/vocab/due-pool';
 import { groupByStatus, type DeckStatus } from '@/services/vocab/deck-status';
 import { ProgressRing } from '@/components/vocab/DeckCard';
 import { chapterPracticeReady, satQuizLesson } from '@/services/vocab/sat-quiz';
@@ -226,15 +227,19 @@ export default function VocabTopicScreen() {
     [entries],
   );
 
-  // Nút "Trộn thẻ để ôn": gom MỌI từ đến hạn ôn của mọi unit rồi xáo chung; hết từ đến hạn thì xáo cả bộ.
-  // useMemo để danh sách đứng yên giữa các lần vẽ (thẻ không bị xáo lại mỗi lần).
+  // "Trộn thẻ để ôn" (?shuffle=1): gom MỌI từ đến hạn hôm nay của MỌI bộ (cùng nguồn với con số
+  // "N từ đến hạn" ở trang chủ) thành một danh sách phẳng, rồi xáo đều cả đống — không theo bộ, không theo unit.
+  // Nếu không có từ nào đến hạn thì xáo cả sổ từ.
+  // Chụp một lần lúc mở màn: chấm thẻ làm từ hết hạn ra khỏi danh sách, nếu không thì cả bộ xáo lại giữa chừng.
   const flashWords = useMemo(() => {
     const all = topic?.words ?? [];
     if (shuffle !== '1') return all;
-    const due = dueLemmasToday({ entries, cards }, new Date());
-    const dueWords = all.filter((w) => due.has(w.word.trim().toLowerCase()));
-    return dueWords.length > 0 ? dueWords : all;
-  }, [topic, shuffle, entries, cards]);
+    const dueByDeck = dueBySlugToday({ entries, cards }, new Date());
+    const pool = dueWordPool(dueByDeck, all, (deckSlug) => getStaticDeck(splitLevelSlug(deckSlug).base)?.words ?? [], NOTEBOOK_SLUG);
+    return pool.length > 0 ? pool : all;
+    // Cố ý không đưa entries/cards/topic vào mảng phụ thuộc: xem ghi chú "chụp một lần" ở trên.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [slug, shuffle, !!topic]);
 
   // Bộ có nhiều mức mà chưa chọn: hiện bước chọn cấp độ trước khi vào bài.
   if (typeof slug === 'string' && splitLevelSlug(slug).level === null) {
