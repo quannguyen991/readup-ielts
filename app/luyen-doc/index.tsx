@@ -1,14 +1,15 @@
 import React, { useMemo } from 'react';
-import { Image, Pressable, Text, View } from 'react-native';
+import { Image, Pressable, Text, View, useWindowDimensions } from 'react-native';
 import { router } from 'expo-router';
 
-import { HeroStat, LightHero } from '@/components/layout/LightHero';
+import { DailyPlanStage } from '@/components/today/DailyPlanStage';
 import { Screen } from '@/components/layout/Screen';
 import { ActionCard, BookCover, EmptyNote, Pill, Section, SourceNote } from '@/components/luyen-doc/LuyenDocParts';
-import { Button } from '@/components/ui';
 import { HScroll } from '@/components/ui/HScroll';
 import { LazyMount } from '@/components/ui/LazyMount';
 import { AUDIO_PROGRAMS } from '@/data/audio-library';
+import { getDrillSets } from '@/data/drill-sets';
+import { IELTS_QUESTION_TYPES } from '@/data/ielts-question-types';
 import {
   LIBRIVOX_BOOKS,
   LIBRIVOX_NGUON,
@@ -30,49 +31,53 @@ import { useL } from '@/i18n/useL';
 
 const go = (href: string) => router.push(href as never);
 
-/** Trang tổng hợp Luyện đọc: tin mới nhất, video VOA, sách nói và các luyện tập có sẵn. */
+/** Số bộ luyện Reading tự làm, cộng qua mọi dạng câu Reading. */
+const READING_SETS = IELTS_QUESTION_TYPES.filter((t) => t.skill === 'reading').reduce((n, t) => n + getDrillSets(t.id).length, 0);
+
+/** Trang tổng hợp Luyện đọc: lộ trình hôm nay (dịch báo hoặc luyện Reading), rồi tin, video, sách nói. */
 export default function LuyenDocScreen() {
   const { L } = useL();
+  const { width } = useWindowDimensions();
+  const wide = width >= 768;
   const today = vnTodayIso();
   const latest = useMemo(() => groupNewsByDay(NEWS, today)[0], [today]);
   const latestItems = (latest?.items ?? []).slice(0, 10);
 
   return (
     <Screen>
-      <LightHero
-        badge={L('LUYỆN ĐỌC', 'READING PRACTICE')}
-        art="listening"
-        line1={L('Đọc và nghe tiếng Anh mỗi ngày', 'Read and listen to English every day')}
-        line2={L('tin tức · video · sách nói', 'news · video · audiobooks')}
-        subtitle={L('Tin tiếng Anh theo ngày, có ghi nguồn rõ ràng.', 'Daily English news, with clear sources.')}
-        footer={
-          <>
-            <HeroStat value={String(NEWS.length)} label={L('tin', 'news')} />
-            <HeroStat value={String(VOA_VIDEOS.length)} label={L('video', 'videos')} />
-            <HeroStat value={String(LIBRIVOX_BOOKS.length)} label={L('sách nói', 'audiobooks')} />
-          </>
-        }
-      >
-        <View className="w-full flex-row flex-wrap gap-2.5">
-          <View className="min-w-[200px] flex-1">
-            <Button
-              label={L('Đọc tin hôm nay', "Read today's news")}
-              variant="brand"
-              size="lg"
-              iconRight="arrow-right"
-              onPress={() => go('/luyen-doc/tin')}
-            />
-          </View>
-          <View className="min-w-[200px] flex-1">
-            <Button
-              label={L('Nghe sách nói', 'Listen to audiobooks')}
-              variant="brandOutline"
-              size="lg"
-              onPress={() => go('/luyen-doc/sach-noi')}
-            />
-          </View>
-        </View>
-      </LightHero>
+      {/* Lộ trình luyện đọc hôm nay, cùng kiểu với trang Hôm nay: hai việc để chọn, mỗi việc một nút vào. */}
+      <DailyPlanStage
+        wide={wide}
+        art="lo-trinh"
+        dateLabel={today}
+        headline={L('Luyện đọc hôm nay', 'Reading practice today')}
+        chips={[
+          { label: L(`${NEWS.length} tin`, `${NEWS.length} news`), icon: 'calendar' },
+          { label: L(`${READING_SETS} bộ Reading`, `${READING_SETS} Reading sets`), icon: 'flame' },
+        ]}
+        tasks={[
+          {
+            id: 'dich-bao',
+            tag: L('Dịch báo', 'Translate news'),
+            tagColor: '#6A4BD9',
+            title: L('Dịch báo song ngữ', 'Bilingual news translation'),
+            why: L('Đọc từng đoạn báo và đối chiếu với bản dịch.', 'Read each paragraph and compare it with the translation.'),
+            minutes: 20,
+            href: '/bilingual',
+            done: false,
+          },
+          {
+            id: 'luyen-reading',
+            tag: 'Reading',
+            tagColor: '#D9503E',
+            title: L('Luyện Reading theo dạng câu', 'Reading practice by question type'),
+            why: L(`${READING_SETS} bộ · 11 dạng câu hỏi, có giải thích.`, `${READING_SETS} sets · 11 question types, with explanations.`),
+            minutes: 25,
+            href: '/ielts/skills',
+            done: false,
+          },
+        ]}
+      />
 
       <Section
         title={L('Tin mới nhất', 'Latest news')}

@@ -28,6 +28,8 @@ import { bi, useL } from '@/i18n/useL';
 
 import { DeckActionCard, DeckCard } from './DeckCard';
 import { SourceCard } from './SourceCard';
+import { CamVocabGrid } from './CamVocabCover';
+import { CAM_VOCAB_ALL_BOOKS } from '@/data/cambridge-vocab';
 import { UnitTile } from './UnitTile';
 import { BookBanner, BookGroupHead, CoverShelf } from './BookShelf';
 import { BOOK_NAMES, SOURCE_BOOKS, bookIdOfDeck, hasOwnCover } from '@/data/book-covers';
@@ -43,7 +45,7 @@ import { deckLook, type DeckLook, type DeckSource } from './deck-style';
  * muốn học tiếp bộ hôm qua, không muốn dò lại trong 80 bộ.
  */
 
-export type LibraryFilter = 'all' | 'learning' | DeckSource;
+export type LibraryFilter = 'all' | 'learning' | 'cambridge' | DeckSource;
 
 type LibDeck = {
   slug: string;
@@ -73,6 +75,7 @@ const FILTERS: { key: LibraryFilter; label: string; labelEn: string; icon: IconN
   { key: 'mine', label: 'Của bạn', labelEn: 'Yours', icon: 'bookmark' },
   { key: 'oxford', label: 'Oxford 3000', labelEn: 'Oxford 3000', icon: 'book' },
   { key: 'ielts', label: 'Chủ đề IELTS', labelEn: 'IELTS topics', icon: 'book' },
+  { key: 'cambridge', label: 'Cambridge IELTS 9–21', labelEn: 'Cambridge IELTS 9–21', icon: 'book' },
   { key: 'globalSuccess', label: 'Global Success 10–12', labelEn: 'Global Success 10–12', icon: 'letters' },
   { key: 'vfi', label: 'Vocabulary for IELTS', labelEn: 'Vocabulary for IELTS', icon: 'letters' },
   { key: 'vfia', label: 'Vocabulary for IELTS Advanced', labelEn: 'Vocabulary for IELTS Advanced', icon: 'letters' },
@@ -286,7 +289,7 @@ export function DeckLibrary({ initialFilter = 'all' }: { initialFilter?: Library
   const prog = (d: LibDeck) => progress.get(d.slug)!;
 
   const learning = useMemo(() => byRecent(decks.filter((d) => isInProgress(progress.get(d.slug)!)), (d) => progress.get(d.slug)!.lastAt), [decks, progress]);
-  const count = (f: LibraryFilter) => (f === 'all' ? decks.length : f === 'learning' ? learning.length : f === 'books' ? ENGLISH_BOOKS.length : decks.filter((d) => d.look.source === f && !d.isBookTopic).length);
+  const count = (f: LibraryFilter) => (f === 'all' ? decks.length : f === 'learning' ? learning.length : f === 'books' ? ENGLISH_BOOKS.length : f === 'cambridge' ? CAM_VOCAB_ALL_BOOKS.length : decks.filter((d) => d.look.source === f && !d.isBookTopic).length);
 
   const needle = fold(query);
   const inSource = !needle && SOURCES.some((f) => f.key === filter);
@@ -622,7 +625,19 @@ export function DeckLibrary({ initialFilter = 'all' }: { initialFilter?: Library
                   {sourceBody(s)}
                 </View>
               ))}
+              <View className="mt-7">
+                <SectionHeader title={L('Cambridge IELTS 9–21', 'Cambridge IELTS 9–21')} subtitle={L(`${CAM_VOCAB_ALL_BOOKS.length} sách · từ vựng theo từng bài đọc`, `${CAM_VOCAB_ALL_BOOKS.length} books · vocabulary by reading passage`)} icon="book" />
+                <CamVocabGrid limit={4} />
+                <Pressable accessibilityRole="button" onPress={() => pick('cambridge')} className="mt-4 self-center rounded-pill px-4 py-2" style={{ backgroundColor: '#FFFFFF', borderWidth: 1, borderColor: '#F3F0FB' }}>
+                  <Text className="font-strong text-label" style={{ color: color.primary }}>{L(`Xem cả ${CAM_VOCAB_ALL_BOOKS.length} sách →`, `See all ${CAM_VOCAB_ALL_BOOKS.length} books →`)}</Text>
+                </Pressable>
+              </View>
             </>
+          ) : filter === 'cambridge' ? (
+            <View className="mt-5">
+              <SectionHeader title={L('Cambridge IELTS 9–21', 'Cambridge IELTS 9–21')} subtitle={L(`${CAM_VOCAB_ALL_BOOKS.length} sách · từ vựng theo từng bài đọc`, `${CAM_VOCAB_ALL_BOOKS.length} books · vocabulary by reading passage`)} icon="book" />
+              <CamVocabGrid />
+            </View>
           ) : filter === 'learning' ? (
             <View className="mt-5">
               <SectionHeader title={L('Bộ từ đang học', 'Decks in progress')} subtitle={L('Học gần nhất đứng đầu', 'Most recent first')} icon="flame" iconTone="warning" />

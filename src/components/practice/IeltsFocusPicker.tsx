@@ -3,7 +3,6 @@ import { View, useWindowDimensions } from 'react-native';
 import { router } from 'expo-router';
 
 import { Grid } from '@/components/layout/Grid';
-import { NeonSectionBar } from '@/components/neon/Neon';
 import type { NeonIconId } from '@/components/neon/neon-art';
 import { NEON_PALETTES, NeonTile } from '@/components/neon/NeonTile';
 import { OverviewHero } from '@/components/neon/OverviewHero';
@@ -19,7 +18,7 @@ const SKILL_NAME: Record<IeltsSkill, { vi: string; en: string }> = {
   other: { vi: 'Khác', en: 'Other' },
 };
 
-/** Icon pixel neon của từng nhóm kỹ năng (dùng cho viên số liệu và tiêu đề mục). */
+/** Icon pixel neon của từng nhóm kỹ năng (dùng cho viên số liệu ở đầu trang). */
 const SKILL_ICON: Record<IeltsSkill, NeonIconId> = {
   reading: 'book',
   listening: 'speaker',
@@ -46,18 +45,13 @@ const ITEM_ICON: Record<string, NeonIconId> = {
   'hsa-english': 'crown',
 };
 
-/** Tông màu theo nhóm: mỗi nhóm một họ màu, thẻ trong nhóm xoay vòng cho khác nhau. */
-const SKILL_TONES: Record<IeltsSkill, string[]> = {
-  reading: ['sunset', 'gold', 'berry', 'grape', 'sunset'],
-  listening: ['ocean', 'lime', 'ocean', 'grape'],
-  writing: ['grape', 'berry'],
-  speaking: ['berry', 'sunset', 'ocean'],
-  other: ['lime', 'gold', 'ocean', 'grape'],
-};
+/** Bảng màu xoay vòng cho các thẻ, cùng họ với trang SAT. */
+const TONES = ['sunset', 'ocean', 'berry', 'lime', 'gold', 'grape'] as const;
 
 /**
- * Trang tổng quan IELTS theo kiểu game neon: đầu trang trời hoàng hôn + chữ IELTS nhiều màu, mỗi kỹ năng một mục
- * với thẻ nổi bật rộng cả hàng và các thẻ nhỏ hai cột, mỗi thẻ một tông màu và một icon pixel 3D.
+ * Trang tổng quan IELTS, bố cục như trang SAT: đầu trang hero và một lưới thẻ gọn,
+ * mỗi thẻ một tông màu, một icon pixel và nhãn kỹ năng. Không còn mục kỹ năng có
+ * thanh tiêu đề và thẻ nổi bật rộng cả hàng.
  */
 export function IeltsFocusPicker() {
   const { L, locale } = useL();
@@ -82,48 +76,23 @@ export function IeltsFocusPicker() {
         secondary={{ label: L('Theo dạng bài', 'By type'), onPress: () => router.push('/ielts/skills' as never) }}
       />
 
-      {IELTS_SKILL_ORDER.map((skill) => {
-        const list = items.filter((i) => IELTS_SKILL_OF[i.key] === skill);
-        if (list.length === 0) return null;
-        const tones = SKILL_TONES[skill];
-        const [featured, ...rest] = list;
-        return (
-          <View key={skill} style={{ gap: 14 }}>
-            <NeonSectionBar title={SKILL_NAME[skill][locale]} count={list.length} icon={SKILL_ICON[skill]} />
-
-            {featured ? (
-              <NeonTile
-                featured
-                title={navLabel(featured, locale)}
-                chip={SKILL_NAME[skill][locale].toUpperCase()}
-                index="01"
-                cta={L('Bắt đầu', 'Start')}
-                icon={ITEM_ICON[featured.key] ?? SKILL_ICON[skill]}
-                palette={NEON_PALETTES[tones[0]!]!}
-                minHeight={wide ? 240 : 200}
-                onPress={() => router.push(featured.href as never)}
-              />
-            ) : null}
-
-            {rest.length > 0 ? (
-              <Grid columns={2} tabletColumns={2} mobileColumns={2} gap={14}>
-                {rest.map((item, index) => (
-                  <NeonTile
-                    key={item.key}
-                    title={navLabel(item, locale)}
-                    chip={SKILL_NAME[skill][locale].toUpperCase()}
-                    index={String(index + 2).padStart(2, '0')}
-                    icon={ITEM_ICON[item.key] ?? SKILL_ICON[skill]}
-                    palette={NEON_PALETTES[tones[(index + 1) % tones.length]!]!}
-                    minHeight={wide ? 190 : 205}
-                    onPress={() => router.push(item.href as never)}
-                  />
-                ))}
-              </Grid>
-            ) : null}
-          </View>
-        );
-      })}
+      <Grid columns={3} tabletColumns={2} mobileColumns={2} gap={14}>
+        {items.map((item, index) => {
+          const skill = IELTS_SKILL_OF[item.key] ?? 'other';
+          return (
+            <NeonTile
+              key={item.key}
+              title={navLabel(item, locale)}
+              chip={SKILL_NAME[skill][locale].toUpperCase()}
+              index={String(index + 1).padStart(2, '0')}
+              icon={ITEM_ICON[item.key] ?? SKILL_ICON[skill]}
+              palette={NEON_PALETTES[TONES[index % TONES.length]!]!}
+              minHeight={wide ? 220 : 215}
+              onPress={() => router.push(item.href as never)}
+            />
+          );
+        })}
+      </Grid>
     </View>
   );
 }

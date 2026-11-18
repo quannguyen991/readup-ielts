@@ -48,3 +48,17 @@ export function CamVocabShelf() {
     </Card>
   );
 }
+
+/** Lưới bìa sách Cambridge, dùng trong thư viện từ vựng như một nhóm chọn (`limit` để xem trước vài bìa ở tab Tất cả). */
+export function CamVocabGrid({ limit }: { limit?: number }) {
+  const books = limit ? CAM_VOCAB_ALL_BOOKS.slice(0, limit) : CAM_VOCAB_ALL_BOOKS;
+  return (
+    <View style={{ paddingTop: 6 }}>
+      <Grid columns={4} tabletColumns={3} mobileColumns={2} gap={26}>
+        {books.map((b) => (
+          <CamVocabCover key={b.n} n={b.n} words={camVocabBookCount(b.n)} onPress={() => router.push(`/vocabulary/cambridge/${b.n}` as never)} />
+        ))}
+      </Grid>
+    </View>
+  );
+}
