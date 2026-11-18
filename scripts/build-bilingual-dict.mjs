@@ -8,7 +8,8 @@
 //
 // Vì sao tách theo bài: xem `src/services/dictionary/rich-dictionary.ts`.
 // Từ nào trong bài mà từ điển chưa có thì in ra cuối — soạn thêm rồi chạy lại.
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
 
 const articles = JSON.parse(readFileSync('src/data/seed/bilingual/index.json', 'utf8'));
 const rich = JSON.parse(readFileSync('content/bilingual-rich-dictionary.json', 'utf8'));
@@ -31,8 +32,11 @@ const candidates = (w) => {
   return [w, t, t.replace(/'s$/, ''), t.replace(/s'$/, 's')];
 };
 
-rmSync('public/bilingual-dict', { recursive: true, force: true });
+// Chỉ xoá tệp do script này sinh ra; tệp bl-press-* thuộc bài báo (không nằm trong index.json) được giữ nguyên.
 mkdirSync('public/bilingual-dict', { recursive: true });
+for (const f of readdirSync('public/bilingual-dict')) {
+  if (!f.startsWith('bl-press-')) rmSync(join('public/bilingual-dict', f), { force: true });
+}
 
 const missing = new Set();
 let bytes = 0;

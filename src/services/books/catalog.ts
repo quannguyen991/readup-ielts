@@ -61,7 +61,7 @@ export const BOOKS: readonly Book[] = [
     exam: 'IELTS',
     title: 'Từ vựng IELTS',
     subtitle: '20 unit, mỗi ngày một unit',
-    pages: 383,
+    pages: 382,
     sizeMb: 4.9,
   },
   {
@@ -70,7 +70,7 @@ export const BOOKS: readonly Book[] = [
     exam: 'IELTS',
     title: 'IELTS Writing Task 1',
     subtitle: 'Giáo trình và lộ trình 45 ngày',
-    pages: 314,
+    pages: 313,
     sizeMb: 5.5,
   },
   {
@@ -79,7 +79,7 @@ export const BOOKS: readonly Book[] = [
     exam: 'IELTS',
     title: 'IELTS Writing Task 2',
     subtitle: 'Giáo trình và lộ trình 60 ngày',
-    pages: 261,
+    pages: 260,
     sizeMb: 4.9,
   },
   {
@@ -106,7 +106,7 @@ export const BOOKS: readonly Book[] = [
     exam: 'SAT',
     title: 'SAT Math · 30 unit',
     subtitle: 'Luyện tập có lời giải',
-    pages: 385,
+    pages: 384,
     sizeMb: 3.7,
   },
   {
@@ -133,7 +133,7 @@ export const BOOKS: readonly Book[] = [
     exam: 'Song ngữ',
     title: 'Đọc song ngữ Anh – Việt',
     subtitle: 'Bài đọc kiểu báo chí, chú giải chạy dọc trang',
-    pages: 624,
+    pages: 623,
     sizeMb: 9.7,
   },
 ];

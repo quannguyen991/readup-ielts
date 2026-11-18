@@ -12,7 +12,7 @@ export const CNN_NYT_ARTICLES: BilingualArticle[] = [
     standfirstEn: 'Across industrialized economies, plummeting birth rates are forcing policymakers to abandon growth orthodoxy in favor of demographic adaptation.',
     standfirstVi: 'Trên khắp các nền kinh tế công nghiệp phát triển, tỷ lệ sinh giảm mạnh đang buộc các nhà hoạch định chính sách từ bỏ giáo điều tăng trưởng truyền thống để thích ứng với chuyển dịch nhân khẩu.',
     wordCount: 820,
-    estMinutes: 4,
+    estMinutes: 5,
     source: {
       outlet: 'The New York Times',
       url: 'https://www.nytimes.com/interactive/2026/04/10/world/global-demographics-inversion.html',
@@ -264,7 +264,7 @@ export const CNN_NYT_ARTICLES: BilingualArticle[] = [
     standfirstEn: 'Generating terawatts of clean solar and wind energy is meaningless without long-distance infrastructure to carry electrons to urban centers.',
     standfirstVi: 'Sản xuất hàng terawatt năng lượng mặt trời và gió sạch sẽ vô nghĩa nếu thiếu cơ sở hạ tầng đường dài để truyền tải dòng điện tới các trung tâm đô thị.',
     wordCount: 810,
-    estMinutes: 4,
+    estMinutes: 5,
     source: {
       outlet: 'The New York Times',
       url: 'https://www.nytimes.com/2026/02/18/business/energy-environment/clean-energy-power-grid-transmission.html',
@@ -516,7 +516,7 @@ export const CNN_NYT_ARTICLES: BilingualArticle[] = [
     standfirstEn: 'When large language models can draft polished academic essays in seconds, universities must rebuild the foundations of intellectual assessment.',
     standfirstVi: 'Khi các mô hình ngôn ngữ lớn có thể viết những bài luận học thuật chau chuốt trong vài giây, các trường đại học buộc phải tái thiết nền móng đánh giá trí tuệ.',
     wordCount: 830,
-    estMinutes: 4,
+    estMinutes: 5,
     source: {
       outlet: 'The New York Times',
       url: 'https://www.nytimes.com/2026/01/29/education/generative-ai-universities-pedagogy.html',
@@ -642,7 +642,7 @@ export const CNN_NYT_ARTICLES: BilingualArticle[] = [
     standfirstEn: 'Deep beneath the world’s breadbaskets, prehistoric groundwater stores are being pumped dry to feed intensive industrial agriculture.',
     standfirstVi: 'Sâu dưới các vựa lúa của thế giới, các kho nước ngầm tiền sử đang bị hút cạn kiệt để phục vụ nền nông nghiệp công nghiệp thâm canh.',
     wordCount: 810,
-    estMinutes: 4,
+    estMinutes: 5,
     source: {
       outlet: 'CNN',
       url: 'https://edition.cnn.com/world/groundwater-aquifer-depletion-crisis/index.html',
@@ -768,7 +768,7 @@ export const CNN_NYT_ARTICLES: BilingualArticle[] = [
     standfirstEn: 'Deforestation and habitat fragmentation are forcing wild species into human proximity, multiplying opportunities for lethal viral spillovers.',
     standfirstVi: 'Nạn phá rừng và chia cắt sinh cảnh đang đẩy các loài hoang dã lại gần con người, nhân lên gấp bội các cơ hội tràn lan virus gây chết người.',
     wordCount: 820,
-    estMinutes: 4,
+    estMinutes: 5,
     source: {
       outlet: 'The New York Times',
       url: 'https://www.nytimes.com/2026/03/15/science/zoonotic-spillover-genomics-epidemiology.html',
@@ -1020,7 +1020,7 @@ export const CNN_NYT_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Why young couples and retirees are ditching massive mortgages to live in 30-square-meter homes.",
     "standfirstVi": "Vì sao các cặp đôi trẻ và người về hưu từ bỏ các khoản thế chấp khổng lồ để sống trong những căn nhà 30m2.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The New York Times",
       "url": "https://edition.cnn.com/investigates/2026/bl-press-nyt-tiny-house-movement",
@@ -1142,7 +1142,7 @@ export const CNN_NYT_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Modern libraries loan 3D printers, seeds, and laptops while offering free coding classes.",
     "standfirstVi": "Các thư viện hiện đại cho mượn máy in 3D, hạt giống và máy tính xách tay bên cạnh các lớp học lập trình miễn phí.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "CNN",
       "url": "https://edition.cnn.com/investigates/2026/bl-press-cnn-public-libraries-makeover",
@@ -1264,7 +1264,7 @@ export const CNN_NYT_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Transforming abandoned parking lots into organic vegetable patches lowers grocery bills and fights loneliness.",
     "standfirstVi": "Biến bãi đỗ xe bỏ hoang thành vườn rau hữu cơ giúp giảm tiền chợ và đẩy lùi nỗi cô đơn.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The New York Times",
       "url": "https://edition.cnn.com/investigates/2026/bl-press-nyt-community-gardens",
@@ -1386,7 +1386,7 @@ export const CNN_NYT_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Cities grapple with parking rules and speed caps as rented scooters multiply along downtown avenues.",
     "standfirstVi": "Các thành phố chật vật với quy định đỗ xe và giới hạn tốc độ khi xe scooter thuê nở rộ dọc các đại lộ trung tâm.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "CNN",
       "url": "https://edition.cnn.com/investigates/2026/bl-press-cnn-electric-scooters-safety",
@@ -1508,7 +1508,7 @@ export const CNN_NYT_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Pedestrianized historic districts see retail sales soar while children play safely in open plazas.",
     "standfirstVi": "Các khu phố cổ dành cho người đi bộ ghi nhận doanh số bán lẻ tăng vọt trong khi trẻ em vui chơi an toàn tại quảng trường.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The New York Times",
       "url": "https://edition.cnn.com/investigates/2026/bl-press-nyt-car-free-zones",
@@ -1630,7 +1630,7 @@ export const CNN_NYT_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Millions obsess over nightly deep-sleep scores, creating a new wave of sleep-tracker anxiety.",
     "standfirstVi": "Hàng triệu người bị ám ảnh bởi điểm số ngủ sâu mỗi đêm, tạo ra làn sóng lo âu mới về thiết bị theo dõi giấc ngủ.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "CNN",
       "url": "https://edition.cnn.com/investigates/2026/bl-press-cnn-sleep-tracking-watches",
@@ -1752,7 +1752,7 @@ export const CNN_NYT_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Retrofitted buses deliver dental check-ups, vaccines, and prenatal ultrasounds directly to farmworkers.",
     "standfirstVi": "Những chiếc xe buýt được hoán cải mang theo dịch vụ nha khoa, vắc xin và siêu âm thai trực tiếp tới người nông dân.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The New York Times",
       "url": "https://edition.cnn.com/investigates/2026/bl-press-nyt-mobile-health-vans",

@@ -3,7 +3,7 @@ import { Image, Pressable, ScrollView, Text, TextInput, View } from 'react-nativ
 import { router } from 'expo-router';
 
 import { Grid } from '@/components/layout/Grid';
-import { HeroStat, LightHero } from '@/components/layout/LightHero';
+import { NightHero } from '@/components/catalog/NightHero';
 import { Screen } from '@/components/layout/Screen';
 import { Badge, Button, Card, Icon } from '@/components/ui';
 import {
@@ -71,18 +71,16 @@ export default function VideoLibraryScreen() {
 
   return (
     <Screen>
-      <LightHero
-        badge="LISTENING VIDEO LIBRARY" art="listening"
-        line1={L('Thư viện video', 'Video library')}
-        line2={L('nghe câu thật, chép lại', 'hear real sentences, write them down')}
-        subtitle={L(`${stats.videos} video · ${stats.channels} kênh`, `${stats.videos} videos · ${stats.channels} channels`)}
-        footer={
-          <>
-            <HeroStat value={String(stats.videos)} label="video" />
-            <HeroStat value={String(stats.channels)} label={L('kênh', 'channels')} />
-            <HeroStat value={String(prepared.length)} label={L('sẵn sàng học', 'ready')} />
-          </>
-        }
+      <NightHero
+        title={L('Thư viện video', 'Video library')}
+        sub={L('Nghe câu thật, chép lại.', 'Hear real sentences, write them down.')}
+        scene="today"
+        compact
+        pills={[
+          { icon: 'speaker', label: L(`${stats.videos} video`, `${stats.videos} videos`) },
+          { icon: 'book', label: L(`${stats.channels} kênh`, `${stats.channels} channels`) },
+          { icon: 'check', label: L(`${prepared.length} sẵn sàng học`, `${prepared.length} ready`) },
+        ]}
       />
 
       {prepared.length > 0 ? (

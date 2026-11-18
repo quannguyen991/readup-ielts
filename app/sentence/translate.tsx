@@ -194,10 +194,9 @@ function LibraryView({ onRandom }: { onRandom: () => void }) {
       backHref="/sentence"
       backLabel={L('Quay lại Luyện câu', 'Back to Sentence practice')}
       variant="full"
+      hideHeading
       title={L('Dịch câu', 'Translation')}
-      subtitle="Vietnamese → English"
-      icon="languages"
-      tone="paper"
+      tone="night"
       right={
         <Button
           variant="brandOutline"
@@ -378,7 +377,7 @@ function RunningView({
       title={L('Dịch câu', 'Translation')}
       subtitle="Vietnamese → English"
       icon="languages"
-      tone="paper"
+      tone="night"
       right={
         <View className="rounded-pill border border-brand-soft bg-white px-3.5 py-1.5">
           <Text className="font-strong text-label text-paper-body">
@@ -622,7 +621,7 @@ function SummaryView({
       title={L('Xong buổi luyện', 'Session complete')}
       subtitle="Translation practice"
       icon="languages"
-      tone="paper"
+      tone="night"
     >
       <PaperCard className="items-center py-7">
         <Text className="font-heavy text-hero text-paper-ink">

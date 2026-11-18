@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { Modal, Pressable, ScrollView, Text, View, useWindowDimensions } from 'react-native';
 import { router } from 'expo-router';
 
+import { NightHero } from '@/components/catalog/NightHero';
 import { Grid } from '@/components/layout/Grid';
 import { Screen } from '@/components/layout/Screen';
 import { Appear } from '@/components/motion/Motion';
@@ -24,6 +25,16 @@ const TONE = {
 } as const;
 
 type Tone = keyof typeof TONE;
+
+/** Màu nhấn trên nền đêm, cùng họ neon với hero "Speaking". */
+const ACCENT = {
+  violet: '#B49CFF',
+  coral: '#FF8A7A',
+  amber: '#F5D878',
+  mint: '#6EE7A8',
+  sky: '#7DB8FF',
+  pink: '#FF86C8',
+} as const;
 
 export default function SpeakingLobby() {
   const { L } = useL();
@@ -88,7 +99,7 @@ export default function SpeakingLobby() {
     },
     {
       icon: 'book',
-      tone: 'violet',
+      tone: 'amber',
       title: L('Bài mẫu tham chiếu', 'Reference samples'),
       sub: L('Part 1–3 · đồng nghĩa, paraphrase', 'Parts 1–3 · synonyms, paraphrases'),
       onPress: () => router.push('/speaking/mau' as never),
@@ -118,21 +129,19 @@ export default function SpeakingLobby() {
 
   return (
     <Screen>
-      <Text className="font-heavy text-pageTitle text-ink">Speaking</Text>
-
-      {/* Chỉ số: ba ô số gọn */}
-      <View className="mb-6 mt-4 flex-row gap-3">
-        {[
-          { value: weekSessions, label: L('Tuần này', 'This week') },
-          { value: avgBand, label: L('Band TB', 'Avg band') },
-          { value: streak, label: L('Ngày liên tiếp', 'Day streak') },
-        ].map((stat) => (
-          <View key={stat.label} className="flex-1 items-center rounded-2xl border border-border bg-surface py-4">
-            <Text className="font-heavy text-sectionTitle text-ink">{stat.value}</Text>
-            <Text className="mt-0.5 font-sans text-label text-muted">{stat.label}</Text>
-          </View>
-        ))}
-      </View>
+      <NightHero
+        title="Speaking"
+        sub={L('Luyện nói theo từng phần của bài thi IELTS Speaking.', 'Practise each part of the IELTS Speaking test.')}
+        scene="today"
+        compact
+        pills={[
+          { icon: 'speaker', label: L(`${weekSessions} buổi tuần này`, `${weekSessions} sessions this week`) },
+          { icon: 'star4', label: L(`Band TB ${avgBand}`, `Avg band ${avgBand}`) },
+          { icon: 'flame', label: L(`${streak} ngày liên tiếp`, `${streak}-day streak`) },
+        ]}
+      />
+      <View className="mb-6" />
+      <Text className="mb-3 font-strong text-label text-muted">{L('Chọn cách luyện', 'Pick a way to practise')}</Text>
 
       <Grid columns={3} tabletColumns={2} mobileColumns={1} gap={12}>
         {cards.map((card, index) => (
@@ -281,19 +290,29 @@ export default function SpeakingLobby() {
   );
 }
 
-/** Thẻ lối vào: một kiểu duy nhất cho mọi tính năng Speaking. */
+/** Thẻ lối vào: nền đêm, viền và ô icon mang màu nhấn riêng của từng tính năng. */
 function ActionCard({ icon, tone, title, sub, onPress }: { icon: IconName; tone: Tone; title: string; sub: string; onPress: () => void }) {
-  const t = TONE[tone];
+  const a = ACCENT[tone];
   return (
-    <Pressable accessibilityRole="button" onPress={onPress} className="flex-row items-center gap-4 rounded-2xl border border-border bg-surface p-4">
-      <View className="h-12 w-12 items-center justify-center rounded-2xl" style={{ backgroundColor: t.bg }}>
-        <Icon name={icon} size={22} color={t.fg} />
+    <Pressable
+      accessibilityRole="button"
+      onPress={onPress}
+      className="flex-row items-center gap-4 rounded-3xl px-4 py-4"
+      style={{ backgroundColor: '#241E4A', borderWidth: 1, borderColor: `${a}59` }}
+    >
+      <View
+        className="h-14 w-14 items-center justify-center rounded-2xl"
+        style={{ backgroundColor: `${a}2E`, borderWidth: 1, borderColor: `${a}80` }}
+      >
+        <Icon name={icon} size={24} color={a} />
       </View>
       <View className="flex-1">
-        <Text className="font-heavy text-cardTitle text-ink">{title}</Text>
-        <Text className="mt-0.5 font-sans text-label text-muted">{sub}</Text>
+        <Text className="font-heavy text-cardTitle" style={{ color: '#FFFFFF' }}>{title}</Text>
+        <Text className="mt-1 font-sans text-label" style={{ color: '#B9B1E3' }}>{sub}</Text>
       </View>
-      <Icon name="arrow-right" size={18} color={t.fg} strokeWidth={2.2} />
+      <View className="h-9 w-9 items-center justify-center rounded-full" style={{ backgroundColor: a }}>
+        <Icon name="arrow-right" size={18} color="#1B1538" strokeWidth={2.4} />
+      </View>
     </Pressable>
   );
 }

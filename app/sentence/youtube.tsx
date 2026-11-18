@@ -217,7 +217,7 @@ function PickView({
       title={L('Chép chính tả theo video', 'Video dictation')}
       subtitle="YouTube dictation"
       icon="play"
-      tone="paper"
+      tone="night"
       paperGrid={false}
     >
       {/*
@@ -490,7 +490,7 @@ function PracticeView({
       title={L('Chép chính tả theo video', 'Video dictation')}
       subtitle="YouTube dictation"
       icon="play"
-      tone="paper"
+      tone="night"
       paperGrid={false}
       right={
         <View className="flex-row items-center gap-2">
@@ -794,7 +794,7 @@ function PracticePrepView({
   };
 
   return (
-    <TaskShell backHref="/sentence/videos" backLabel={L('Quay lại thư viện video', 'Back to Video library')} title={L('Luyện nghe theo video', 'Video listening')} subtitle="Listening workspace" icon="play" tone="paper" paperGrid={false}>
+    <TaskShell backHref="/sentence/videos" backLabel={L('Quay lại thư viện video', 'Back to Video library')} title={L('Luyện nghe theo video', 'Video listening')} subtitle="Listening workspace" icon="play" tone="night" paperGrid={false}>
       <View className="gap-4 rounded-panel bg-paper-canvas p-3 lg:flex-row">
         <View className="lg:w-[46%]">
           <View className="overflow-hidden rounded-card border border-brand-soft bg-paper-canvas">

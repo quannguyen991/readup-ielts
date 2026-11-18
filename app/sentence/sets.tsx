@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { View } from 'react-native';
 
 import { Screen } from '@/components/layout/Screen';
-import { HeroStat, LightHero } from '@/components/layout/LightHero';
+import { NightHero } from '@/components/catalog/NightHero';
 import { DictationLibrary } from '@/components/sentence/DictationLibrary';
 import { TranslationLibrary } from '@/components/sentence/TranslationLibrary';
 import { CrossFade } from '@/components/motion/Motion';
@@ -35,19 +35,18 @@ export default function SentenceSetsScreen() {
 
   return (
     <Screen>
-      <LightHero
-        badge="SENTENCE PRACTICE LIBRARY" art="listening"
-        line1={L('Thư viện bộ đề', 'Practice sets')}
-        line2={L('luyện câu theo chủ đề', 'sentence practice by topic')}
-        subtitle={L('Bài có chủ đề, các câu trong một bài nối tiếp nhau. Chọn bài thay vì bốc câu ngẫu nhiên.', 'Each set has a topic and its sentences follow on from each other. Pick a set instead of random sentences.')}
-        footer={
-          <>
-            <HeroStat value={String(dictationSetStats().sets)} label={L('bài chép chính tả', 'dictation sets')} />
-            <HeroStat value={String(translationSetStats().sets)} label={L('bài dịch câu', 'translation sets')} />
-            <HeroStat value={String(DICTATION_SENTENCES.length + TRANSLATION_SENTENCES.length)} label={L('câu lẻ', 'single sentences')} />
-          </>
-        }
-      >
+      <NightHero
+        title={L('Thư viện bộ đề', 'Practice sets')}
+        sub={L('Bài có chủ đề, các câu trong một bài nối tiếp nhau. Chọn bài thay vì bốc câu ngẫu nhiên.', 'Each set has a topic and its sentences follow on from each other. Pick a set instead of random sentences.')}
+        scene="today"
+        compact
+        pills={[
+          { icon: 'note', label: L(`${dictationSetStats().sets} bài chép chính tả`, `${dictationSetStats().sets} dictation sets`) },
+          { icon: 'book', label: L(`${translationSetStats().sets} bài dịch câu`, `${translationSetStats().sets} translation sets`) },
+          { icon: 'speaker', label: L(`${DICTATION_SENTENCES.length + TRANSLATION_SENTENCES.length} câu lẻ`, `${DICTATION_SENTENCES.length + TRANSLATION_SENTENCES.length} single sentences`) },
+        ]}
+      />
+      <View className="mt-4 flex-row flex-wrap gap-2">
         {TABS.map((t) => (
           <Button
             key={t.key}
@@ -57,7 +56,7 @@ export default function SentenceSetsScreen() {
             onPress={() => setTab(t.key)}
           />
         ))}
-      </LightHero>
+      </View>
 
       <View className="mt-5">
         <CrossFade swapKey={tab}>

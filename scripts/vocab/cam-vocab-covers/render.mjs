@@ -1,5 +1,5 @@
-// Xuất bìa bộ từ Cambridge 10–21 thành ảnh webp (2x) vào public/books/cam-vocab/cam-N.webp.
-// Chạy: node scripts/vocab/cam-vocab-covers/render.mjs [n ...]   (không có n = cả 12 bộ)
+// Xuất bìa bộ từ Cambridge 9–21 thành ảnh webp (2x) vào public/books/cam-vocab/cam-N.webp.
+// Chạy: node scripts/vocab/cam-vocab-covers/render.mjs [n ...]   (không có n = cả 13 bộ)
 import { chromium } from 'file:///D:/Claude/fb-group-poster/node_modules/playwright-core/index.mjs';
 import sharp from 'sharp';
 import { mkdirSync } from 'node:fs';
@@ -12,7 +12,7 @@ const outDir = resolve(root, 'public/books/cam-vocab');
 mkdirSync(outDir, { recursive: true });
 
 const only = process.argv.slice(2).map(Number).filter(Boolean);
-const books = only.length ? only : [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21];
+const books = only.length ? only : [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21];
 
 const browser = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
 const page = await browser.newPage({ viewport: { width: 300, height: 380 }, deviceScaleFactor: 2 });

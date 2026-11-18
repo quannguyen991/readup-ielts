@@ -13,11 +13,18 @@ test('kho đề nạp được và không rỗng', () => {
   assert.ok(WRITING_PROMPTS.length >= 3);
 });
 
-test('mọi đề Task 1 đều có chartData hợp lệ', () => {
+test('mọi đề Task 1 đều có chartData hợp lệ, hoặc hình nguồn khi không vẽ lại được', () => {
   const task1 = WRITING_PROMPTS.filter((p) => p.task === 'ielts_task1');
   assert.ok(task1.length > 0, 'kho đề phải có ít nhất một đề Task 1');
   for (const p of task1) {
-    assert.ok(p.chartData, `${p.id} thiếu chartData`);
+    if (p.chartData === null) {
+      // Số liệu xấp xỉ, bản đồ, sơ đồ không vẽ lại được: màn luyện hiện hình nguồn (Task1SourceFigure).
+      assert.ok(p.sourceCharts?.length, `${p.id} không có chartData lẫn hình nguồn`);
+      for (const c of p.sourceCharts ?? []) {
+        assert.ok((c.dataTables?.length ?? 0) > 0 || c.assetUrl, `${p.id}: biểu đồ "${c.title}" không có ảnh lẫn bảng số liệu`);
+      }
+      continue;
+    }
     const r = validateChartData(p.chartData);
     assert.equal(r.ok, true, `${p.id}: ${r.ok === false ? r.reason : ''}`);
   }

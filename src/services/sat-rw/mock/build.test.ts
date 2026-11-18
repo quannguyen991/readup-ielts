@@ -16,6 +16,9 @@ import { difficultyOf, difficultyScore } from './difficulty';
 import { estimateRwScore, totalSatScore } from './scoring';
 import type { MockDomain } from './item';
 
+// Nguồn từ vựng quét toàn văn bài đọc từ đĩa: trên Node phải đọc đồng bộ (như vocab/generate.test.ts).
+process.env.BAND9_SYNC_READ = '1';
+
 const POOL = rwPool();
 
 /* --------------------------------------------------------------- kho câu */

@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Platform, Pressable, ScrollView, Text, View } from 'react-native';
 
 import { Screen } from '@/components/layout/Screen';
-import { LightHero } from '@/components/layout/LightHero';
+import { NightHero } from '@/components/catalog/NightHero';
 import { Card, Icon } from '@/components/ui';
 import { themedHex } from '@/theme/palette-state';
 import { color } from '@/theme/tokens';
@@ -75,14 +75,14 @@ export default function NewsAudioScreen() {
 
   return (
     <Screen>
-      <LightHero
-        badge="BÁO NÓI" art="listening"
-        line1={L('Báo nói', 'Spoken news')}
-        line2={L('AI đọc, bạn nghe theo từng đoạn', 'AI reads, you follow paragraph by paragraph')}
-        subtitle={L(
-          'Bài báo tiếng Anh từ VOA Learning English (phạm vi công cộng), được đọc thành tiếng. Bấm một đoạn để nghe từ đó.',
-          'English articles from VOA Learning English (public domain), read aloud. Tap a paragraph to start from there.',
+      <NightHero
+        title={L('Báo nói', 'Spoken news')}
+        sub={L(
+          'AI đọc, bạn nghe theo từng đoạn. Bài báo tiếng Anh từ VOA Learning English (phạm vi công cộng). Bấm một đoạn để nghe từ đó.',
+          'AI reads, you follow paragraph by paragraph. English articles from VOA Learning English (public domain). Tap a paragraph to start from there.',
         )}
+        scene="today"
+        compact
       />
 
       {failed ? (

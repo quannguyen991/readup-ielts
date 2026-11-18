@@ -4,7 +4,7 @@ import { router } from 'expo-router';
 
 import { Grid } from '@/components/layout/Grid';
 import { Card, SectionHeader } from '@/components/ui';
-import { CAM_VOCAB_ALL_BOOKS, CAM_VOCAB_ANKI_BOOK_COUNT, CAM_VOCAB_ANKI_TOTAL, CAM_VOCAB_PASSAGES, CAM_VOCAB_TOTAL, camVocabBookCount, camVocabCoverUri } from '@/data/cambridge-vocab';
+import { CAM_VOCAB_ALL_BOOKS, CAM_VOCAB_ANKI_TOTAL, CAM_VOCAB_PASSAGES, CAM_VOCAB_TOTAL, camVocabBookCount, camVocabCoverUri } from '@/data/cambridge-vocab';
 import { useL } from '@/i18n/useL';
 
 import { BookCover } from './BookShelf';
@@ -25,7 +25,7 @@ export function CamVocabCover({ n, words, onPress }: { n: number; words: number;
   );
 }
 
-/** Kệ sách Cambridge IELTS; bấm để xem Reading index và các thẻ Anki đã nhập. */
+/** Kệ sách Cambridge IELTS; bấm để xem Reading index và phần từ vựng bổ sung của từng sách. */
 export function CamVocabShelf() {
   const { L } = useL();
   return (
@@ -33,8 +33,8 @@ export function CamVocabShelf() {
       <SectionHeader
         title={L('Từ vựng theo sách Cambridge', 'Vocabulary by Cambridge book')}
         subtitle={L(
-          `Cambridge IELTS 09–21 · ${CAM_VOCAB_ALL_BOOKS.length} sách · ${CAM_VOCAB_ANKI_BOOK_COUNT}/12 bộ Anki · ${CAM_VOCAB_PASSAGES} bài đọc · ${(CAM_VOCAB_TOTAL + CAM_VOCAB_ANKI_TOTAL).toLocaleString('vi-VN')} mục`,
-          `Cambridge IELTS 09–21 · ${CAM_VOCAB_ALL_BOOKS.length} books · ${CAM_VOCAB_ANKI_BOOK_COUNT}/12 Anki decks · ${CAM_VOCAB_PASSAGES} passages · ${(CAM_VOCAB_TOTAL + CAM_VOCAB_ANKI_TOTAL).toLocaleString('en-US')} items`,
+          `Cambridge IELTS 09–21 · ${CAM_VOCAB_ALL_BOOKS.length} sách · ${CAM_VOCAB_PASSAGES} bài đọc · ${(CAM_VOCAB_TOTAL + CAM_VOCAB_ANKI_TOTAL).toLocaleString('vi-VN')} mục`,
+          `Cambridge IELTS 09–21 · ${CAM_VOCAB_ALL_BOOKS.length} books · ${CAM_VOCAB_PASSAGES} passages · ${(CAM_VOCAB_TOTAL + CAM_VOCAB_ANKI_TOTAL).toLocaleString('en-US')} items`,
         )}
         icon="book"
       />

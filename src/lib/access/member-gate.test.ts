@@ -4,13 +4,14 @@ import test from 'node:test';
 import { MEMBER_ONLY_PREFIXES, isMemberOnlyPath, lockedFeatureName } from './member-gate';
 
 test('khu thành viên: chặn cả trang gốc lẫn mọi trang con', () => {
-  for (const p of ['/speaking/room', '/write', '/write/abc', '/listening/band9-t1', '/history/vn', '/community/chat', '/sat/full-test', '/mock-tests', '/ielts/score', '/ielts-source-practice', '/class']) {
+  for (const p of ['/speaking/room', '/listening/band9-t1', '/history/vn', '/community/chat', '/sat/full-test', '/mock-tests', '/ielts/score', '/ielts-source-practice', '/class']) {
     assert.equal(isMemberOnlyPath(p), true, p);
   }
 });
 
 test('phần dùng thử cho khách vẫn mở', () => {
-  for (const p of ['/', '/intro', '/quest', '/quest/du-ngoan/tokyo', '/quest/study-abroad/dorm', '/vocabulary', '/vocabulary/topic/work', '/vocabulary/topic/work/learn', '/read', '/library', '/sat', '/sat-rw', '/math', '/math/learn/x', '/practice', '/sentence', '/upgrade', '/plan', '/auth/sign-in', '/dashboard', '/profile', '/settings']) {
+  // /write mở cho khách (xem đề, viết bài) theo commit 0e5762100.
+  for (const p of ['/', '/intro', '/quest', '/quest/du-ngoan/tokyo', '/quest/study-abroad/dorm', '/vocabulary', '/vocabulary/topic/work', '/vocabulary/topic/work/learn', '/read', '/library', '/sat', '/sat-rw', '/math', '/math/learn/x', '/practice', '/sentence', '/upgrade', '/plan', '/auth/sign-in', '/dashboard', '/profile', '/settings', '/write', '/write/abc']) {
     assert.equal(isMemberOnlyPath(p), false, p);
   }
 });

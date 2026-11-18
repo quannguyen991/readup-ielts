@@ -103,7 +103,7 @@ function LibraryView() {
       title={L('Viết cả đoạn', 'Paragraph writing')}
       subtitle="Sentence-by-sentence feedback"
       icon="note"
-      tone="paper"
+      tone="night"
     >
       <View className="mb-5">
         <SentenceHero
@@ -204,7 +204,7 @@ function Runner({ data }: { data: Loaded }) {
       title={L('Viết cả đoạn', 'Paragraph writing')}
       subtitle={data.title}
       icon="note"
-      tone="paper"
+      tone="night"
     >
       <View className="gap-4 lg:flex-row">
         <View className="lg:flex-1">

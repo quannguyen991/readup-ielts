@@ -143,6 +143,7 @@ export default function WritingRoomScreen() {
       title={L('Phòng viết', 'Writing room')}
       subtitle={isTask1 ? 'Task 1 · Academic Writing' : 'Task 2 · Essay'}
       icon="pencil"
+      tone="night"
       right={
         <View className="flex-row items-center gap-2">
           <View

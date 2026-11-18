@@ -606,7 +606,7 @@ export const BBC_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Why short midday rests reset alertness and improve afternoon mood without disrupting night sleep.",
     "standfirstVi": "Vì sao giấc ngủ trưa ngắn giúp phục hồi sự tỉnh táo và cải thiện tâm trạng mà không làm gián đoạn giấc ngủ đêm.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "BBC News & Future",
       "url": "https://www.bbc.com/future/article/2026/bl-press-bbc-power-of-napping",
@@ -728,7 +728,7 @@ export const BBC_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Gentle ambient beats can mask background noise and create a productive study flow.",
     "standfirstVi": "Những giai điệu nhẹ nhàng có thể lấn át tiếng ồn xung quanh và tạo ra trạng thái học tập hiệu quả.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "BBC News & Future",
       "url": "https://www.bbc.com/future/article/2026/bl-press-bbc-music-memory-focus",
@@ -850,7 +850,7 @@ export const BBC_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Entering imaginary worlds trains the human brain to decipher complex real-world social emotions.",
     "standfirstVi": "Bước vào các thế giới hư cấu giúp não bộ con người rèn luyện khả năng giải mã cảm xúc xã hội ngoài đời thực.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "BBC News & Future",
       "url": "https://www.bbc.com/future/article/2026/bl-press-bbc-reading-empathy",
@@ -972,7 +972,7 @@ export const BBC_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Endorphin releases and reduced cortisol levels explain why shared jokes build strong friendships.",
     "standfirstVi": "Sự giải phóng endorphin và suy giảm hormone cortisol giải thích vì sao những câu chuyện cười gắn kết tình bạn.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "BBC News & Future",
       "url": "https://www.bbc.com/future/article/2026/bl-press-bbc-laughter-biology",
@@ -1094,7 +1094,7 @@ export const BBC_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Even a brief stroll through city parks lowers blood pressure and silences racing thoughts.",
     "standfirstVi": "Ngay cả một chuyến tản bộ ngắn qua công viên thành phố cũng giúp hạ huyết áp và làm dịu những suy nghĩ dồn dập.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "BBC News & Future",
       "url": "https://www.bbc.com/future/article/2026/bl-press-bbc-walking-in-nature",
@@ -1216,7 +1216,7 @@ export const BBC_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "The amino acid L-theanine promotes relaxed focus without the anxious jitters of heavy energy drinks.",
     "standfirstVi": "Axit amin L-theanine thúc đẩy sự tập trung thư thái mà không gây bồn chồn lo âu như nước tăng lực nặng.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "BBC News & Future",
       "url": "https://www.bbc.com/future/article/2026/bl-press-bbc-tea-drinking-habits",
@@ -1338,7 +1338,7 @@ export const BBC_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Brain scans reveal deeper neural engagement when students write letters compared to tapping keyboard keys.",
     "standfirstVi": "Ảnh quét não tiết lộ sự tương tác tế bào thần kinh sâu sắc hơn khi sinh viên viết chữ thay vì gõ phím.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "BBC News & Future",
       "url": "https://www.bbc.com/future/article/2026/bl-press-bbc-handwriting-vs-typing",

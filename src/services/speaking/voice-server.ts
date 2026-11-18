@@ -21,10 +21,10 @@ export function pcmToWav(pcm: Uint8Array): Uint8Array {
   return out;
 }
 
-export function createAoedeGenerator(keys: string[], fetcher: typeof fetch = fetch) {
+export function createAoedeGenerator(keys: string[], fetcher: typeof fetch = fetch, options: { cacheDir?: string } = {}) {
   const cache = new Map<string, Uint8Array>();
   const pending = new Map<string, Promise<Uint8Array>>();
-  const cacheDir = path.join(process.cwd(), 'public', 'audio', 'cache', pronunciationVoice.id);
+  const cacheDir = options.cacheDir ?? path.join(process.cwd(), 'public', 'audio', 'cache', pronunciationVoice.id);
   try {
     fs.mkdirSync(cacheDir, { recursive: true });
   } catch {

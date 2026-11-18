@@ -6,7 +6,8 @@ import { ChartFigure } from '@/components/writing/ChartFigure';
 import { Task1SourceFigure } from '@/components/writing/Task1SourceFigure';
 import { Grid } from '@/components/layout/Grid';
 import { Screen } from '@/components/layout/Screen';
-import { Button, Icon } from '@/components/ui';
+import { NightHero } from '@/components/catalog/NightHero';
+import { Icon } from '@/components/ui';
 import { getWritingPromptById } from '@/data/writing-repository';
 import { WRITING_SAMPLES, type WritingSample } from '@/data/writing-samples';
 import { WRITING_TOPICS } from '@/data/writing-topics';
@@ -102,25 +103,20 @@ export default function WritingSamplesScreen() {
         <Text className="font-semi text-body text-muted">{L('Writing', 'Writing')}</Text>
       </Pressable>
 
-      <View className="overflow-hidden rounded-[24px] border border-[#D9E5F2] bg-white">
-        <View className="flex-row flex-wrap items-end justify-between gap-5 px-5 py-6 md:px-8 md:py-8" style={{ backgroundColor: '#F0F5FC' }}>
-          <View className="min-w-0 flex-1" style={{ maxWidth: 720 }}>
-            <Text className="font-heavy" style={{ color: '#426A9F', fontSize: 11, letterSpacing: 1.7 }}>IELTS WRITING · STUDY LIBRARY</Text>
-            <Text className="mt-2 font-nun-heavy text-pageTitle text-ink">{L('Bài mẫu IELTS Writing', 'IELTS Writing samples')}</Text>
-            <Text className="mt-2 font-nun text-bodyLg text-muted" style={{ lineHeight: 25 }}>
-              {L('Đọc bài mẫu song ngữ, xem vai trò từng đoạn, học theo từng câu và luyện dịch Việt → Anh.', 'Read bilingual model answers, study each paragraph and sentence, then practise translating Vietnamese → English.')}
-            </Text>
-          </View>
-          <Button variant="brand" label={L('Đến kho đề luyện', 'Go to writing prompts')} onPress={() => router.push('/write/tests' as never)} />
-        </View>
-        <View className="flex-row flex-wrap gap-2 border-t border-[#DDE7F1] px-5 py-4 md:px-8">
-          <Stat value={String(WRITING_SAMPLES.length)} label={L('bài mẫu', 'model answers')} />
-          <Stat value={String(availableTopicCount())} label={L('chủ đề', 'topics')} />
-          <Stat value={`${readCount}/${WRITING_SAMPLES.length}`} label={L('bài đã đọc', 'samples read')} />
-          <Stat value={`${translated}/${translationTotal}`} label={L('đoạn đã dịch', 'paragraphs translated')} />
-          {started > 0 ? <Stat value={String(started)} label={L('bản nháp đang viết', 'translation drafts')} /> : null}
-        </View>
-      </View>
+      <NightHero
+        title={L('Bài mẫu IELTS Writing', 'IELTS Writing samples')}
+        sub={L('Đọc bài mẫu song ngữ, xem vai trò từng đoạn, học theo từng câu và luyện dịch Việt → Anh.', 'Read bilingual model answers, study each paragraph and sentence, then practise translating Vietnamese → English.')}
+        scene="today"
+        compact
+        pills={[
+          { icon: 'book', label: L(`${WRITING_SAMPLES.length} bài mẫu`, `${WRITING_SAMPLES.length} model answers`) },
+          { icon: 'star4', label: L(`${availableTopicCount()} chủ đề`, `${availableTopicCount()} topics`) },
+          { icon: 'check', label: L(`${readCount}/${WRITING_SAMPLES.length} bài đã đọc`, `${readCount}/${WRITING_SAMPLES.length} samples read`) },
+          { icon: 'speaker', label: L(`${translated}/${translationTotal} đoạn đã dịch`, `${translated}/${translationTotal} paragraphs translated`) },
+          ...(started > 0 ? [{ icon: 'note' as const, label: L(`${started} bản nháp đang viết`, `${started} translation drafts`) }] : []),
+        ]}
+        primary={{ label: L('Đến kho đề luyện', 'Go to writing prompts'), onPress: () => router.push('/write/tests' as never) }}
+      />
 
       <View className="mt-6 gap-4">
         <View style={{ flexDirection: width >= 740 ? 'row' : 'column', gap: 12 }}>
@@ -275,35 +271,26 @@ function TaskSelectorCard({
         justifyContent: 'space-between',
         borderRadius: 18,
         borderWidth: 1.5,
-        borderColor: active ? '#244F85' : '#D5E0EE',
-        backgroundColor: active ? '#244F85' : '#FFFFFF',
+        borderColor: active ? '#F5C518' : 'rgba(255,255,255,0.18)',
+        backgroundColor: active ? '#4A30D8' : '#2B2456',
         paddingHorizontal: 18,
         paddingVertical: 15,
       }}
     >
       <View className="flex-row items-start justify-between gap-3">
         <View className="min-w-0 flex-1">
-          <View className="self-start rounded-md px-2 py-1" style={{ backgroundColor: active ? 'rgba(255,255,255,0.15)' : '#EAF1FA' }}>
-            <Text className="font-nun-heavy" style={{ color: active ? '#FFFFFF' : '#39679F', fontSize: 10, letterSpacing: 0.7 }}>{title}</Text>
+          <View className="self-start rounded-md px-2 py-1" style={{ backgroundColor: 'rgba(255,255,255,0.14)' }}>
+            <Text className="font-nun-heavy" style={{ color: active ? '#FFFFFF' : '#F5D878', fontSize: 10, letterSpacing: 0.7 }}>{title}</Text>
           </View>
-          <Text className="mt-2 font-nun-heavy" style={{ color: active ? '#FFFFFF' : '#1F3147', fontSize: 19 }}>{subtitle}</Text>
-          <Text className="mt-1 font-nun text-label" style={{ color: active ? '#D6E3F3' : '#718197' }}>{note}</Text>
+          <Text className="mt-2 font-nun-heavy" style={{ color: '#FFFFFF', fontSize: 19 }}>{subtitle}</Text>
+          <Text className="mt-1 font-nun text-label" style={{ color: '#C9C2EE' }}>{note}</Text>
         </View>
         <View className="items-end">
-          <Text className="font-nun-heavy" style={{ color: active ? '#FFFFFF' : '#244F85', fontSize: 24, lineHeight: 29 }}>{count}</Text>
-          <Text className="font-nun text-[10px]" style={{ color: active ? '#D6E3F3' : '#718197' }}>{L('bài mẫu', 'samples')}</Text>
+          <Text className="font-nun-heavy" style={{ color: '#FFD65A', fontSize: 24, lineHeight: 29 }}>{count}</Text>
+          <Text className="font-nun text-[10px]" style={{ color: '#C9C2EE' }}>{L('bài mẫu', 'samples')}</Text>
         </View>
       </View>
     </Pressable>
-  );
-}
-
-function Stat({ value, label }: { value: string; label: string }) {
-  return (
-    <View className="mr-1 flex-row items-baseline gap-2 rounded-lg border border-[#DCE6F2] bg-white px-3 py-2">
-      <Text className="font-nun-heavy text-body" style={{ color: '#315F96' }}>{value}</Text>
-      <Text className="font-nun text-label text-muted">{label}</Text>
-    </View>
   );
 }
 

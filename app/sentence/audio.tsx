@@ -3,7 +3,7 @@ import { Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { router } from 'expo-router';
 
 import { Grid } from '@/components/layout/Grid';
-import { HeroStat, LightHero } from '@/components/layout/LightHero';
+import { NightHero } from '@/components/catalog/NightHero';
 import { Screen } from '@/components/layout/Screen';
 import { Badge, Button, Card, Icon } from '@/components/ui';
 import {
@@ -51,23 +51,18 @@ export default function AudioLibraryScreen() {
 
   return (
     <Screen>
-      <LightHero
-        badge="LISTENING AUDIO LIBRARY" art="listening"
-        line1={L('Thư viện nghe', 'Listening library')}
-        line2={L('nghe rồi chỉ ra bằng chứng', 'listen, then point to the evidence')}
-        subtitle={L(`${stats.items} bài nghe từ ${stats.programs} chuyên mục, đã có sẵn lời đọc — bấm vào là làm được ngay, không phải dán gì.`, `${stats.items} listening tracks from ${stats.programs} programs, transcripts included — tap and start, nothing to paste.`)}
-        footer={
-          <>
-            <HeroStat value={String(stats.items)} label={L('bài nghe', 'tracks')} />
-            <HeroStat value={String(stats.programs)} label={L('chuyên mục', 'programs')} />
-          </>
-        }
-      >
-        <View className="flex-row flex-wrap gap-2">
-          <Button label={L('Bắt đầu nghe', 'Start listening')} variant="brand" size="lg" iconRight="arrow-right" onPress={() => setSearch('')} />
-          <Button label={L('Báo nói', 'Spoken news')} variant="outline" size="lg" iconRight="volume" onPress={() => router.push('/sentence/news' as never)} />
-        </View>
-      </LightHero>
+      <NightHero
+        title={L('Thư viện nghe', 'Listening library')}
+        sub={L(`${stats.items} bài nghe từ ${stats.programs} chuyên mục, đã có sẵn lời đọc — bấm vào là làm được ngay, không phải dán gì.`, `${stats.items} listening tracks from ${stats.programs} programs, transcripts included — tap and start, nothing to paste.`)}
+        scene="today"
+        compact
+        pills={[
+          { icon: 'speaker', label: L(`${stats.items} bài nghe`, `${stats.items} tracks`) },
+          { icon: 'book', label: L(`${stats.programs} chuyên mục`, `${stats.programs} programs`) },
+        ]}
+        primary={{ label: L('Bắt đầu nghe', 'Start listening'), onPress: () => setSearch('') }}
+        secondary={{ label: L('Báo nói', 'Spoken news'), onPress: () => router.push('/sentence/news' as never) }}
+      />
 
       <View className="mt-4 flex-row items-start gap-2.5 rounded-panel border border-border bg-surface p-3.5">
         <Icon name="info" size={17} color={color.subtle} strokeWidth={2} />

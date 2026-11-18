@@ -4,6 +4,9 @@ import assert from 'node:assert/strict';
 import { GENERATED_KIND_OF_UNIT, generateSetQuestions } from './generated-sets';
 import { getSatRwUnitInCurriculum } from './curriculum';
 
+// Bộ "từ trong ngữ cảnh" quét toàn văn bài đọc từ đĩa: test trên Node phải đọc đồng bộ như vocab/generate.test.ts.
+process.env.BAND9_SYNC_READ = '1';
+
 /** RNG gieo hạt cố định — để test so được hai lượt với nhau. */
 function seeded(seed: number): () => number {
   let s = seed >>> 0;

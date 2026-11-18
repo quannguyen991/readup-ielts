@@ -1,5 +1,7 @@
-import { Platform } from 'react-native';
 import { useQuery } from '@tanstack/react-query';
+
+// Nhận biết web mà không import react-native: test chạy bằng Node không đọc được cú pháp Flow của react-native.
+const onWeb = typeof window !== 'undefined' && typeof document !== 'undefined';
 
 /**
  * Tra từ khi chạm vào từ trong bài đọc.
@@ -177,7 +179,7 @@ async function fetchBase(
 
   // Trên web, trình duyệt không gọi được dictionaryapi.dev (bị chặn CORS): bỏ qua đường đó để khỏi lỗi và tốn yêu cầu.
   const [english, vietnamese] = await Promise.all([
-    isPhrase || Platform.OS === 'web'
+    isPhrase || onWeb
       ? Promise.resolve({} as Partial<WordLookup>)
       : fetchEnglish(lemma).catch(() => ({}) as Partial<WordLookup>),
     fetchVietnamese(word),

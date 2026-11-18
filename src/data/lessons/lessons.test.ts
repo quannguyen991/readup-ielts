@@ -21,7 +21,19 @@ test('mỗi kỹ năng SAT Math có đúng một bài lý thuyết', () => {
 });
 
 test('mỗi kỹ năng SAT Verbal có đúng một bài lý thuyết', () => {
-  assert.deepEqual(VERBAL_LESSONS.map((l) => l.skill).sort(), Object.keys(SAT_RW_SKILL_LABEL).sort());
+  // SAT_RW_SKILL_LABEL giữ cả mã cũ lẫn mã mới của cùng một kỹ năng; các mã này trỏ về một bài
+  // (khớp legacySkill của khoá chính thức: rhetorical-synthesis → structure).
+  const ALIAS: Record<string, string> = {
+    'central-ideas': 'central',
+    'cross-text': 'crosstext',
+    'evidence-text': 'evidence',
+    inferences: 'inference',
+    modifiers: 'modifier',
+    transitions: 'transition',
+    synthesis: 'structure',
+  };
+  const canonical = [...new Set(Object.keys(SAT_RW_SKILL_LABEL).map((k) => ALIAS[k] ?? k))].sort();
+  assert.deepEqual(VERBAL_LESSONS.map((l) => l.skill).sort(), canonical);
 });
 
 test('mỗi bài có ví dụ, bẫy và mẹo', () => {

@@ -121,8 +121,15 @@ export const VERBAL_THEMES_BASE: { title: string; blurb: string; words: string[]
   },
 ];
 
-/** Chủ đề đầy đủ: từ gốc + từ bổ sung 30/09/2026 (mỗi chủ đề ≥ 30 từ) + từ của bộ câu khó 01/10/2026. */
-export const VERBAL_THEMES = VERBAL_THEMES_BASE.map((t, i) => ({ ...t, words: [...t.words, ...(ADD_A[i] ?? []), ...(ADD_B[i] ?? []), ...(ADD_C[i] ?? [])] }));
+/** Từ mục từ điển SAT Verbal phần D (sat-rw-lexicon-more-d); mỗi từ xếp vào đúng một chủ đề. */
+const ADD_D: string[][] = [
+  ['supplemental to'], [], ['then', 'again and again', 'more often'], ['questioned', 'surmised'], ['contrived'],
+  ['tangential', 'extensive'], ['clandestine', 'accentuate'], ['insidious', 'counteract'], ['ephemeral', 'precipitous', 'disseminate'], ['proficient', 'dogmatic'],
+  ['predictive of', 'subsumed in'], ['repudiate', 'endorse', 'optimize', 'circumvent'], ['recapitulate', 'regretted', 'adorn'], ['consecrate', 'implement'], [],
+];
+
+/** Chủ đề đầy đủ: từ gốc + từ bổ sung 30/09/2026 (mỗi chủ đề ≥ 30 từ) + từ của bộ câu khó 01/10/2026 + từ điển phần D. */
+export const VERBAL_THEMES = VERBAL_THEMES_BASE.map((t, i) => ({ ...t, words: [...t.words, ...(ADD_A[i] ?? []), ...(ADD_B[i] ?? []), ...(ADD_C[i] ?? []), ...(ADD_D[i] ?? [])] }));
 
 const verbalLessons: VocabLesson[] = VERBAL_THEMES.map((theme, i) => ({
   slug: `sat-verbal-bai-${i + 1}`,

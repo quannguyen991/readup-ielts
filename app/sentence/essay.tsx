@@ -60,7 +60,7 @@ function LibraryView() {
     ...books.map((b) => ({ key: b, label: `Cambridge ${b}` })),
   ];
   return (
-    <TaskShell backHref="/sentence" backLabel={L('Quay lại Luyện câu', 'Back to Sentence practice')} variant="full" title={L('Dịch essay dài', 'Long essay translation')} subtitle="Sentence by sentence" icon="note" tone="paper">
+    <TaskShell backHref="/sentence" backLabel={L('Quay lại Luyện câu', 'Back to Sentence practice')} variant="full" title={L('Dịch essay dài', 'Long essay translation')} subtitle="Sentence by sentence" icon="note" tone="night">
       <SentenceHero kind="essay" title={L('Dịch Essay', 'Essay Lab')} sub={L('Dịch cả bài văn dài từng câu một, nhận góp ý chi tiết sau mỗi câu.', 'Translate a long text one sentence at a time with feedback after each.')} />
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 20 }}>
         {chips.map((c) => (
@@ -169,7 +169,7 @@ function EssayRunner({ essay }: { essay: Essay }) {
       title={essay.title}
       subtitle={essay.titleEn}
       icon="note"
-      tone="paper"
+      tone="night"
       right={
         <View className="rounded-pill border border-brand-soft bg-white px-3.5 py-1.5">
           <Text className="font-strong text-label text-paper-body">{index + 1} / {total}</Text>

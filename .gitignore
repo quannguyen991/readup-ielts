@@ -86,3 +86,5 @@ supabase/.temp/
 # User-provided Hanyu scans, OCR text, extraction CSVs, and QA images remain local.
 /.local-private/hanyu-source/
 dist-prod/
+# Sinh bởi scripts/sync-bodies.mjs (bản sao toàn văn bài đọc cho trình duyệt; nguồn thật là src/data/seed/bodies).
+/public/data/bodies/

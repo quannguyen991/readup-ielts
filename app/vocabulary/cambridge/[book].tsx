@@ -110,8 +110,8 @@ export default function CambridgeVocabBookScreen() {
               <Text className="font-heavy text-pageTitle text-ink">{`Cambridge IELTS ${n}`}</Text>
               <Text className="mt-1 font-sans text-body text-muted">
                 {L(
-                  `${ankiTotalCount.toLocaleString('vi-VN')} thẻ Anki · ${camVocabCount(book ?? { n, passages: [] }).toLocaleString('vi-VN')} mục Reading · ${book?.passages.length ?? 0} bài đọc.`,
-                  `${ankiTotalCount.toLocaleString('en-US')} Anki cards · ${camVocabCount(book ?? { n, passages: [] }).toLocaleString('en-US')} Reading items · ${book?.passages.length ?? 0} passages.`,
+                  `${camVocabCount(book ?? { n, passages: [] }).toLocaleString('vi-VN')} mục Reading · ${ankiTotalCount.toLocaleString('vi-VN')} mục bổ sung · ${book?.passages.length ?? 0} bài đọc.`,
+                  `${camVocabCount(book ?? { n, passages: [] }).toLocaleString('en-US')} Reading items · ${ankiTotalCount.toLocaleString('en-US')} supplementary items · ${book?.passages.length ?? 0} passages.`,
                 )}
               </Text>
             </View>
@@ -138,14 +138,14 @@ export default function CambridgeVocabBookScreen() {
             <TextInput
               value={query}
               onChangeText={setQuery}
-              placeholder={L('Tìm trong từ vựng Reading, OCR và Anki…', 'Search Reading, OCR and Anki vocabulary…')}
+              placeholder={L('Tìm trong từ vựng của sách này…', 'Search this book’s vocabulary…')}
               placeholderTextColor="#8B8175"
               accessibilityLabel={L('Tìm từ vựng trong sách', 'Search vocabulary in this book')}
               className="rounded-panel border border-border bg-surface px-3 py-3 font-sans text-body text-ink"
             />
             <View className="mt-3 flex-row items-center justify-between gap-2">
               <Text className="font-mid text-label text-muted">
-                {needle ? L(`${matches} từ Reading · ${ocrMatchCount} từ OCR · ${ankiMatchCount} thẻ Anki khớp`, `${matches} Reading · ${ocrMatchCount} OCR · ${ankiMatchCount} Anki matches`) : L(`${passages.length} bài đọc · ${ocrTotalCount} mục OCR · ${ankiTotalCount} thẻ Anki`, `${passages.length} passages · ${ocrTotalCount} OCR terms · ${ankiTotalCount} Anki cards`)}
+                {needle ? L(`${matches} từ Reading · ${ocrMatchCount} từ OCR · ${ankiMatchCount} mục bổ sung khớp`, `${matches} Reading · ${ocrMatchCount} OCR · ${ankiMatchCount} supplementary matches`) : L(`${passages.length} bài đọc · ${ocrTotalCount} mục OCR · ${ankiTotalCount} mục bổ sung`, `${passages.length} passages · ${ocrTotalCount} OCR terms · ${ankiTotalCount} supplementary items`)}
               </Text>
               <Pressable
                 accessibilityRole="button"
@@ -216,14 +216,14 @@ export default function CambridgeVocabBookScreen() {
             <View className="flex-row flex-wrap items-end justify-between gap-2 border-b border-borderStrong pb-3">
               <View className="flex-1">
                 <View className="flex-row flex-wrap items-center gap-2">
-                  <Text className="font-heavy text-sectionTitle text-ink">{L('Từ vựng từ bộ Anki Cambridge', 'Vocabulary from Cambridge Anki decks')}</Text>
-                  <Badge label={L(`${ankiTotalCount} thẻ`, `${ankiTotalCount} cards`)} tone="primary" />
+                  <Text className="font-heavy text-sectionTitle text-ink">{L('Từ vựng bổ sung', 'Supplementary vocabulary')}</Text>
+                  <Badge label={L(`${ankiTotalCount} mục`, `${ankiTotalCount} items`)} tone="primary" />
                 </View>
                 <Text className="mt-1 font-sans text-body text-muted">
-                  {L('Từ, nghĩa, phiên âm và ví dụ; chia theo Reading/Listening khi deck có ghi vị trí. Các thẻ không có vị trí vẫn nằm trong nhóm riêng. Nguồn: Daniel (Đăng Ngô VN), AnkiWeb.', 'Words, Vietnamese meanings, pronunciation and examples, grouped by Reading/Listening when the deck supplies a source location. Untagged cards remain in a separate group. Source: Daniel (Đăng Ngô VN), AnkiWeb.')}
+                  {L('Từ, nghĩa, phiên âm và ví dụ; chia theo Reading/Listening khi có ghi vị trí. Các mục không có vị trí vẫn nằm trong nhóm riêng. Nguồn: Daniel (Đăng Ngô VN), AnkiWeb.', 'Words, Vietnamese meanings, pronunciation and examples, grouped by Reading/Listening when a source location is recorded. Untagged items remain in a separate group. Source: Daniel (Đăng Ngô VN), AnkiWeb.')}
                 </Text>
               </View>
-              <Text className="font-mid text-label text-muted">{needle ? L(`${ankiMatchCount} thẻ khớp`, `${ankiMatchCount} matches`) : ''}</Text>
+              <Text className="font-mid text-label text-muted">{needle ? L(`${ankiMatchCount} mục khớp`, `${ankiMatchCount} matches`) : ''}</Text>
             </View>
 
             <View className="flex-row flex-wrap gap-2">
@@ -240,7 +240,7 @@ export default function CambridgeVocabBookScreen() {
                   onPress={() => setOpenAnki(ankiAllOpen ? {} : Object.fromEntries(ankiGroups.map((group) => [group.key, true])))}
                   className="self-start"
                 >
-                  <Text className="font-semi text-label text-primary-700">{ankiAllOpen ? L('Thu gọn các nhóm Anki', 'Collapse Anki groups') : L('Mở các nhóm Anki', 'Expand Anki groups')}</Text>
+                  <Text className="font-semi text-label text-primary-700">{ankiAllOpen ? L('Thu gọn các nhóm', 'Collapse groups') : L('Mở các nhóm', 'Expand groups')}</Text>
                 </Pressable>
                 {ankiGroups.map((group) => {
                   const isOpen = needle ? true : !!openAnki[group.key];
@@ -277,7 +277,7 @@ export default function CambridgeVocabBookScreen() {
               </>
             ) : (
               <Card>
-                <Text className="font-mid text-body text-muted">{ankiTotalCount ? L('Không có thẻ Anki nào khớp bộ lọc này.', 'No Anki cards match this filter.') : L('Chưa có dữ liệu Anki cho cuốn này.', 'Anki vocabulary is not available for this book yet.')}</Text>
+                <Text className="font-mid text-body text-muted">{ankiTotalCount ? L('Không có mục nào khớp bộ lọc này.', 'No items match this filter.') : L('Chưa có từ vựng bổ sung cho cuốn này.', 'Supplementary vocabulary is not available for this book yet.')}</Text>
               </Card>
             )}
           </View>

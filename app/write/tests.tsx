@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { Pressable, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { router } from 'expo-router';
 
+import { NightHero } from '@/components/catalog/NightHero';
 import { Grid } from '@/components/layout/Grid';
 import { Screen } from '@/components/layout/Screen';
 import { Button, Card, Icon } from '@/components/ui';
@@ -184,15 +185,13 @@ export default function WritingLibraryScreen() {
 
   return (
     <Screen>
-      <View className="flex-row flex-wrap items-center justify-between gap-3">
-        <View className="min-w-0 flex-1">
-          <Text className="font-nun-heavy text-pageTitle text-ink">{L('Luyện viết', 'Writing practice')}</Text>
-          <Text className="mt-1 font-nun text-bodyLg text-muted">
-            {L('Chọn đề, đọc hướng dẫn viết, rồi làm bài theo từng phần.', 'Pick a prompt, read the writing guide, then write part by part.')}
-          </Text>
-        </View>
-        <Button variant="outline" label={L('Thư viện bài mẫu', 'Model essay library')} onPress={() => router.push('/write/samples' as never)} />
-      </View>
+      <NightHero
+        title={L('Luyện viết', 'Writing practice')}
+        sub={L('Chọn đề, đọc hướng dẫn viết, rồi làm bài theo từng phần.', 'Pick a prompt, read the writing guide, then write part by part.')}
+        scene="today"
+        compact
+        primary={{ label: L('Thư viện bài mẫu', 'Model essay library'), onPress: () => router.push('/write/samples' as never) }}
+      />
 
       <CrossFade swapKey={tab}>
       {tab === 'sat' ? (

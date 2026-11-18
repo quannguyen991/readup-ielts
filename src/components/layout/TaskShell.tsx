@@ -5,6 +5,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AuroraBackdrop } from './AuroraBackdrop';
 import { StudyBackdrop } from './LightGrid';
+import { NeonBackdrop } from '@/components/neon/Neon';
 import { useSentenceThemeId, useTravelActive } from '@/components/rail/TravelBackdrop';
 import { themeOf } from '@/components/vocab/study/study-theme';
 import { BackgroundButton } from './BackgroundButton';
@@ -15,7 +16,8 @@ import { CuteFor } from '@/components/illust/HeroArt';
 import { color, layout, paper } from '@/theme/tokens';
 import { useL } from '@/i18n/useL';
 
-export type TaskTone = 'brand' | 'paper';
+/** `night`: cửa sổ đêm như trang Hôm nay (chữ trắng trên nền neon tím), dành cho màn Writing. */
+export type TaskTone = 'brand' | 'paper' | 'night';
 
 /**
  * Khung của một màn LÀM BÀI.
@@ -53,9 +55,12 @@ export function TaskShell({
   right,
   children,
   variant = 'compact',
+  hideHeading = false,
 }: {
   /** 'full' = đầu màn có biểu tượng + tiêu đề lớn (màn chọn bài); 'compact' = một hàng mảnh (màn làm bài). */
   variant?: 'full' | 'compact';
+  /** Chỉ với 'full': bỏ biểu tượng + tiêu đề khi màn đã có hero riêng; đường về và nút bên phải vẫn giữ. */
+  hideHeading?: boolean;
   backHref: string;
   backLabel: string;
   title: string;
@@ -83,7 +88,8 @@ export function TaskShell({
   const themed = practice && !travel && themeId !== 'plain';
   const th = themed ? themeOf(themeId) : null;
   // Nền cảnh bay phủ lớp sáng: chữ luôn dùng màu mực tối cho dễ đọc.
-  const onBrand = tone === 'brand' && !travel && !themed;
+  // Chữ trắng trên nền tối: tông `brand` (aurora) và `night` (cửa sổ đêm).
+  const onBrand = (tone === 'brand' || tone === 'night') && !travel && !themed;
   const titleColor = th ? th.onBg : onBrand ? color.white : paper.ink;
   const subColor = th ? th.onBg : onBrand ? 'rgba(255,255,255,0.72)' : paper.muted;
   const pillBg = th ? th.pill : onBrand ? 'rgba(255,255,255,0.14)' : 'rgba(255,255,255,0.75)';
@@ -140,6 +146,9 @@ export function TaskShell({
             </Pressable>
           </Link>
 
+          {hideHeading ? (
+            right ? <View className="mb-5 flex-row justify-end">{right}</View> : null
+          ) : (
           <View className="mb-5 flex-row items-center gap-3">
             {CuteFor({ icon, size: 84 }) ?? (
               <View
@@ -164,6 +173,7 @@ export function TaskShell({
             </View>
             {right}
           </View>
+          )}
           </>
           ) : null}
 
@@ -189,6 +199,14 @@ export function TaskShell({
   */
   // Màn có nền cảnh bay (chép chính tả, viết câu): khung trong suốt để cảnh thành phố lộ ra.
   if (travel || themed) return <>{body}</>;
+  if (onBrand && tone === 'night') {
+    return (
+      <View className="flex-1">
+        <NeonBackdrop scene="today" dense={false} />
+        {body}
+      </View>
+    );
+  }
   if (onBrand) return <AuroraBackdrop>{body}</AuroraBackdrop>;
 
   /*

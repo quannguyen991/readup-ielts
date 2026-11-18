@@ -34,17 +34,18 @@ test('mọi đề Task 2 đúng hình dạng của Task 2', () => {
   }
 });
 
-test('câu lệnh đề khớp dạng luận', () => {
-  for (const p of generateTask2Prompts()) {
+test('câu lệnh đề sinh tự động khớp dạng luận', () => {
+  // Đề curated và mẫu viết dùng câu hỏi nguyên văn (vd. "why is this happening… what can be done"), không ép từ khoá.
+  for (const p of generateTask2Prompts().filter((x) => x.source === 'generated')) {
     const text = p.promptText.toLowerCase();
     if (p.essayKind === 'discussion') assert.match(text, /discuss both/);
     if (p.essayKind === 'advantage_disadvantage') assert.match(text, /advantages|disadvantages/);
-    if (p.essayKind === 'problem_solution') assert.match(text, /problems|solutions|causes/);
+    if (p.essayKind === 'problem_solution') assert.match(text, /problems?|solutions?|causes?/);
     if (p.essayKind === 'opinion') assert.match(text, /agree or disagree|to what extent/);
   }
 });
 
-test('mọi đề Task 1 đúng hình dạng và có chartData hợp lệ', () => {
+test('mọi đề Task 1 đúng hình dạng và có chartData hợp lệ, hoặc hình nguồn khi không vẽ lại được', () => {
   const prompts = generateTask1Prompts();
   assert.ok(prompts.length >= 20);
   for (const p of prompts) {
@@ -53,13 +54,19 @@ test('mọi đề Task 1 đúng hình dạng và có chartData hợp lệ', () =
     assert.ok(p.chartKind);
     assert.equal(p.minWords, 150);
     assert.equal(p.timeLimitSeconds, 1200);
+    if (p.chartData === null) {
+      // Đề curated có số liệu xấp xỉ: màn luyện hiện hình nguồn thay cho biểu đồ vẽ lại.
+      assert.ok(p.sourceCharts?.length, `${p.id} không có chartData lẫn hình nguồn`);
+      continue;
+    }
     const r = validateChartData(p.chartData);
     assert.equal(r.ok, true, `${p.id}: ${r.ok === false ? r.reason : ''}`);
   }
 });
 
-test('câu lệnh Task 1 nêu đúng loại hình', () => {
-  for (const p of generateTask1Prompts()) {
+test('câu lệnh đề sinh tự động nêu đúng loại hình', () => {
+  // Đề curated lấy nguyên văn câu hỏi từ nguồn nên không ép cụm loại hình.
+  for (const p of generateTask1Prompts().filter((x) => x.source === 'generated')) {
     const text = p.promptText.toLowerCase();
     if (p.chartKind === 'line') assert.match(text, /line graph/);
     if (p.chartKind === 'bar') assert.match(text, /bar chart/);

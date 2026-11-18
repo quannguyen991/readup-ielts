@@ -68,7 +68,7 @@ export default function ListenScreen() {
         title={L('Không mở được bài này', "Couldn't open this track")}
         subtitle="Listening"
         icon="play"
-        tone="paper"
+        tone="night"
       >
         <Card>
           <View aria-hidden className="mb-3">
@@ -96,7 +96,7 @@ export default function ListenScreen() {
       title={meta.title}
       subtitle={meta.program}
       icon="play"
-      tone="paper"
+      tone="night"
       right={
         <View className="flex-row items-center gap-2">
           <Badge label={meta.level} tone="neutral" />

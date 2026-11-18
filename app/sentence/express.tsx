@@ -55,7 +55,7 @@ function LibraryView() {
       title={L('Tự diễn đạt', 'Write it your way')}
       subtitle="Rewrite until it is right"
       icon="pencil"
-      tone="paper"
+      tone="night"
     >
       <View className="mb-5">
         <SentenceHero
@@ -95,7 +95,7 @@ function SetRunner({ setId, title, items }: { setId: string; title: string; item
   if (done) {
     return (
       <PageTransition routeKey="express-done">
-        <TaskShell backHref="/sentence/express" backLabel={L('Về danh sách bộ', 'Back to sets')} title={L('Xong bộ này', 'Set complete')} subtitle="Write it your way" icon="pencil" tone="paper">
+        <TaskShell backHref="/sentence/express" backLabel={L('Về danh sách bộ', 'Back to sets')} title={L('Xong bộ này', 'Set complete')} subtitle="Write it your way" icon="pencil" tone="night">
           <View className="items-center rounded-card border border-brand-soft bg-white py-7">
             <Text className="font-heavy text-hero text-paper-ink">{learnedNow}/{items.length}</Text>
             <Text className="mt-1 font-sans text-body text-paper-muted">{L('câu đã tự viết đúng', 'sentences written correctly')}</Text>
@@ -181,7 +181,7 @@ function ExpressItemView({
       title={L('Tự diễn đạt', 'Write it your way')}
       subtitle={title}
       icon="pencil"
-      tone="paper"
+      tone="night"
       right={
         <View className="rounded-pill border border-brand-soft bg-white px-3.5 py-1.5">
           <Text className="font-strong text-label text-paper-body">{index + 1} / {total}</Text>

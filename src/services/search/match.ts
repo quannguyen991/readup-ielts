@@ -282,10 +282,15 @@ export function searchEntries(
   if (groups.length === 0) return [];
   const required = groups.filter((g) => !g.optional);
   const whole = foldPhrase(query);
+  // "task 2" chỉ nhận đề Task 2 của phần viết; một số trùng trong đề khác ("2 surveys") không được tính.
+  const taskNo = /\btask\s*([12])\b/i.exec(query)?.[1];
+  // "part 2" ưu tiên mục Speaking Part 2 (không để bài tiếng Nhật có nhãn "Part 2" đứng trước).
+  const partNo = /\bpart\s*([123])\b/i.exec(query)?.[1];
 
   const hits: SearchHit[] = [];
   for (const ix of indexOf(entries)) {
     if (kinds && !kinds.includes(ix.entry.kind)) continue;
+    if (taskNo && ix.entry.id.startsWith('writing:') && !ix.entry.subtitle?.en.includes(`Task ${taskNo}`)) continue;
     let score = 0;
     let matched = 0;
     for (const g of groups) {
@@ -308,6 +313,7 @@ export function searchEntries(
     // Bài trong Lộ trình học (`lp:`) chỉ là lối vào nội dung đã có trong chỉ mục,
     // nên không được cộng điểm loại — kẻo chúng đè lên chính nội dung gốc.
     score += ix.entry.id.startsWith('lp:') ? 0 : (KIND_PRIOR[ix.entry.kind] ?? 0);
+    if (partNo && ix.entry.skill === 'speaking' && ix.entry.title.en.includes(`Part ${partNo}`)) score += 15;
     hits.push({ entry: ix.entry, score: score * coverage * coverage, coverage });
   }
 

@@ -234,7 +234,7 @@ function LibraryView({ onRandom }: { onRandom: () => void }) {
       title={L('Chép chính tả', 'Dictation')}
       subtitle="Listening dictation practice"
       icon="volume"
-      tone="paper"
+      tone="night"
       right={narrow ? undefined : randomButton}
     >
       {narrow ? <View style={{ alignSelf: 'flex-start', marginBottom: 12 }}>{randomButton}</View> : null}
@@ -449,7 +449,7 @@ function RunningView({
       title={L('Chép chính tả', 'Dictation')}
       subtitle="Listening dictation practice"
       icon="volume"
-      tone="paper"
+      tone="night"
       right={
         <View className="rounded-pill border border-brand-soft bg-white px-3.5 py-1.5">
           <Text className="font-strong text-label text-paper-body">
@@ -910,7 +910,7 @@ function SummaryView({
       title={L('Xong buổi luyện', 'Session complete')}
       subtitle="Listening dictation practice"
       icon="volume"
-      tone="paper"
+      tone="night"
     >
       <View className="items-center rounded-card border border-brand-soft bg-white py-7">
         <Text className="font-heavy text-hero text-paper-ink">{Math.round(avg * 100)}%</Text>

@@ -3,7 +3,7 @@ import { Platform, Pressable, Text, View, useWindowDimensions } from 'react-nati
 import { router } from 'expo-router';
 import { Image } from 'expo-image';
 
-import { HeroStat, LightHero } from '@/components/layout/LightHero';
+import { NightHero } from '@/components/catalog/NightHero';
 import { Screen } from '@/components/layout/Screen';
 import { Icon } from '@/components/ui';
 import { TRANSLATION_SETS } from '@/data/translation-sets';
@@ -33,19 +33,18 @@ export default function WritingHome() {
 
   return (
     <Screen>
-      <LightHero cat="hangingPaws"
-        badge="WRITING PRACTICE" art="writing"
-        line1="Writing"
-        line2={L('củng cố cấu trúc, mở rộng từ vựng', 'stronger structure, wider vocabulary')}
-        subtitle={L('Dựng đúng câu trước, rồi mới dựng cả bài — mỗi bước dài thêm một bậc.', 'Build correct sentences first, then whole essays — each step a little longer.')}
-        footer={
-          <>
-            <HeroStat value={String(PATH_STEPS.length)} label={L('bước luyện dịch', 'translation steps')} />
-            <HeroStat value={String(WRITING_PROMPTS.length)} label={L('đề viết', 'writing prompts')} />
-            <HeroStat value={String(WRITING_SAMPLES.length)} label={L('bài mẫu song ngữ', 'bilingual samples')} />
-            <HeroStat value="Task 1 + 2" label={L('dạng bài', 'task types')} />
-          </>
-        }
+      <NightHero
+        title="Writing"
+        sub={L('Dựng đúng câu trước, rồi mới dựng cả bài — mỗi bước dài thêm một bậc.', 'Build correct sentences first, then whole essays — each step a little longer.')}
+        scene="today"
+        pills={[
+          { icon: 'speaker', label: L(`${PATH_STEPS.length} bước luyện dịch`, `${PATH_STEPS.length} translation steps`) },
+          { icon: 'note', label: L(`${WRITING_PROMPTS.length} đề viết`, `${WRITING_PROMPTS.length} writing prompts`) },
+          { icon: 'book', label: L(`${WRITING_SAMPLES.length} bài mẫu song ngữ`, `${WRITING_SAMPLES.length} bilingual samples`) },
+          { icon: 'trophy', label: 'Task 1 + 2' },
+        ]}
+        primary={{ label: L('Bắt đầu luyện dịch', 'Start translation'), onPress: () => router.push('/write/translation' as never) }}
+        secondary={{ label: L('Kho đề luyện', 'Prompt bank'), onPress: () => router.push('/write/tests' as never) }}
       />
 
         <View className="mt-6 gap-4">

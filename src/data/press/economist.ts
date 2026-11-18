@@ -126,7 +126,7 @@ export const ECONOMIST_ARTICLES: BilingualArticle[] = [
     standfirstEn: 'How carbon tariffs are turning environmental compliance into a decisive determinant of competitive advantage.',
     standfirstVi: 'Thuế quan carbon đang biến sự tuân thủ môi trường thành nhân tố quyết định lợi thế cạnh tranh như thế nào.',
     wordCount: 820,
-    estMinutes: 4,
+    estMinutes: 5,
     source: {
       outlet: 'The Economist',
       url: 'https://www.economist.com/finance-and-economics/2026/03/12/carbon-border-mechanics',
@@ -519,7 +519,7 @@ export const ECONOMIST_ARTICLES: BilingualArticle[] = [
     standfirstEn: 'Why sovereign treasuries and global banking networks are scrambling to immunize legacy ledgers against quantum decryption.',
     standfirstVi: 'Vì sao kho bạc các quốc gia và mạng lưới ngân hàng toàn cầu đang ráo riết miễn dịch hóa các sổ cái cũ trước sự giải mã lượng tử.',
     wordCount: 810,
-    estMinutes: 4,
+    estMinutes: 5,
     source: {
       outlet: 'The Economist',
       url: 'https://www.economist.com/science-and-technology/2026/04/02/quantum-cryptographic-horizon',
@@ -667,7 +667,7 @@ export const ECONOMIST_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "From changing weather in Brazil to rising freight costs, simple economic factors make daily coffee pricier.",
     "standfirstVi": "Từ thời tiết thất thường tại Brazil đến cước vận chuyển tăng cao, các yếu tố kinh tế cơ bản đang khiến cà phê hàng ngày đắt đỏ hơn.",
     "wordCount": 420,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The Economist",
       "url": "https://www.economist.com/finance-and-economics/2026/02/coffee-prices-and-consumer-habits",
@@ -807,7 +807,7 @@ export const ECONOMIST_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "From street food vendors in Asia to supermarkets in Europe, tap-and-go smartphones are reshaping everyday commerce.",
     "standfirstVi": "Từ các xe bán thức ăn đường phố ở châu Á đến các siêu thị ở châu Âu, thanh toán một chạm bằng điện thoại đang định hình lại thương mại thường nhật.",
     "wordCount": 410,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The Economist",
       "url": "https://www.economist.com/special-report/2026/01/cashless-payments-global-trends",
@@ -947,7 +947,7 @@ export const ECONOMIST_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Combining pedal power with lithium batteries, e-bikes are quietly replacing cars for short urban commutes.",
     "standfirstVi": "Kết hợp sức đạp với pin lithium, xe đạp điện đang âm thầm thay thế ô tô trong những chuyến đi ngắn trong đô thị.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The Economist",
       "url": "https://www.economist.com/business/2026/03/electric-bikes-urban-mobility",
@@ -1087,7 +1087,7 @@ export const ECONOMIST_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "How Gen Z and digital platforms made buying pre-owned clothes both trendy and economical.",
     "standfirstVi": "Thế hệ Gen Z và các nền tảng kỹ thuật số đã biến việc mua quần áo đã qua sử dụng thành xu hướng tiết kiệm như thế nào.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The Economist",
       "url": "https://www.economist.com/special-report/2026/bl-press-economist-thrift-shopping",
@@ -1215,7 +1215,7 @@ export const ECONOMIST_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Supermarkets and restaurants partner with consumers to turn surplus groceries into budget meals.",
     "standfirstVi": "Các siêu thị và nhà hàng bắt tay cùng người tiêu dùng để biến thực phẩm dư thừa thành các bữa ăn tiết kiệm.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The Economist",
       "url": "https://www.economist.com/special-report/2026/bl-press-economist-food-waste-households",
@@ -1343,7 +1343,7 @@ export const ECONOMIST_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Why self-service ordering terminals are permanently replacing traditional cashier lines.",
     "standfirstVi": "Vì sao các màn hình tự đặt món đang thay thế vĩnh viễn các hàng dài xếp hàng trước quầy thu ngân.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The Economist",
       "url": "https://www.economist.com/special-report/2026/bl-press-economist-fast-food-robots",
@@ -1471,7 +1471,7 @@ export const ECONOMIST_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Cutting commuting costs on train tickets and fuel reshapes how young professionals spend their salaries.",
     "standfirstVi": "Cắt giảm chi phí đi lại bằng vé tàu và xăng dầu đang định hình lại cách nhân sự trẻ tiêu tiền lương.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The Economist",
       "url": "https://www.economist.com/special-report/2026/bl-press-economist-remote-work-commute",
@@ -1599,7 +1599,7 @@ export const ECONOMIST_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "From premium organic kibble to veterinary health plans, pets are treated like family members.",
     "standfirstVi": "Từ thức ăn hữu cơ cao cấp đến bảo hiểm y tế thú y, vật nuôi đang được chăm sóc như thành viên gia đình.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The Economist",
       "url": "https://www.economist.com/special-report/2026/bl-press-economist-pet-economy",

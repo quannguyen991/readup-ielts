@@ -12,7 +12,7 @@ export const GUARDIAN_NATURE_ARTICLES: BilingualArticle[] = [
     standfirstEn: 'As the world’s oceans absorb gigatons of anthropogenic carbon dioxide, shifting water chemistry threatens the foundational architects of marine biodiversity.',
     standfirstVi: 'Khi các đại dương trên thế giới hấp thụ hàng gigaton carbon dioxide do con người tạo ra, sự biến đổi hóa học nước biển đang đe dọa các kiến trúc sư nền tảng của đa dạng sinh học biển.',
     wordCount: 820,
-    estMinutes: 4,
+    estMinutes: 5,
     source: {
       outlet: 'The Guardian',
       url: 'https://www.theguardian.com/environment/2026/apr/12/ocean-acidification-coral-reefs-marine-crisis',
@@ -138,7 +138,7 @@ export const GUARDIAN_NATURE_ARTICLES: BilingualArticle[] = [
     standfirstEn: 'By modifying the molecular tags that govern gene expression without cleaving DNA, epigenetic tools promise to reverse cellular aging clocks.',
     standfirstVi: 'Bằng cách biến đổi các thẻ phân tử điều hòa biểu hiện gen mà không cắt đứt DNA, các công cụ biểu sinh hứa hẹn đảo ngược đồng hồ lão hóa tế bào.',
     wordCount: 840,
-    estMinutes: 4,
+    estMinutes: 5,
     source: {
       outlet: 'Nature',
       url: 'https://www.nature.com/articles/d41586-026-00892-epigenetic-longevity-crispr',
@@ -264,7 +264,7 @@ export const GUARDIAN_NATURE_ARTICLES: BilingualArticle[] = [
     standfirstEn: 'Decades of logging, cattle ranching, and climate-induced droughts are pushing the world’s greatest tropical biome toward irreversible ecological collapse.',
     standfirstVi: 'Hàng thập kỷ khai thác gỗ, chăn nuôi gia súc và hạn hán do khí hậu đang đẩy quần xã nhiệt đới vĩ đại nhất thế giới tới sự sụp đổ sinh thái không thể đảo ngược.',
     wordCount: 830,
-    estMinutes: 4,
+    estMinutes: 5,
     source: {
       outlet: 'The Guardian',
       url: 'https://www.theguardian.com/environment/2026/mar/19/amazon-rainforest-tipping-point-savannisation-climate',
@@ -390,7 +390,7 @@ export const GUARDIAN_NATURE_ARTICLES: BilingualArticle[] = [
     standfirstEn: 'As Arctic temperatures rise at four times the global average, subterranean organic matter is thawing, awakening dormant methanogenic microbes.',
     standfirstVi: 'Khi nhiệt độ Bắc Cực tăng nhanh gấp bốn lần mức trung bình toàn cầu, chất hữu cơ dưới lòng đất đang tan chảy, đánh thức các vi sinh vật sinh methane đang ngủ say.',
     wordCount: 810,
-    estMinutes: 4,
+    estMinutes: 5,
     source: {
       outlet: 'Nature',
       url: 'https://www.nature.com/articles/d41586-026-00331-permafrost-methane-arctic-feedback',
@@ -642,7 +642,7 @@ export const GUARDIAN_NATURE_ARTICLES: BilingualArticle[] = [
     standfirstEn: 'Breakthroughs in high-temperature superconducting magnets are compressing experimental fusion reactors from cathedral-sized monoliths to compact power plants.',
     standfirstVi: 'Các đột phá về nam châm siêu dẫn nhiệt độ cao đang thu nhỏ các lò phản ứng nhiệt hạch từ những công trình đồ sộ như thánh đường thành các nhà máy điện nhỏ gọn.',
     wordCount: 830,
-    estMinutes: 4,
+    estMinutes: 5,
     source: {
       outlet: 'Nature',
       url: 'https://www.nature.com/articles/d41586-026-00445-nuclear-fusion-superconductors',
@@ -768,7 +768,7 @@ export const GUARDIAN_NATURE_ARTICLES: BilingualArticle[] = [
     standfirstEn: 'Underground fungal mycelium forms a subterranean nervous system, redistributing carbon, water, and defensive signals across vast forest stands.',
     standfirstVi: 'Hệ sợi nấm dưới lòng đất tạo thành một hệ thần kinh ngầm, tái phân phối carbon, nước và các tín hiệu phòng vệ trên khắp những cánh rừng rộng lớn.',
     wordCount: 810,
-    estMinutes: 4,
+    estMinutes: 5,
     source: {
       outlet: 'The Guardian',
       url: 'https://www.theguardian.com/environment/2026/feb/14/wood-wide-web-mycorrhizal-fungal-networks-forest-science',
@@ -894,7 +894,7 @@ export const GUARDIAN_NATURE_ARTICLES: BilingualArticle[] = [
     standfirstEn: 'By analyzing light filtering through the atmospheres of distant rocky exoplanets, space observatories are hunting for non-equilibrium chemical signatures of life.',
     standfirstVi: 'Bằng cách phân tích ánh sáng lọc qua bầu khí quyển của các ngoại hành tinh đất đá xa xôi, các đài quan sát không gian đang săn tìm dấu vết hóa học mất cân bằng của sự sống.',
     wordCount: 840,
-    estMinutes: 4,
+    estMinutes: 5,
     source: {
       outlet: 'Nature',
       url: 'https://www.nature.com/articles/d41586-026-00912-exoplanet-biosignatures-jwst',
@@ -1020,7 +1020,7 @@ export const GUARDIAN_NATURE_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Replacing ornamental foreign plants with native oaks and maples restores vital insect food chains.",
     "standfirstVi": "Thay thế cây cảnh ngoại lai bằng cây sồi và phong bản địa giúp phục hồi các mắt xích chuỗi thức ăn côn trùng thiết yếu.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The Guardian",
       "url": "https://www.theguardian.com/environment/2026/bl-press-guardian-planting-native-trees",
@@ -1142,7 +1142,7 @@ export const GUARDIAN_NATURE_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Experiments show corvids can craft wire tools, recognize human faces, and plan for future meals.",
     "standfirstVi": "Các thí nghiệm cho thấy loài quạ có thể uốn dây thép làm công cụ, nhớ mặt người và lên kế hoạch cho bữa ăn tương lai.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "Nature",
       "url": "https://www.theguardian.com/environment/2026/bl-press-nature-crow-intelligence",
@@ -1264,7 +1264,7 @@ export const GUARDIAN_NATURE_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Scout bees use precise mathematical angles and body vibrations to tell the hive where sweet flowers bloom.",
     "standfirstVi": "Ong trinh sát sử dụng các góc toán học chính xác và độ rung cơ thể để báo cho đàn nơi hoa đang nở rộ.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The Guardian",
       "url": "https://www.theguardian.com/environment/2026/bl-press-guardian-honeybee-waggle-dance",
@@ -1386,7 +1386,7 @@ export const GUARDIAN_NATURE_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Tangled saltwater roots blunt destructive hurricane waves while sheltering baby fish and filtering sediment.",
     "standfirstVi": "Những chùm rễ nước mặn chằng chịt làm giảm sức tàn phá của sóng bão, che chở cho cá con và lọc sạch trầm tích.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The Guardian",
       "url": "https://www.theguardian.com/environment/2026/bl-press-guardian-mangrove-protection",
@@ -1508,7 +1508,7 @@ export const GUARDIAN_NATURE_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Demolishing obsolete concrete weirs allows migratory salmon to return to ancient upstream spawning grounds.",
     "standfirstVi": "Phá dỡ các đập tràn bê tông lỗi thời cho phép cá hồi di cư trở về các bãi đẻ cổ xưa ở thượng nguồn.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "Nature",
       "url": "https://www.theguardian.com/environment/2026/bl-press-nature-clean-freshwater-rivers",
@@ -1630,7 +1630,7 @@ export const GUARDIAN_NATURE_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Vegetated overpasses across multilane highways prevent animal collisions and reconnect fractured habitats.",
     "standfirstVi": "Những cây cầu vượt phủ đầy cây xanh bắc qua đường cao tốc giúp ngăn ngừa tai nạn giao thông và kết nối lại sinh cảnh.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "The Guardian",
       "url": "https://www.theguardian.com/environment/2026/bl-press-guardian-urban-wildlife-corridors",
@@ -1752,7 +1752,7 @@ export const GUARDIAN_NATURE_ARTICLES: BilingualArticle[] = [
     "standfirstEn": "Iron-rich whale droppings fertilize microscopic phytoplankton blooms that capture atmospheric carbon.",
     "standfirstVi": "Chất thải giàu sắt của cá voi bón phân cho các đợt bùng nổ thực vật phù du hiển vi giúp thu giữ carbon khí quyển.",
     "wordCount": 430,
-    "estMinutes": 2,
+    "estMinutes": 3,
     "source": {
       "outlet": "Nature",
       "url": "https://www.theguardian.com/environment/2026/bl-press-nature-whale-carbon-sink",
