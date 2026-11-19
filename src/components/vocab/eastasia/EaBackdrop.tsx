@@ -18,34 +18,62 @@ export function useEaPageSkin(): EaSkin | null {
   return ea ? ea.skin : null;
 }
 
-type Deco = { m: number; side: 'l' | 'r'; x: number | string; top: string; w: number; h: number; rot?: number; op?: number; flip?: boolean };
+type Deco = { m: number; w: number; h: number; op?: number };
 
-/** Họa tiết cố định ở hai lề và khe giữa các khối: cuộn trang thì chúng đứng yên, nội dung trượt qua. */
-const DECO: Record<'ja' | 'zh', Deco[]> = {
-  ja: [
-    { m: JA_MOTIF.sakuraR, side: 'l', x: -30, top: '30%', w: 210, h: 150, rot: 6, op: 0.9 },
-    { m: JA_MOTIF.sakuraL, side: 'r', x: -30, top: '44%', w: 230, h: 160, rot: -4, op: 0.9 },
-    { m: JA_MOTIF.cloud, side: 'r', x: '3%', top: '20%', w: 190, h: 82, op: 0.7 },
-    { m: JA_MOTIF.cloudBand, side: 'l', x: '3%', top: '60%', w: 220, h: 56, op: 0.6 },
-    { m: JA_MOTIF.maple, side: 'l', x: -26, top: '78%', w: 150, h: 120, rot: 12, op: 0.85 },
-    { m: JA_MOTIF.wisteria, side: 'r', x: -10, top: '72%', w: 120, h: 150, op: 0.85 },
-    { m: JA_MOTIF.petals, side: 'l', x: '9%', top: '40%', w: 70, h: 56, rot: 30, op: 0.85 },
-    { m: JA_MOTIF.petals, side: 'r', x: '8%', top: '58%', w: 60, h: 48, rot: -20, op: 0.85 },
-    { m: JA_MOTIF.petals, side: 'l', x: '4%', top: '88%', w: 64, h: 50, rot: 70, op: 0.8 },
-  ],
-  zh: [
-    { m: ZH_MOTIF.plum, side: 'l', x: -30, top: '30%', w: 210, h: 150, rot: 6, op: 0.95 },
-    { m: ZH_MOTIF.peach, side: 'r', x: -30, top: '44%', w: 230, h: 160, rot: -4, op: 0.95 },
-    { m: ZH_MOTIF.ruyiCloud, side: 'r', x: '3%', top: '20%', w: 180, h: 88, op: 0.7 },
-    { m: ZH_MOTIF.cloudScroll, side: 'l', x: '3%', top: '60%', w: 230, h: 82, op: 0.6 },
-    { m: ZH_MOTIF.bamboo, side: 'l', x: -14, top: '76%', w: 120, h: 180, op: 0.9 },
-    { m: ZH_MOTIF.peony, side: 'r', x: -16, top: '74%', w: 150, h: 140, op: 0.9 },
-    { m: ZH_MOTIF.butterflies, side: 'l', x: '8%', top: '42%', w: 90, h: 64, op: 0.9 },
-    { m: ZH_MOTIF.butterflies, side: 'r', x: '9%', top: '62%', w: 80, h: 58, op: 0.9, flip: true },
-    { m: ZH_MOTIF.lantern, side: 'l', x: '2%', top: '-1%', w: 54, h: 98, op: 0.95 },
-    { m: ZH_MOTIF.lantern, side: 'r', x: '5%', top: '-1%', w: 48, h: 88, op: 0.95 },
-  ],
+/**
+ * Mỗi lề là MỘT dải họa tiết xếp chồng theo cột, cùng mép, không xoay và không lật ngẫu nhiên.
+ * Dải được phủ mờ dần về phía nội dung (`EdgeFade`), nên đọc như một viền liền thay vì các hình rải rác.
+ * Dải cố định khi cuộn: nội dung trượt qua.
+ */
+const EDGE: Record<'ja' | 'zh', { l: Deco[]; r: Deco[] }> = {
+  ja: {
+    l: [
+      { m: JA_MOTIF.sakuraR, w: 190, h: 136, op: 0.9 },
+      { m: JA_MOTIF.cloudBand, w: 200, h: 52, op: 0.7 },
+      { m: JA_MOTIF.petals, w: 64, h: 52, op: 0.85 },
+      { m: JA_MOTIF.maple, w: 150, h: 120, op: 0.9 },
+      { m: JA_MOTIF.petals, w: 56, h: 46, op: 0.85 },
+      { m: JA_MOTIF.cloud, w: 180, h: 78, op: 0.7 },
+    ],
+    r: [
+      { m: JA_MOTIF.cloud, w: 170, h: 74, op: 0.7 },
+      { m: JA_MOTIF.sakuraL, w: 200, h: 140, op: 0.9 },
+      { m: JA_MOTIF.petals, w: 56, h: 46, op: 0.85 },
+      { m: JA_MOTIF.wisteria, w: 116, h: 140, op: 0.9 },
+      { m: JA_MOTIF.cloudBand, w: 190, h: 50, op: 0.7 },
+      { m: JA_MOTIF.petals, w: 50, h: 42, op: 0.85 },
+    ],
+  },
+  zh: {
+    l: [
+      { m: ZH_MOTIF.plum, w: 190, h: 140, op: 0.95 },
+      { m: ZH_MOTIF.cloudScroll, w: 210, h: 76, op: 0.6 },
+      { m: ZH_MOTIF.butterflies, w: 80, h: 60, op: 0.9 },
+      { m: ZH_MOTIF.bamboo, w: 110, h: 170, op: 0.9 },
+      { m: ZH_MOTIF.lantern, w: 50, h: 90, op: 0.95 },
+    ],
+    r: [
+      { m: ZH_MOTIF.ruyiCloud, w: 170, h: 80, op: 0.7 },
+      { m: ZH_MOTIF.peach, w: 200, h: 150, op: 0.95 },
+      { m: ZH_MOTIF.butterflies, w: 76, h: 56, op: 0.9 },
+      { m: ZH_MOTIF.peony, w: 140, h: 130, op: 0.9 },
+      { m: ZH_MOTIF.lantern, w: 46, h: 84, op: 0.95 },
+    ],
+  },
 };
+
+/** Khoảng đầu/cuối dải (phần trăm chiều cao) và độ rộng cột lề. */
+const EDGE_TOP = 4;
+const EDGE_SPAN = 92;
+const COL_WIDE = 220;
+const COL_PHONE = 128;
+
+/** Lớp phủ mờ dần từ mép ngoài vào trong, để họa tiết tan vào nền thay vì nổi như sticker. */
+function EdgeFade({ bg, side }: { bg: string; side: 'l' | 'r' }) {
+  const from = side === 'l' ? { x: 0, y: 0 } : { x: 1, y: 0 };
+  const to = side === 'l' ? { x: 1, y: 0 } : { x: 0, y: 0 };
+  return <LinearGradient pointerEvents="none" colors={[`${bg}00`, `${bg}e6`]} start={from} end={to} locations={[0.35, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />;
+}
 
 /** Nền tràn viền của màn lộ trình: màu skin, tranh hero mờ dần xuống nền, họa tiết ở hai lề. */
 export function EaPageBackdrop({ skin }: { skin: EaSkin }) {
@@ -54,7 +82,36 @@ export function EaPageBackdrop({ skin }: { skin: EaSkin }) {
   const collapsed = useSidebarStore((s) => s.collapsed);
   // Lề trái chừa chỗ thanh bên (chỉ từ màn rộng, nơi thanh bên cố định).
   const left = width >= 1024 ? (collapsed ? SIDEBAR_WIDTH.collapsed : SIDEBAR_WIDTH.expanded) : 0;
-  const items = width >= 700 ? DECO[skin.lang] : DECO[skin.lang].slice(0, 4);
+  const wide = width >= 700;
+  const scale = wide ? 1 : 0.6;
+  const colW = wide ? COL_WIDE : COL_PHONE;
+  const edge = EDGE[skin.lang];
+
+  const column = (side: 'l' | 'r', list: Deco[]) => {
+    const items = wide ? list : list.slice(0, 3);
+    const step = EDGE_SPAN / items.length;
+    return (
+      <View key={side} pointerEvents="none" style={{ position: 'absolute', top: 0, bottom: 0, width: colW, [side === 'l' ? 'left' : 'right']: 0 }}>
+        {items.map((d, i) => (
+          <Image
+            key={i}
+            source={d.m}
+            contentFit="contain"
+            style={{
+              position: 'absolute',
+              top: `${EDGE_TOP + i * step}%` as never,
+              [side === 'l' ? 'left' : 'right']: -24,
+              width: d.w * scale,
+              height: d.h * scale,
+              opacity: d.op ?? 1,
+            }}
+          />
+        ))}
+        <EdgeFade bg={bg} side={side} />
+      </View>
+    );
+  };
+
   return (
     <View pointerEvents="none" style={[{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, backgroundColor: bg }, Platform.OS === 'web' ? ({ willChange: 'transform', contain: 'strict' } as object) : null]}>
       <View style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 1000 }}>
@@ -62,17 +119,8 @@ export function EaPageBackdrop({ skin }: { skin: EaSkin }) {
         <LinearGradient colors={[`${bg}00`, `${bg}cc`, bg]} locations={[0, 0.55, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />
       </View>
       <View style={{ position: 'absolute', left, right: 0, top: 0, bottom: 0, overflow: 'hidden' }}>
-        {items.map((d, i) => (
-          <Image
-            key={i}
-            source={d.m}
-            contentFit="contain"
-            style={[
-              { position: 'absolute', top: d.top as never, width: d.w, height: d.h, opacity: d.op ?? 1, transform: [{ rotate: `${d.rot ?? 0}deg` }, { scaleX: d.flip ? -1 : 1 }] },
-              d.side === 'l' ? { left: d.x as never } : { right: d.x as never },
-            ]}
-          />
-        ))}
+        {column('l', edge.l)}
+        {column('r', edge.r)}
       </View>
     </View>
   );
