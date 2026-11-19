@@ -1,5 +1,5 @@
 import React from 'react';
-import { Pressable, Text, View } from 'react-native';
+import { Text, View, useWindowDimensions } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 
 import { Screen } from '@/components/layout/Screen';
@@ -8,7 +8,6 @@ import { Appear } from '@/components/motion/Motion';
 import { Button, Card } from '@/components/ui';
 import { BOOK_VOCAB_BOOKS } from '@/data/vocab-topics';
 import { useL } from '@/i18n/useL';
-import { color } from '@/theme/tokens';
 import { EaBookPage } from '@/components/vocab/eastasia/EaPages';
 import { ZhBookCovers } from '@/components/vocab/chinese/ZhBookCovers';
 import { ZH } from '@/components/vocab/chinese/palette';
@@ -17,10 +16,14 @@ import { IntroHero } from '@/components/vocab/chinese/IntroHero';
 import { ZH_V4 } from '@/components/vocab/chinese/v4';
 import { JaIntroHero, JaTopicGrid } from '@/components/vocab/japanese/JaBookParts';
 import { isDialogueLesson, JA_STICKER } from '@/components/vocab/japanese/ja-art';
+import { BookStageHeader, useBookProgress } from '@/components/vocab/BookStage';
+import { UnitTile } from '@/components/vocab/UnitTile';
 
 export default function BookVocabScreen() {
   const { slug } = useLocalSearchParams<{ slug?: string }>();
   const { L, en } = useL();
+  const wide = useWindowDimensions().width >= 768;
+  const progressOf = useBookProgress();
   const book = BOOK_VOCAB_BOOKS.find((item) => item.slug === slug);
 
   // Sách tiếng Trung / Nhật: giao diện riêng theo skin (hero, thẻ chủ đề có tiến độ, họa tiết).
@@ -81,13 +84,19 @@ export default function BookVocabScreen() {
               />
             </Appear>
           ) : (
+          // Sách tiếng Anh: đầu trang cùng khung neon với trang "Hôm nay", rồi lưới chủ đề kiểu thư mục màu.
           <Appear>
-            <Text className="font-heavy text-pageTitle text-ink">{en ? book.name : book.nameVi}</Text>
-            <Text className="mt-2 font-sans text-body text-muted">
-              {L(`${book.topics.length} chủ đề · ${book.words.length.toLocaleString('vi-VN')} từ`, `${book.topics.length} topics · ${book.words.length.toLocaleString('en-US')} words`)}
-            </Text>
-            <Text className="mt-1 font-sans text-label text-muted">{book.blurb}</Text>
-            {book.sourceNote ? <Text className="mt-2 font-sans text-label text-muted">{book.sourceNote}</Text> : null}
+            <BookStageHeader
+              wide={wide}
+              eyebrow={L('Từ vựng tiếng Anh', 'English vocabulary')}
+              title={en ? book.name : book.nameVi}
+              blurb={book.blurb}
+              chips={[
+                L(`${book.topics.length} chủ đề`, `${book.topics.length} topics`),
+                L(`${book.words.length.toLocaleString('vi-VN')} từ`, `${book.words.length.toLocaleString('en-US')} words`),
+              ]}
+            />
+            {book.sourceNote ? <Text className="mt-3 font-sans text-label text-muted">{book.sourceNote}</Text> : null}
           </Appear>
           )}
 
@@ -103,31 +112,21 @@ export default function BookVocabScreen() {
             {book.language === 'zh' ? (
               <ZhBookCovers book={book} />
             ) : (
-            <Grid columns={2} tabletColumns={2} mobileColumns={1} gap={12}>
+            <Grid columns={3} tabletColumns={2} mobileColumns={2} gap={14}>
               {book.topics.map((topic, index) => (
-                <Appear key={topic.slug} index={Math.min(index, 8)}>
-                  <Pressable
-                    accessibilityRole="link"
+                <Appear key={topic.slug} index={Math.min(index, 8)} style={{ height: '100%' }}>
+                  <UnitTile
+                    index={index}
+                    tag={L(`Chủ đề ${index + 1}`, `Topic ${index + 1}`)}
+                    title={en ? topic.name : topic.nameVi}
+                    words={topic.words.slice(0, 3).map((w) => w.word)}
+                    total={topic.words.length}
+                    progress={progressOf(
+                      topic.lessons.map((l) => l.slug),
+                      topic.words,
+                    )}
                     onPress={() => router.push(`/vocabulary/book/${book.slug}/${topic.slug}` as never)}
-                    style={({ hovered, pressed }: { hovered?: boolean; pressed?: boolean }) => ({
-                      height: '100%',
-                      minHeight: 104,
-                      padding: 16,
-                      borderRadius: 18,
-                      borderWidth: 1,
-                      borderColor: hovered ? '#C4B5FD' : '#E9E5F2',
-                      backgroundColor: '#FFFFFF',
-                      transform: [{ scale: pressed ? 0.985 : hovered ? 1.01 : 1 }],
-                    })}
-                  >
-                    <View className="flex-row items-start justify-between gap-3">
-                      <Text className="flex-1 font-strong text-body text-ink">{en ? topic.name : topic.nameVi}</Text>
-                      <Text className="font-strong text-label" style={{ color: color.primary }}>{topic.words.length}</Text>
-                    </View>
-                    <Text className="mt-2 font-sans text-label text-muted">
-                      {L(`${topic.lessons.length} buổi học · tối đa 50 từ/buổi`, `${topic.lessons.length} lessons · up to 50 words each`)}
-                    </Text>
-                  </Pressable>
+                  />
                 </Appear>
               ))}
             </Grid>
