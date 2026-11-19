@@ -7,13 +7,13 @@
  */
 import { themedHex } from '@/theme/palette-state';
 import React, { useEffect, useState } from 'react';
-import { ActivityIndicator, Image, Linking, Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
-import { LinearGradient } from 'expo-linear-gradient';
+import { ActivityIndicator, Image, Linking, Pressable, ScrollView, Text, View, useWindowDimensions } from 'react-native';
 import { router } from 'expo-router';
 import { useFonts, PlayfairDisplay_700Bold, PlayfairDisplay_600SemiBold_Italic } from '@expo-google-fonts/playfair-display';
 
-import { CREAM, GOLD, GOLD_DEEP, MIST, NAVY, SANS_4, SANS_5, SANS_6, SANS_7, SANS_8, SERIF, SERIF_I, isWeb } from '@/components/gallery/gallery';
-import { Aurora, BODY_G, DEEP_G, FX_CSS, GOLD_SKY, GOLD_SKY_LOC, INK_G, MUTED_G, Plaque } from '@/components/gallery/glass';
+import { CREAM, GOLD, GOLD_DEEP, MIST, NAVY, SANS_4, SANS_5, SANS_6, SANS_7, SANS_8, SERIF, isWeb } from '@/components/gallery/gallery';
+import { BODY_G, FX_CSS, GOLD_SKY, INK_G, MUTED_G } from '@/components/gallery/glass';
+import { NeonPageHero } from '@/components/neon/NeonPageHero';
 import { Icon } from '@/components/ui';
 import { BOOKS, BOOK_TOTALS, type Book, type BookId } from '@/services/books/catalog';
 import { BOOK_REQUIREMENTS, GIFT_FIRST_BOOK, bookGap, type BookProgress } from '@/services/books/gift';
@@ -181,26 +181,19 @@ export default function BookshelfScreen() {
           <Text style={{ color: BODY_G, fontFamily: SANS_5, fontSize: 13 }}>{L('Đăng nhập để tiến độ được lưu và mở sách.', 'Sign in so your progress is saved and books open.')}</Text>
         ) : null}
       </View>
-      {/* Đầu trang: sảnh vàng kim + tên tủ + nhãn phòng */}
-      <View style={{ overflow: 'hidden' }}>
-        <LinearGradient colors={GOLD_SKY} locations={GOLD_SKY_LOC} start={{ x: 0.15, y: 0 }} end={{ x: 0.85, y: 1 }} style={StyleSheet.absoluteFill} />
-        <Aurora variant="close" />
-        <View style={{ paddingHorizontal: pad, paddingTop: wide ? 64 : 40, paddingBottom: wide ? 48 : 32 }}>
-          <View className="mx-auto w-full" style={{ maxWidth: 1180 }}>
-            <Text accessibilityRole="header" className="b9-rise" style={{ color: INK_G, fontFamily: SERIF, fontSize: wide ? 52 : 36, lineHeight: wide ? 60 : 44 }}>
-              {L('Tủ sách ', 'The ')}
-              <Text className="b9-gold" style={{ color: DEEP_G, fontFamily: SERIF_I }}>{L('Band 9', 'Band 9 shelf')}</Text>
-            </Text>
-            <Text className="b9-rise b9-d2" style={{ fontFamily: SANS_5, marginTop: 12, color: BODY_G, fontSize: mid ? 18 : 16, lineHeight: 27, maxWidth: 620 }}>
-              {L(
-                `${BOOK_TOTALS.count} cuốn PDF, ${BOOK_TOTALS.pages.toLocaleString('vi-VN')} trang soạn riêng cho Band 9. Đọc thử ${SAMPLE_PAGES} trang mỗi cuốn, miễn phí.`,
-                `${BOOK_TOTALS.count} PDF books, ${BOOK_TOTALS.pages.toLocaleString('en-US')} pages written for Band 9. Read the first ${SAMPLE_PAGES} pages of each for free.`,
-              )}
-            </Text>
-            <View style={{ marginTop: 22 }}>
-              <Plaque title={L('Tủ sách PDF', 'The PDF bookshelf')} meta={L('Phòng 5 · Band 9', 'Room 5 · Band 9')} align="left" />
-            </View>
-          </View>
+      {/* Đầu trang: cùng khung neon với trang Hôm nay, số liệu của tủ nằm trong viên kính tối. */}
+      <View style={{ paddingHorizontal: pad, paddingTop: wide ? 28 : 16 }}>
+        <View className="mx-auto w-full" style={{ maxWidth: 1180 }}>
+          <NeonPageHero
+            scene="today"
+            title={L('Tủ sách Band 9', 'Band 9 shelf')}
+            subtitle={L(`${BOOK_TOTALS.count} cuốn PDF soạn riêng cho Band 9`, `${BOOK_TOTALS.count} PDF books written for Band 9`)}
+            chips={[
+              { label: L(`${BOOK_TOTALS.count} cuốn`, `${BOOK_TOTALS.count} books`), icon: 'book' },
+              { label: L(`${BOOK_TOTALS.pages.toLocaleString('vi-VN')} trang`, `${BOOK_TOTALS.pages.toLocaleString('en-US')} pages`), icon: 'gem' },
+              { label: L(`Đọc thử ${SAMPLE_PAGES} trang mỗi cuốn, miễn phí`, `Free preview: ${SAMPLE_PAGES} pages each`), icon: 'star5' },
+            ]}
+          />
         </View>
       </View>
 
