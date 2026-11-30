@@ -4,7 +4,7 @@ import { Pressable, ScrollView, Text, TextInput, View, useWindowDimensions } fro
 import { router } from 'expo-router';
 
 import { Screen } from '@/components/layout/Screen';
-import { HeroShell } from '@/components/layout/HeroShell';
+import { NeonPageHero } from '@/components/neon/NeonPageHero';
 import { useNow } from '@/lib/clock';
 import { Icon } from '@/components/ui/Icon';
 import { Badge } from '@/components/ui/Badge';
@@ -21,7 +21,7 @@ import {
   WEEKDAY_LABELS,
 } from '@/services/vocab/spaced-repetition';
 import { CARD_KINDS, isDue } from '@/services/vocab/schedule';
-import { addDays, dueDayByWord, scheduleSummary, unifiedLoad } from '@/services/vocab/review-schedule';
+import { addDays, dueDayByWord, unifiedLoad } from '@/services/vocab/review-schedule';
 import { todayKey } from '@/store/persist';
 import { PageStickers, SealIcon } from '@/components/illust/HeroArt';
 import { Label, Sticker } from '@/components/illust/Sticker';
@@ -95,7 +95,17 @@ export default function SpacedRepetitionScreen() {
     [entries, leitnerDue, fsrsDueDay],
   );
   const plan = useMemo(() => unifiedLoad({}, extraDue, today, 7), [extraDue, today]);
-  const summary = useMemo(() => scheduleSummary({}, today), [today]);
+  // Tóm tắt lấy từ CHÍNH lịch đang vẽ (thẻ FSRS). Bản cũ gọi `scheduleSummary({})` với lịch Leitner rỗng
+  // nên luôn báo "Học một vòng để xếp lịch" dù đã có hàng trăm từ được xếp lịch.
+  const summary = useMemo(
+    () => ({
+      scheduled: extraDue.length,
+      dueToday: plan[0]?.count ?? 0,
+      tomorrow: plan[1]?.count ?? 0,
+      week: plan.reduce((n, d) => n + d.count, 0),
+    }),
+    [extraDue, plan],
+  );
   const forecast = useMemo(
     () => plan.map((d, i) => ({ dateKey: d.day, count: d.count, isToday: i === 0, dayLabel: WEEKDAY_LABELS[new Date(`${d.day}T12:00:00Z`).getUTCDay()]! })),
     [plan],
@@ -184,35 +194,36 @@ export default function SpacedRepetitionScreen() {
         <Text style={{ fontSize: 13, fontWeight: '600', color: '#94A3B8' }}>{L('Quay lại', 'Back')}</Text>
       </Pressable>
 
-      <HeroShell radius={26} style={{ padding: 20, marginBottom: 16 }}>
-        <Text className="font-strong text-label" style={{ color: 'rgba(27,17,64,0.75)', letterSpacing: 1.4 }}>
-          {L('ÔN LẶP NGẮT QUÃNG', 'SPACED REVIEW')}
-        </Text>
-        <Text className="mt-1 font-heavy text-pageTitle" style={{ color: '#1B1140' }}>
-          {L('Toàn bộ từ đã học', 'All learned words')}
-        </Text>
-        <Text className="font-sans text-body" style={{ color: 'rgba(27,17,64,0.85)' }}>
-          {L(`${Object.keys(entries).length} từ`, `${Object.keys(entries).length} words`)}
-        </Text>
+      {/* Đầu trang cùng khung neon với trang "Hôm nay". */}
+      <View style={{ marginBottom: 16 }}>
+      <NeonPageHero
+        scene="today"
+        title={L('Ôn lặp ngắt quãng', 'Spaced review')}
+        subtitle={L('Toàn bộ từ đã học, ôn đúng lúc sắp quên', 'Every word you learned, reviewed right before you forget')}
+        titleScale={0.8}
+        chips={[
+          { label: L(`${Object.keys(entries).length} từ`, `${Object.keys(entries).length} words`), icon: 'book' },
+          { label: L(`${dueEntries.length} từ đến hạn`, `${dueEntries.length} due`), icon: 'star5' },
+        ]}
+      >
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10, justifyContent: 'center' }}>
         <Pressable
           accessibilityRole="button"
           accessibilityLabel={L('Ôn ngay với bộ thẻ', 'Review now with flashcards')}
           onPress={() => router.push('/vocabulary/topic/so-tu' as never)}
           style={({ pressed }: { pressed: boolean }) => ({
-            alignSelf: 'flex-start',
-            marginTop: 14,
             flexDirection: 'row',
             alignItems: 'center',
             gap: 8,
-            height: 44,
-            paddingHorizontal: 20,
+            height: 46,
+            paddingHorizontal: 22,
             borderRadius: 999,
-            backgroundColor: '#1B1140',
+            backgroundColor: '#FFD84A',
             opacity: pressed ? 0.92 : 1,
           })}
         >
-          <Icon name="book" size={16} color="#FFFFFF" />
-          <Text className="font-strong" style={{ fontSize: 14, color: '#FFFFFF' }}>
+          <Icon name="book" size={16} color="#2B1D00" />
+          <Text className="font-strong" style={{ fontSize: 15, color: '#2B1D00' }}>
             {dueEntries.length > 0 ? L(`Ôn ngay (${dueEntries.length})`, `Review now (${dueEntries.length})`) : L('Ôn tất cả', 'Review all')}
           </Text>
         </Pressable>
@@ -220,11 +231,13 @@ export default function SpacedRepetitionScreen() {
           accessibilityRole="button"
           accessibilityLabel={L("Ôn với thứ tự ngẫu nhiên", "Review in random order")}
           onPress={() => router.push({ pathname: "/vocabulary/topic/so-tu", params: { shuffle: "1" } } as never)}
-          style={{ alignSelf: "flex-start", marginTop: 10, paddingVertical: 10, paddingHorizontal: 16, borderRadius: 999, backgroundColor: "rgba(255,255,255,0.7)" }}
+          style={{ height: 46, justifyContent: "center", paddingHorizontal: 20, borderRadius: 999, borderWidth: 2, borderColor: "rgba(255,255,255,0.6)", backgroundColor: "rgba(255,255,255,0.12)" }}
         >
-          <Text className="font-strong" style={{ color: "#1B1140" }}>{L("Trộn thẻ để ôn", "Shuffle cards to review")}</Text>
+          <Text className="font-strong" style={{ fontSize: 15, color: "#FFFFFF" }}>{L("Trộn thẻ để ôn", "Shuffle cards to review")}</Text>
         </Pressable>
-      </HeroShell>
+        </View>
+      </NeonPageHero>
+      </View>
 
       {/* Lịch ôn 7 ngày: số từ đến hạn mỗi ngày, cộng dồn khi học thêm */}
       <View

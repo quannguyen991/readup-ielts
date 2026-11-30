@@ -27,6 +27,7 @@ import { useSatRwStore } from '@/store/useSatRwStore';
 import { gamePayload, useGameStore } from '@/store/useGameStore';
 import { freeOwned, rewardPayload, useRewardStore } from '@/store/useRewardStore';
 import { mergeRoadmap, useRoadmapStore, type RoadmapPayload } from '@/store/useRoadmapStore';
+import { mergeLevelPlan, useLevelPlanStore, type LevelPlanPayload } from '@/store/useLevelPlanStore';
 import { cityPayload, useCityStore } from '@/store/useCityStore';
 import { mergeRoadmapProgress, useSatRoadmapStore, type RoadmapProgress } from '@/store/useSatRoadmapStore';
 import { cityLifePayload, mergeCityLife, useCityLifeStore, type CityLifePayload } from '@/store/useCityLifeStore';
@@ -443,6 +444,20 @@ const roadmapStore: SyncedStore = {
   merge: (local, remote) => mergeRoadmap(local as RoadmapPayload | null, remote as RoadmapPayload | null),
 };
 
+/** Chỉ tiêu từ vựng mỗi ngày: ngày bắt đầu và ngày xong từng phần. */
+const levelPlanStore: SyncedStore = {
+  key: 'level_plan',
+  read: () => {
+    const s = useLevelPlanStore.getState();
+    return { startDate: s.startDate, completedAt: s.completedAt };
+  },
+  write: (payload) => {
+    const data = payload as LevelPlanPayload;
+    useLevelPlanStore.setState({ startDate: data.startDate ?? null, completedAt: data.completedAt ?? {} });
+  },
+  merge: (local, remote) => mergeLevelPlan(local as LevelPlanPayload | null, remote as LevelPlanPayload | null),
+};
+
 /** Tiến độ 50 bộ từ chủ đề (stages, scores, starred, lapses, mistakeLog, lastAt). */
 const topicStudyStore: SyncedStore = {
   key: 'topic_study',
@@ -519,6 +534,7 @@ const hsaStore: SyncedStore = {
 export function registerAllSyncedStores(): void {
   registerSyncedStore(writingStore);
   registerSyncedStore(roadmapStore);
+  registerSyncedStore(levelPlanStore);
   registerSyncedStore(mathStore);
   registerSyncedStore(studyStore);
   registerSyncedStore(vocabStore);
