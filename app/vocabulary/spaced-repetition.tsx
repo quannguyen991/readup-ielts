@@ -1,10 +1,10 @@
-import { themedHex } from '@/theme/palette-state';
 import React, { useMemo, useState, useEffect } from 'react';
 import { Pressable, ScrollView, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { router } from 'expo-router';
 
 import { Screen } from '@/components/layout/Screen';
 import { NeonPageHero } from '@/components/neon/NeonPageHero';
+import { NEON_COLORS, NeonWindow, PixelText } from '@/components/neon/Neon';
 import { useNow } from '@/lib/clock';
 import { Icon } from '@/components/ui/Icon';
 import { Badge } from '@/components/ui/Badge';
@@ -23,8 +23,8 @@ import {
 import { CARD_KINDS, isDue } from '@/services/vocab/schedule';
 import { addDays, dueDayByWord, unifiedLoad } from '@/services/vocab/review-schedule';
 import { todayKey } from '@/store/persist';
-import { PageStickers, SealIcon } from '@/components/illust/HeroArt';
-import { Label, Sticker } from '@/components/illust/Sticker';
+
+import { Sticker } from '@/components/illust/Sticker';
 import { CuteBook } from '@/components/illust/Cute';
 import { Motion } from '@/components/illust/CuteMore';
 import { pick, useL } from '@/i18n/useL';
@@ -239,183 +239,86 @@ export default function SpacedRepetitionScreen() {
       </NeonPageHero>
       </View>
 
-      {/* Lịch ôn 7 ngày: số từ đến hạn mỗi ngày, cộng dồn khi học thêm */}
-      <View
-        style={{ marginBottom: 16, borderRadius: 16, backgroundColor: '#FFFFFF', borderWidth: 1, borderColor: '#F3F0FB', paddingHorizontal: 16, paddingVertical: 14 } as never}
-        accessibilityLabel={L('Lịch ôn 7 ngày tới', 'Review plan, next 7 days')}
+      {/* Lịch ôn 7 ngày: cùng khung cửa sổ neon với trang "Hôm nay". */}
+      <NeonWindow
+        style={{ marginBottom: 16 }}
+        title={L('Lịch ôn của bạn', 'Your review plan')}
+        badge={summary.scheduled === 0 ? undefined : L(`7 ngày: ${summary.week}`, `7 days: ${summary.week}`)}
+        icon="clock"
       >
-        <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
-          <Text className="font-strong text-body text-ink">{L('Lịch ôn của bạn', 'Your review plan')}</Text>
-          <Text className="font-sans text-label text-muted">
-            {summary.scheduled === 0
-              ? L('Học một vòng để xếp lịch', 'Study a round to build the plan')
-              : L(`Đã lên lịch ${summary.scheduled} từ · hôm nay ${summary.dueToday} · mai ${summary.tomorrow} · 7 ngày ${summary.week}`, `${summary.scheduled} scheduled · today ${summary.dueToday} · tomorrow ${summary.tomorrow} · 7 days ${summary.week}`)}
-          </Text>
-        </View>
-        <View style={{ marginTop: 10, flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>
+        <Text className="font-nun-strong" style={{ fontSize: 14, color: '#6B6890' }}>
+          {summary.scheduled === 0
+            ? L('Học một vòng để xếp lịch', 'Study a round to build the plan')
+            : L(`Đã lên lịch ${summary.scheduled} từ · hôm nay ${summary.dueToday} · mai ${summary.tomorrow}`, `${summary.scheduled} scheduled · today ${summary.dueToday} · tomorrow ${summary.tomorrow}`)}
+        </Text>
+        <View style={{ marginTop: 12, flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
           {plan.map((d, i) => {
             const wd = new Date(`${d.day}T12:00:00Z`).getUTCDay();
             const label = i === 0 ? L('Hôm nay', 'Today') : i === 1 ? L('Mai', 'Tmrw') : en ? WEEKDAY_EN[wd]! : WEEKDAY_LABELS[wd]!;
+            const hot = i === 0;
             return (
               <View
                 key={d.day}
-                style={{ flexGrow: 1, flexBasis: 74, alignItems: 'center', borderRadius: 12, paddingVertical: 8, backgroundColor: i === 0 ? '#F3F0FB' : '#F3F0FB', borderWidth: i === 0 ? 1 : 0, borderColor: '#D9BC7F' }}
+                style={{ flexGrow: 1, flexBasis: 74, alignItems: 'center', borderRadius: 14, paddingVertical: 8, backgroundColor: hot ? NEON_COLORS.gold : NEON_COLORS.soft, borderWidth: 2, borderColor: hot ? '#E0B100' : 'rgba(42,34,181,0.18)' }}
               >
-                <Text className="font-semi text-label text-muted">{label}</Text>
-                <Text className="font-heavy text-bodyLg text-ink">{d.count}</Text>
+                <Text className="font-nun-strong" style={{ fontSize: 13, color: hot ? '#2B1D00' : '#6B6890' }}>{label}</Text>
+                <PixelText size={28} color={hot ? '#2B1D00' : NEON_COLORS.indigo}>{d.count}</PixelText>
               </View>
             );
           })}
         </View>
-      </View>
+      </NeonWindow>
 
-      {/* Hai khối: Mức độ nhớ & Dự báo ôn tập 7 ngày tới */}
+      {/* Hai khối: Mức độ nhớ & Dự báo ôn tập 7 ngày tới, cùng khung neon */}
       <View style={{ flexDirection: wide ? 'row' : 'column', gap: 16, marginBottom: 20 }}>
-        {/* Khối 1: Mức độ nhớ */}
-        <View
-          style={{
-            flex: 1,
-            backgroundColor: themedHex('#8B6CF0'),
-            backgroundImage: 'linear-gradient(105deg, #D9BC7F 0%, #6A4BD9 100%)',
-            boxShadow: '0 8px 24px rgba(168,132,63, 0.28)',
-            borderRadius: 20,
-            padding: 20,
-            borderWidth: 1,
-            borderColor: 'rgba(255, 255, 255, 0.25)',
-          } as never}
+        <NeonWindow
+          style={{ flex: 1 }}
+          title={L('Mức độ nhớ', 'Memory levels')}
+          badge={L(`${levels.dueCount} đến hạn`, `${levels.dueCount} due`)}
+          icon="gem"
         >
-          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
-            <View aria-hidden>
-              <SealIcon name="gauge" color="#F2B632" size={34} />
-            </View>
-            <Text style={{ fontSize: 15, fontWeight: '700', color: '#FFFFFF', flex: 1 }}>
-              {L('Mức độ nhớ', 'Memory levels')}
-            </Text>
-            <View style={{ backgroundColor: 'rgba(255, 255, 255, 0.2)', paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999 }}>
-              <Text style={{ fontSize: 12, color: '#FFFFFF', fontWeight: '700' }}>
-                {L(`${levels.dueCount} từ đến hạn ôn`, `${levels.dueCount} words due`)}
-              </Text>
-            </View>
-          </View>
-
-          {/* Biểu đồ 5 cột mức độ nhớ */}
-          <View
-            style={{
-              flexDirection: 'row',
-              alignItems: 'flex-end',
-              justifyContent: 'space-between',
-              height: 100,
-              marginTop: 18,
-            }}
-          >
+          <View style={{ flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'space-between', height: 128, marginTop: 4 }}>
             {[
-              { key: 'unmemorized', label: L('Chưa nhớ', 'Not yet'), count: levels.unmemorized, color: 'rgba(255, 255, 255, 0.45)' },
-              { key: 'needLearning', label: L('Cần học', 'To learn'), count: levels.needLearning, color: '#F3F0FB' },
-              { key: 'forgetful', label: L('Hay quên', 'Often forgot'), count: levels.forgetful, color: '#FECACA' },
-              { key: 'temporary', label: L('Nhớ tạm', 'Short-term'), count: levels.temporary, color: '#FDE047' },
-              { key: 'mastered', label: L('Nhớ sâu', 'Long-term'), count: levels.mastered, color: '#86EFAC' },
+              { key: 'unmemorized', label: L('Chưa nhớ', 'Not yet'), count: levels.unmemorized, color: '#C9C4E8' },
+              { key: 'needLearning', label: L('Cần học', 'To learn'), count: levels.needLearning, color: NEON_COLORS.violet },
+              { key: 'forgetful', label: L('Hay quên', 'Often forgot'), count: levels.forgetful, color: NEON_COLORS.pink },
+              { key: 'temporary', label: L('Nhớ tạm', 'Short-term'), count: levels.temporary, color: NEON_COLORS.gold },
+              { key: 'mastered', label: L('Nhớ sâu', 'Long-term'), count: levels.mastered, color: NEON_COLORS.cyan },
             ].map((col) => {
-              const h = col.count > 0 ? Math.max(14, (col.count / maxLevel) * 60) : 6;
+              const h = col.count > 0 ? Math.max(14, (col.count / maxLevel) * 72) : 6;
               return (
                 <View key={col.key} style={{ alignItems: 'center', flex: 1, marginHorizontal: 2 }}>
-                  <Text style={{ fontSize: 12, fontWeight: '600', color: '#FFFFFF', marginBottom: 4 }}>
-                    {col.count}
-                  </Text>
-                  <View
-                    style={{
-                      width: '100%',
-                      maxWidth: 32,
-                      height: h,
-                      borderRadius: 5,
-                      backgroundColor: col.color,
-                    }}
-                  />
-                  <Text style={{ fontSize: 12, color: 'rgba(255, 255, 255, 0.9)', marginTop: 6, fontWeight: '600' }}>
-                    {col.label}
-                  </Text>
+                  <PixelText size={24} color={NEON_COLORS.indigo}>{col.count}</PixelText>
+                  <View style={{ width: '100%', maxWidth: 34, height: h, marginTop: 4, borderRadius: 6, backgroundColor: col.color, borderWidth: 2, borderColor: 'rgba(42,34,181,0.35)' }} />
+                  <Text className="font-nun-strong" style={{ fontSize: 13, color: '#4B4775', marginTop: 6, textAlign: 'center' }}>{col.label}</Text>
                 </View>
               );
             })}
           </View>
-        </View>
+        </NeonWindow>
 
-        {/* Khối 2: Dự báo ôn tập 7 ngày tới */}
-        <View
-          style={{
-            flex: 1,
-            backgroundColor: themedHex('#8B6CF0'),
-            backgroundImage: 'linear-gradient(105deg, #D9BC7F 0%, #6A4BD9 100%)',
-            boxShadow: '0 8px 24px rgba(168,132,63, 0.28)',
-            borderRadius: 20,
-            padding: 20,
-            borderWidth: 1,
-            borderColor: 'rgba(255, 255, 255, 0.25)',
-          } as never}
+        <NeonWindow
+          style={{ flex: 1 }}
+          title={L('Dự báo 7 ngày tới', 'Next 7 days')}
+          badge={dueEntries.length > 0 ? L('Ôn hôm nay', 'Review today') : undefined}
+          icon="rocket"
         >
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-            <View aria-hidden>
-              <SealIcon name="calendar" color="#22A06B" size={34} />
-            </View>
-            <Text style={{ fontSize: 15, fontWeight: '700', color: '#FFFFFF', flex: 1 }}>
-              {L('Dự báo ôn tập 7 ngày tới', 'Review forecast, next 7 days')}
-            </Text>
-            {dueEntries.length > 0 ? (
-              <View aria-hidden>
-                <Label text={L('Ôn hôm nay', 'Review today')} color="#F2B632" tilt={5} size={11} />
-              </View>
-            ) : null}
-          </View>
-
-          {/* Biểu đồ 7 ngày */}
-          <View
-            style={{
-              flexDirection: 'row',
-              alignItems: 'flex-end',
-              justifyContent: 'space-between',
-              height: 100,
-              marginTop: 18,
-            }}
-          >
+          <View style={{ flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'space-between', height: 128, marginTop: 4 }}>
             {forecast.map((item) => {
-              const h = item.count > 0 ? Math.max(14, (item.count / maxForecast) * 60) : 6;
+              const h = item.count > 0 ? Math.max(14, (item.count / maxForecast) * 72) : 6;
               const isToday = item.isToday;
-
               return (
                 <View key={item.dateKey} style={{ alignItems: 'center', flex: 1, marginHorizontal: 2 }}>
-                  <Text
-                    style={{
-                      fontSize: 12,
-                      fontWeight: '600',
-                      color: isToday ? '#FFFFFF' : 'rgba(255, 255, 255, 0.85)',
-                      marginBottom: 4,
-                    }}
-                  >
-                    {item.count}
-                  </Text>
-                  <View
-                    style={{
-                      width: '100%',
-                      maxWidth: 30,
-                      height: h,
-                      borderRadius: 5,
-                      backgroundColor: isToday ? '#FFFFFF' : 'rgba(255, 255, 255, 0.4)',
-                    }}
-                  />
-                  <Text
-                    style={{
-                      fontSize: 12,
-                      color: isToday ? '#FFFFFF' : 'rgba(255, 255, 255, 0.85)',
-                      fontWeight: isToday ? '700' : '500',
-                      marginTop: 6,
-                    }}
-                  >
+                  <PixelText size={24} color={isToday ? '#B07A00' : NEON_COLORS.indigo}>{item.count}</PixelText>
+                  <View style={{ width: '100%', maxWidth: 30, height: h, marginTop: 4, borderRadius: 6, backgroundColor: isToday ? NEON_COLORS.gold : NEON_COLORS.violet, opacity: isToday ? 1 : 0.75, borderWidth: 2, borderColor: 'rgba(42,34,181,0.35)' }} />
+                  <Text className="font-nun-strong" style={{ fontSize: 13, color: isToday ? '#2B1D00' : '#4B4775', marginTop: 6 }}>
                     {en ? (WEEKDAY_EN[WEEKDAY_LABELS.indexOf(item.dayLabel)] ?? item.dayLabel) : item.dayLabel}
                   </Text>
                 </View>
               );
             })}
           </View>
-        </View>
+        </NeonWindow>
       </View>
 
       {/* Thanh tìm kiếm & lọc */}
