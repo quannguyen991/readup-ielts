@@ -23,7 +23,10 @@ export type ClipCache = {
   get(url: string): string | undefined;
   /** Tải nền (bỏ qua nếu đã có / đang tải / vừa hỏng). */
   prefetch(url: string): void;
-  /** Tải và chờ xong; trả blob URL hoặc null nếu lỗi. */
+  /**
+   * Tải và chờ xong; trả blob URL hoặc null nếu lỗi. Nếu clip đang nằm chờ trong hàng tải nền
+   * thì đưa lên đầu hàng, để clip đang cần không phải đợi các clip khác.
+   */
   load(url: string): Promise<string | null>;
   size(): number;
 };
@@ -37,43 +40,52 @@ export function createClipCache(deps: CacheDeps = {}): ClipCache {
   const store = new Map<string, string>(); // thứ tự chèn = thứ tự dùng gần nhất
   const inflight = new Map<string, Promise<string | null>>();
   const failed = new Set<string>();
-  const queue: (() => void)[] = [];
+  const queue: { url: string; go: () => void }[] = [];
   let active = 0;
 
   const pump = () => {
     while (active < concurrency && queue.length) {
       active += 1;
-      queue.shift()!();
+      queue.shift()!.go();
     }
+  };
+
+  /** Đưa clip đang chờ trong hàng lên đầu (nếu chưa bắt đầu tải). */
+  const bump = (url: string) => {
+    const i = queue.findIndex((q) => q.url === url);
+    if (i > 0) queue.unshift(...queue.splice(i, 1));
   };
 
   const run = (url: string): Promise<string | null> =>
     new Promise((resolve) => {
-      queue.push(() => {
-        (async () => {
-          try {
-            if (!f) return null;
-            const res = await f(url);
-            if (!res.ok) throw new Error(String((res as { status?: number }).status ?? 'http'));
-            const blobUrl = mk(await res.blob());
-            store.set(url, blobUrl);
-            while (store.size > cap) {
-              const [oldKey, oldVal] = store.entries().next().value as [string, string];
-              store.delete(oldKey);
-              // Có thể đang phát clip cũ này: thu hồi muộn.
-              setTimeout(() => rv(oldVal), 60_000);
+      queue.push({
+        url,
+        go: () => {
+          (async () => {
+            try {
+              if (!f) return null;
+              const res = await f(url);
+              if (!res.ok) throw new Error(String((res as { status?: number }).status ?? 'http'));
+              const blobUrl = mk(await res.blob());
+              store.set(url, blobUrl);
+              while (store.size > cap) {
+                const [oldKey, oldVal] = store.entries().next().value as [string, string];
+                store.delete(oldKey);
+                // Có thể đang phát clip cũ này: thu hồi muộn.
+                setTimeout(() => rv(oldVal), 60_000);
+              }
+              return blobUrl;
+            } catch {
+              failed.add(url);
+              return null;
             }
-            return blobUrl;
-          } catch {
-            failed.add(url);
-            return null;
-          }
-        })().then((r) => {
-          inflight.delete(url);
-          active -= 1;
-          resolve(r);
-          pump();
-        });
+          })().then((r) => {
+            inflight.delete(url);
+            active -= 1;
+            resolve(r);
+            pump();
+          });
+        },
       });
       pump();
     });
@@ -98,7 +110,9 @@ export function createClipCache(deps: CacheDeps = {}): ClipCache {
       if (hit) return Promise.resolve(hit);
       if (failed.has(url)) return Promise.resolve(null);
       let p = inflight.get(url);
-      if (!p) {
+      if (p) {
+        bump(url);
+      } else {
         p = run(url);
         inflight.set(url, p);
       }

@@ -69,3 +69,24 @@ test('giới hạn số yêu cầu song song', async () => {
   await Promise.all(['/a', '/b', '/c', '/d', '/e'].map((u) => c.load(u)));
   assert.equal(peak, 2);
 });
+
+test('clip đang chờ trong hàng tải nền được đưa lên đầu khi cần phát ngay', async () => {
+  const order: string[] = [];
+  const c = createClipCache({
+    concurrency: 1,
+    fetch: async (u: string) => {
+      order.push(u);
+      await new Promise((r) => setTimeout(r, 5));
+      return { ok: true, blob: async () => new Blob([u]) };
+    },
+    createObjectURL: (b: Blob) => `blob:${b.size}`,
+    revokeObjectURL: () => undefined,
+  });
+  c.prefetch('/w1.mp3');
+  c.prefetch('/w2.mp3');
+  c.prefetch('/w3.mp3');
+  const needed = c.load('/w3.mp3');
+  await needed;
+  await new Promise((r) => setTimeout(r, 30));
+  assert.deepEqual(order, ['/w1.mp3', '/w3.mp3', '/w2.mp3']);
+});

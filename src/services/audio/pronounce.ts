@@ -195,10 +195,15 @@ export async function playClipUrl(
       }
     }
     // Có sẵn trong RAM thì phát luôn bản đó; chưa có thì phát thẳng từ mạng và tải nền để lần sau tức thì.
-    const cached = clipCache.get(url);
+    // Có trong RAM thì phát luôn; chưa có thì đợi đúng bản đang tải (được đưa lên đầu hàng) — không tải trùng
+    // từ mạng. Quá 1,2 giây chưa xong thì phát thẳng từ mạng cho kịp.
+    let src: string | null = clipCache.get(url) ?? null;
+    if (!src) {
+      src = await Promise.race([clipCache.load(url), new Promise<null>((res) => setTimeout(() => res(null), 1200))]);
+      if (my !== token) return { ok: false, blocked: false };
+    }
     a.preload = 'auto';
-    a.src = cached ?? url;
-    if (!cached) clipCache.prefetch(url);
+    a.src = src ?? url;
     if (new URLSearchParams(window.location.search).has('audioDebug')) {
       for (const event of ['playing', 'ended', 'error']) {
         a.addEventListener(event, () => tracePlayback(playingAudio, event), { once: true });
