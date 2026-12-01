@@ -20,6 +20,7 @@ import type { Mistake } from "@/services/vocab/mistake";
 import { color } from "@/theme/tokens";
 import { SkyEffect } from "@/components/effects/SkyEffect";
 import { useL } from "@/i18n/useL";
+import { WordExtras } from "@/components/vocab/WordExtras";
 
 /**
  * Bộ khung dùng chung cho các màn học một bộ từ (Học, Nghe chép, Điền câu,
@@ -480,9 +481,11 @@ function splitList(s: string | undefined): string[] {
  *
  *   ✓ Chính xác  |  ✗ Chưa đúng · Đáp án: …          loại từ · /phiên âm/ 🔊
  *   Nghĩa     (chỉ khi đề + phương án chưa hiện nghĩa tiếng Việt)
- *   Ví dụ     MỘT câu, từ đang học in đậm           🔊
- *   Đồng nghĩa / Trái nghĩa / Hay đi cùng   chip nhỏ (chỉ khi có)
- *   Dễ nhầm   chỉ khi chọn nhầm sang một từ khác
+ *   Ví dụ     HAI câu (câu của bộ + một câu khác), từ đang học in đậm, nghe + dịch từng câu
+ *   Đồng nghĩa   một dòng riêng, chip bấm được để tra từ
+ *   Trái nghĩa   một dòng riêng, chip bấm được để tra từ
+ *   Hay đi cùng  chip nhỏ (chỉ khi có)
+ * (Dòng "Dễ nhầm" đã bỏ theo yêu cầu 01/12/2026.)
  *
  * - "Đáp án: …" chỉ in khi đáp án CHƯA lộ ở chỗ khác (câu gõ / nghe); câu chọn đã tô sẵn phương án đúng.
  * - Không có hàng "Từ": phiên âm + loại từ + nút nghe nằm cùng dòng với kết quả (tắt bằng `pron={false}`
@@ -520,7 +523,6 @@ export function FeedbackPanel({
   const { L } = useL();
   const t = useStudyTheme();
   const tone = ok ? t.good : t.bad;
-  const confused = !ok && mistake?.kind === "other_word" ? mistake.confused : undefined;
   const colloc = splitList(word.collocation);
   return (
     <Appear>
@@ -567,22 +569,8 @@ export function FeedbackPanel({
               <Text className="font-sans text-body text-ink">{word.meaningVi}</Text>
             </FbRow>
           ) : null}
-          {word.example ? (
-            <FbRow label={L("Ví dụ", "Example")}>
-              <ExampleSentence example={word.example} word={word.word} />
-            </FbRow>
-          ) : null}
-          <ChipRow label={L("Đồng nghĩa", "Synonyms")} items={(word.synonyms ?? []).slice(0, 5)} />
-          <ChipRow label={L("Trái nghĩa", "Antonyms")} items={(word.antonyms ?? []).slice(0, 5)} />
+          <WordExtras word={word.word} example={word.example} synonyms={word.synonyms} antonyms={word.antonyms} labelWidth={FB_LABEL_W} dark={t.dark} />
           <ChipRow label={L("Hay đi cùng", "Collocations")} items={colloc} />
-          {confused ? (
-            <FbRow label={L("Dễ nhầm", "Confused")}>
-              <Text className="font-sans text-body text-ink">
-                <Text className="font-semi">{word.word}</Text> ({word.meaningVi}) ≠{" "}
-                <Text className="font-semi">{confused.word}</Text> ({confused.meaningVi})
-              </Text>
-            </FbRow>
-          ) : null}
         </View>
         <PrimaryButton label={nextLabel ?? L("Tiếp tục", "Continue")} hint="Enter" onPress={onNext} color="#2B3A55" />
       </View>

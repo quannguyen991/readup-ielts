@@ -6,6 +6,8 @@ import { resolveWord, type ResolvedWord } from '@/services/dictionary/word-looku
 import { pronounce } from '@/services/audio/pronounce';
 import { addMyWord, findMyWord, undoMyWord } from '@/services/vocab/my-words';
 import { useVocabStore } from '@/store/useVocabStore';
+import { examplesFor, relatedFor } from '@/services/vocab/word-extras';
+import { WordExtrasRows } from '@/components/vocab/WordExtrasRows';
 import { color } from '@/theme/tokens';
 import { currentLocale, pick, useL } from '@/i18n/useL';
 
@@ -58,8 +60,21 @@ export function TappableSentence({
   );
 }
 
-function WordInfoModal({ word, sentence, source, onClose }: { word: string; sentence: string; source?: string; onClose: () => void }) {
+/**
+ * Thẻ tra một từ. Ngoài nghĩa còn có hai câu ví dụ và hai dòng Đồng nghĩa / Trái nghĩa; bấm một từ ở hai dòng đó thì
+ * thẻ chuyển sang tra từ ấy (nút ← quay lại từ trước).
+ */
+export function WordInfoModal({ word: firstWord, sentence: firstSentence, source, onClose }: { word: string; sentence: string; source?: string; onClose: () => void }) {
   const { L } = useL();
+  const [trail, setTrail] = useState<string[]>([firstWord]);
+  const word = trail[trail.length - 1]!;
+  const sentence = trail.length === 1 ? firstSentence : '';
+  const extras = useMemo(() => ({ examples: examplesFor(word), ...relatedFor(word) }), [word]);
+  const goTo = useCallback((w: string) => {
+    setTrail((t) => [...t, w]);
+    setState('loading');
+    setData(null);
+  }, []);
   const [data, setData] = useState<ResolvedWord | null>(null);
   const [state, setState] = useState<'loading' | 'done' | 'failed'>('loading');
   const [attempt, setAttempt] = useState(0);
@@ -112,9 +127,19 @@ function WordInfoModal({ word, sentence, source, onClose }: { word: string; sent
       <Pressable accessibilityLabel={L('Đóng', 'Close')} onPress={onClose} style={{ flex: 1, backgroundColor: 'rgba(15,23,42,0.35)', alignItems: 'center', justifyContent: 'center', padding: 20 }}>
         <Pressable
           onPress={() => undefined}
-          style={{ width: '100%', maxWidth: 360, borderRadius: 20, backgroundColor: '#FFFFFF', padding: 16 }}
+          style={{ width: '100%', maxWidth: 420, maxHeight: '88%', overflow: 'auto' as never, borderRadius: 20, backgroundColor: '#FFFFFF', padding: 16 }}
         >
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            {trail.length > 1 ? (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={L('Quay lại từ trước', 'Back to previous word')}
+                onPress={() => setTrail((t) => t.slice(0, -1))}
+                style={{ width: 36, height: 36, borderRadius: 999, alignItems: 'center', justifyContent: 'center', backgroundColor: '#F3F0FB' }}
+              >
+                <Icon name="chevron-left" size={18} color="#475569" />
+              </Pressable>
+            ) : null}
             <Text className="font-heavy" numberOfLines={2} style={{ flex: 1, fontSize: 20, color: '#0F172A' }}>
               {word}
             </Text>
@@ -175,6 +200,12 @@ function WordInfoModal({ word, sentence, source, onClose }: { word: string; sent
                   {data.definitionGeneral}
                 </Text>
               ) : null}
+            </View>
+          ) : null}
+
+          {extras.examples.length > 0 || extras.synonyms.length > 0 || extras.antonyms.length > 0 ? (
+            <View style={{ marginTop: 12, paddingTop: 12, borderTopWidth: 1, borderTopColor: '#EEF0F6' }}>
+              <WordExtrasRows word={word} examples={extras.examples} synonyms={extras.synonyms} antonyms={extras.antonyms} onLookup={goTo} compact />
             </View>
           ) : null}
 

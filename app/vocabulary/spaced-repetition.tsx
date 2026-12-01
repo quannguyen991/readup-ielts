@@ -11,7 +11,7 @@ import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { pronounce } from '@/services/audio/pronounce';
-import { ExampleSentence } from '@/components/vocab/ExampleSentence';
+import { WordExtras } from '@/components/vocab/WordExtras';
 import { useVocabStore, type VocabEntry } from '@/store/useVocabStore';
 import { useTopicStudyStore } from '@/store/useTopicStudyStore';
 import { useStudyStore } from '@/store/useStudyStore';
@@ -49,6 +49,9 @@ export default function SpacedRepetitionScreen() {
 
   const [search, setSearch] = useState('');
   const [filterMode, setFilterMode] = useState<'all' | 'due' | 'forgetful' | 'mastered'>('all');
+  // Số thẻ đang hiện: mỗi thẻ có đủ ví dụ + đồng/trái nghĩa nên hiện từng đợt 30.
+  const [shown, setShown] = useState(30);
+  useEffect(() => setShown(30), [search, filterMode]);
 
   // Tự động đồng bộ các từ học ở bộ chủ đề vào sổ từ FSRS nếu chưa có
   useEffect(() => {
@@ -397,7 +400,7 @@ export default function SpacedRepetitionScreen() {
 
       {/* Danh sách từ */}
       <View style={{ gap: 10 }}>
-        {wordList.map((entry) => {
+        {wordList.slice(0, shown).map((entry) => {
           return (
             <View
               key={entry.id}
@@ -410,38 +413,30 @@ export default function SpacedRepetitionScreen() {
                 paddingHorizontal: 18,
                 paddingVertical: 14,
                 flexDirection: wide ? 'row' : 'column',
-                alignItems: wide ? 'center' : 'flex-start',
+                alignItems: 'flex-start',
                 justifyContent: 'space-between',
                 gap: 12,
               } as never}
             >
-              {/* Cột trái: Từ + phiên âm + từ loại + đồng nghĩa */}
-              <View style={{ flex: wide ? 1.2 : undefined, minWidth: 0 }}>
-                <Text style={{ fontSize: 16, fontWeight: '700', color: '#0F172A' }}>
-                  {entry.word}
-                </Text>
-                <Text style={{ fontSize: 12, color: '#64748B', marginTop: 3 }}>
-                  {entry.partOfSpeech ?? 'word'}
-                  {entry.phonetic ? ` · ${entry.phonetic}` : ''}
-                  {entry.synonyms?.length ? ` · ${entry.synonyms.slice(0, 2).join(', ')}` : ''}
-                  {entry.antonyms?.length ? L(` (Trái nghĩa: ${entry.antonyms.slice(0, 2).join(', ')})`, ` (Antonyms: ${entry.antonyms.slice(0, 2).join(', ')})`) : ''}
-                </Text>
-              </View>
-
-              {/* Cột giữa: Nghĩa tiếng Việt + ví dụ */}
-              <View style={{ flex: wide ? 1.8 : undefined, minWidth: 0 }}>
-                <Text style={{ fontSize: 13, fontWeight: '600', color: '#1E293B' }}>
+              {/* Dòng đầu: từ, phiên âm, từ loại, nghĩa */}
+              <View style={{ flex: 1, minWidth: 0 }}>
+                <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'baseline', columnGap: 10, rowGap: 2 }}>
+                  <Text style={{ fontSize: 18, fontWeight: '800', color: '#0F172A' }}>{entry.word}</Text>
+                  <Text style={{ fontSize: 13, color: '#64748B' }}>
+                    {entry.partOfSpeech ?? 'word'}
+                    {entry.phonetic ? ` · ${entry.phonetic}` : ''}
+                  </Text>
+                </View>
+                <Text style={{ marginTop: 4, fontSize: 15, fontWeight: '700', color: '#1E293B' }}>
                   {entry.definitionVi ?? entry.definitionGeneral ?? '—'}
                 </Text>
-                {entry.exampleSentence ? (
-                  <View style={{ marginTop: 3 }}>
-                    <ExampleSentence example={entry.exampleSentence} word={entry.word} className="font-sans text-label text-muted" />
-                  </View>
-                ) : null}
+                <View style={{ marginTop: 12, paddingTop: 12, borderTopWidth: 1, borderTopColor: '#EEF0F6' }}>
+                  <WordExtras word={entry.word} example={entry.exampleSentence} synonyms={entry.synonyms} antonyms={entry.antonyms} labelWidth={wide ? 96 : 80} />
+                </View>
               </View>
 
               {/* Cột phải: Thời gian + nút phát âm */}
-              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, alignSelf: wide ? 'center' : 'flex-end' }}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, alignSelf: wide ? 'flex-start' : 'flex-end' }}>
                 {(() => {
                   const b = dueLabel(entry);
                   return b ? (
@@ -470,6 +465,18 @@ export default function SpacedRepetitionScreen() {
             </View>
           );
         })}
+
+        {wordList.length > shown ? (
+          <Pressable
+            accessibilityRole="button"
+            onPress={() => setShown((n) => n + 30)}
+            style={{ alignSelf: 'center', marginTop: 4, minHeight: 44, paddingHorizontal: 22, justifyContent: 'center', borderRadius: 999, borderWidth: 2, borderColor: '#2A22B5', backgroundColor: '#FFFFFF' }}
+          >
+            <Text style={{ fontSize: 14, fontWeight: '800', color: '#2A22B5' }}>
+              {L(`Hiện thêm (${wordList.length - shown} từ)`, `Show more (${wordList.length - shown} words)`)}
+            </Text>
+          </Pressable>
+        ) : null}
 
         {wordList.length === 0 ? (
           <View className="items-center rounded-2xl bg-surfaceAlt px-4 py-12">
