@@ -33,7 +33,7 @@ export function daysBetween(a: string, b: string): number {
 }
 
 /** Trần mềm: số từ đến hạn mỗi ngày mà bộ cân tải cố giữ (ưu tiên ngày còn chỗ trong cửa sổ). */
-export const DAILY_CAP = 40;
+export const DAILY_CAP = 60;
 
 /** Cửa sổ [sớm nhất, muộn nhất] (số ngày kể từ lần ôn này) cho khoảng cách chuẩn `ideal`. */
 export function windowOf(ideal: number): [number, number] {

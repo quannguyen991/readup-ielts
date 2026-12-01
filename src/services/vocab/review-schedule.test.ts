@@ -187,7 +187,7 @@ test('từ sai: ôn lại ngày mai (tối đa ngày kia khi mai đã quá đầ
   assert.equal(a.due, '2026-10-03');
   const again = nextReview(a, false, today, { [a.due]: 5 });
   assert.deepEqual(again, a);
-  const crowded = nextReview(undefined, false, today, { '2026-10-03': 120 });
+  const crowded = nextReview(undefined, false, today, { '2026-10-03': DAILY_CAP * 2.5 });
   assert.equal(crowded.due, '2026-10-04');
 });
 
