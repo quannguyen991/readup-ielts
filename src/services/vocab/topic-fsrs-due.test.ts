@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import { NOTEBOOK_SLUG } from '@/data/study-decks';
-import { NOTEBOOK_DECK } from './fsrs-due';
+import { NOTEBOOK_DECK, spreadBacklog } from './fsrs-due';
 import { dueByBaseDeckToday, dueBySlugToday, dueEntriesToday, dueLemmasToday, entryInWords, forecastFsrs, studiedLemmas, type VocabSlice } from './topic-fsrs';
 
 const NOW = new Date(2026, 9, 30, 9, 0, 0); // 30/10/2026 09:00 giờ máy
@@ -99,4 +99,27 @@ test('theo bộ gốc: gộp các cấp, bỏ từ trùng, bỏ mục không thu
   const by = dueByBaseDeckToday(s, NOW);
   assert.deepEqual(Object.keys(by), ['education']);
   assert.deepEqual([...by.education!].sort(), ['campus', 'degree']);
+});
+
+test('dàn tồn đọng: hôm nay giữ cap từ quá hạn lâu nhất, phần dư sang các ngày sau không quá cap', () => {
+  const items = [] as { id: string; word: string; articleId: string | null; due: string }[];
+  for (let i = 0; i < 25; i += 1) items.push({ id: `o${i}`, word: `old${i}`, articleId: null, due: at(-30 + i, 9) });
+  items.push({ id: 'f1', word: 'future1', articleId: null, due: at(1, 9) }); // ngày mai đã có 1 từ
+  const s = slice(items);
+  const out = spreadBacklog(s, NOW, 10);
+  const today = dueEntriesToday(out, NOW).map((e) => e.id).sort();
+  assert.equal(today.length, 10);
+  assert.ok(today.includes('o0') && !today.includes('o24'), 'giữ từ quá hạn lâu nhất');
+  const perDay: Record<string, number> = {};
+  for (const e of Object.values(out.entries)) {
+    const d = new Date(out.cards[`${e.id}:word_to_meaning`]!.due);
+    const k = `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`;
+    perDay[k] = (perDay[k] ?? 0) + 1;
+    const all = ['meaning_to_word', 'cloze', 'multiple_choice'].map((kind) => out.cards[`${e.id}:${kind}`]!.due);
+    assert.ok(all.every((x) => x === out.cards[`${e.id}:word_to_meaning`]!.due), 'bốn thẻ cùng ngày');
+  }
+  assert.ok(Object.values(perDay).every((n) => n <= 10));
+  assert.equal(Object.values(perDay).reduce((a, b) => a + b, 0), 26);
+  // Chạy lại không đổi gì.
+  assert.equal(spreadBacklog(out, NOW, 10), out);
 });

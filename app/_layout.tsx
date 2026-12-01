@@ -3,6 +3,8 @@ import '@/lib/nativewind-interop';
 
 import React, { useEffect, useState } from 'react';
 import { useTopicStudyStore } from '@/store/useTopicStudyStore';
+import { useVocabStore } from '@/store/useVocabStore';
+import { spreadBacklog } from '@/services/vocab/fsrs-due';
 import { Slot, usePathname } from 'expo-router';
 import Head from 'expo-router/head';
 import { StatusBar } from 'expo-status-bar';
@@ -80,6 +82,25 @@ export default function RootLayout() {
   // Sau khi đọc xong dữ liệu máy: chuyển lịch Leitner cũ sang thẻ FSRS chung (một lần, có sao lưu).
   useEffect(() => {
     if (hydrated) useTopicStudyStore.getState().migrateToSingleSchedule();
+  }, [hydrated]);
+  // Tồn đọng ôn: hôm nay tối đa DAILY_CAP từ, phần dư dàn sang các ngày sau. Chạy lúc mở app, sau mỗi lần thẻ đổi
+  // (ôn xong, đồng bộ về) và mỗi 10 phút (qua nửa đêm thì tồn đọng mới cũng được dàn).
+  useEffect(() => {
+    if (!hydrated) return;
+    const run = () => {
+      const v = useVocabStore.getState();
+      const next = spreadBacklog({ entries: v.entries, cards: v.cards }, new Date());
+      if (next.cards !== v.cards) useVocabStore.setState({ cards: next.cards });
+    };
+    run();
+    const unsub = useVocabStore.subscribe((s, prev) => {
+      if (s.cards !== prev.cards) run();
+    });
+    const timer = setInterval(run, 10 * 60_000);
+    return () => {
+      unsub();
+      clearInterval(timer);
+    };
   }, [hydrated]);
   const themeId = useRewardStore((s) => s.theme);
   const paletteKey = hydrated && themeId === 'theme-chiikawa' ? 'chiikawa' : hydrated && themeId === 'theme-pixel' ? 'pixel' : hydrated && themeId === 'theme-cyber' ? 'cyber' : 'classic';

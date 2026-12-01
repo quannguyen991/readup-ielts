@@ -9,7 +9,7 @@
  * Việc "mã này có phải bộ học được không" do nơi gọi truyền vào.
  */
 import type { VocabEntry } from '@/store/useVocabStore';
-import { addDays } from './review-schedule';
+import { addDays, DAILY_CAP } from './review-schedule';
 import { CARD_KINDS, cardKey, type StoredCard } from './schedule';
 
 export type VocabSlice = { entries: Record<string, VocabEntry>; cards: Record<string, StoredCard> };
@@ -36,6 +36,39 @@ function earliestDue(state: VocabSlice, e: VocabEntry): Date | null {
     best = best === null ? t : Math.min(best, t);
   }
   return best === null ? null : new Date(best);
+}
+
+/**
+ * DÀN TỒN ĐỌNG: hôm nay giữ tối đa `cap` từ đến hạn (quá hạn lâu nhất trước), số còn lại lùi sang các ngày sau,
+ * mỗi ngày không quá `cap` từ (tính cả từ đã xếp sẵn ngày đó). Bốn thẻ của một từ lùi cùng một ngày, 08:00 giờ máy.
+ * Chạy lại bao nhiêu lần cũng được; không có gì phải lùi thì trả về đúng `state` cũ.
+ */
+export function spreadBacklog(state: VocabSlice, now: Date, cap = DAILY_CAP): VocabSlice {
+  const today = dayKeyOf(now);
+  const load: Record<string, number> = {};
+  const backlog: { id: string; t: number }[] = [];
+  for (const e of Object.values(state.entries ?? {})) {
+    const d = earliestDue(state, e);
+    if (!d) continue;
+    const day = dayKeyOf(d);
+    if (day <= today) backlog.push({ id: e.id, t: d.getTime() });
+    else load[day] = (load[day] ?? 0) + 1;
+  }
+  if (backlog.length <= cap) return state;
+  backlog.sort((a, b) => a.t - b.t);
+  const cards = { ...state.cards };
+  const dayAt = (offset: number) => new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset, 8, 0, 0, 0);
+  let offset = 1;
+  for (const { id } of backlog.slice(cap)) {
+    while ((load[dayKeyOf(dayAt(offset))] ?? 0) >= cap) offset += 1;
+    const day = dayAt(offset);
+    load[dayKeyOf(day)] = (load[dayKeyOf(day)] ?? 0) + 1;
+    for (const kind of CARD_KINDS) {
+      const key = cardKey(id, kind);
+      if (cards[key]) cards[key] = { ...cards[key]!, due: day.toISOString() };
+    }
+  }
+  return { entries: state.entries, cards };
 }
 
 /** Các mục có thẻ đến hạn không muộn hơn `endMs` (mili giây). */
