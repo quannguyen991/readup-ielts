@@ -87,3 +87,20 @@ test('tải theo ngày không tính chính từ đang xếp', () => {
   const load = dueLoadByDay(cards as never, 'a');
   assert.equal(Object.values(load).reduce((x, y) => x + y, 0), 1);
 });
+
+test('ôn ở Sổ từ (không có dữ liệu bộ tĩnh) vẫn chấm vào mục đã có: từ hết đến hạn hôm nay', () => {
+  if (!topicWordInfo(SLUG, WORD)) return;
+  const learnedAt = new Date('2026-10-01T08:00:00Z');
+  const now = new Date('2026-12-01T08:00:00Z');
+  const id = topicEntryId(SLUG, WORD);
+  const learned = gradeTopicWord(empty, SLUG, WORD, true, learnedAt);
+  // Đã quá hạn vào hôm nay.
+  assert.ok(new Date(learned.cards[cardKey(id, 'word_to_meaning')]!.due).getTime() < now.getTime());
+  const reviewed = gradeTopicWord(learned, 'so-tu', WORD.toUpperCase(), true, now);
+  assert.notEqual(reviewed, learned);
+  const due = new Date(reviewed.cards[cardKey(id, 'word_to_meaning')]!.due);
+  const endOfToday = new Date(now);
+  endOfToday.setHours(23, 59, 59, 999);
+  assert.ok(due.getTime() > endOfToday.getTime(), `ngày ôn mới ${due.toISOString()} phải sau hôm nay`);
+  assert.equal(Object.keys(reviewed.entries).length, 1);
+});

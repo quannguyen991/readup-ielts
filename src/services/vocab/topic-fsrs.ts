@@ -75,8 +75,16 @@ function seedEntry(state: VocabSlice, slug: string, info: TopicWordInfo, now: Da
  */
 export function gradeTopicWord(state: VocabSlice, slug: string, word: string, correct: boolean, now: Date): VocabSlice {
   const info = topicWordInfo(slug, word);
-  if (!info) return state;
-  const seeded = seedEntry(state, slug, info, now, now);
+  let seeded: { id: string; state: VocabSlice };
+  if (info) seeded = seedEntry(state, slug, info, now, now);
+  else {
+    // Bộ không có dữ liệu tĩnh (Sổ từ, "Ôn ngay", "Trộn thẻ để ôn"): chấm thẳng vào mục đã có cùng từ gốc.
+    // Trước 01/12/2026 nhánh này trả nguyên trạng thái nên ôn ở Sổ từ không dời lịch, số từ đến hạn không giảm.
+    const lemma = word.trim().toLowerCase();
+    const existing = Object.values(state.entries).find((e) => String(e.lemma ?? e.word ?? '').trim().toLowerCase() === lemma);
+    if (!existing) return state;
+    seeded = { id: existing.id, state };
+  }
   const id = seeded.id;
   const rating = correct ? 3 : 1;
   let cards = seeded.state.cards;
