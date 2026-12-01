@@ -94,7 +94,14 @@ export function gradeTopicWord(state: VocabSlice, slug: string, word: string, co
     cards = { ...cards, [outcome.key]: outcome.card };
     mastery = outcome.masteryPercent;
   }
-  const due = spreadDue(new Date(cards[cardKey(id, 'word_to_meaning')]!.due), dueLoadByDay(cards, id), now);
+  // FSRS bật bước ngắn: thẻ mới / đang học chấm "đúng" chỉ dời 1–10 phút, nên từ vẫn nằm trong số "đến hạn hôm nay".
+  // Từ đã ôn trong ngày thì dời sang ngày hôm sau trở đi (01/12/2026: ôn 30/689 từ mà số đến hạn không giảm).
+  let ideal = new Date(cards[cardKey(id, 'word_to_meaning')]!.due);
+  // Sai thì ôn lại ngày mai; đúng thì cách hai ngày (gần khoảng FSRS cho lần "Good" đầu tiên).
+  if (dayKeyOf(ideal) <= dayKeyOf(now)) {
+    ideal = new Date(now.getFullYear(), now.getMonth(), now.getDate() + (correct ? 2 : 1), 8, 0, 0, 0);
+  }
+  const due = spreadDue(ideal, dueLoadByDay(cards, id), now);
   for (const kind of CARD_KINDS) {
     const key = cardKey(id, kind);
     cards = { ...cards, [key]: { ...cards[key]!, due: due.toISOString() } };

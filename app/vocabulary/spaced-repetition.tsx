@@ -213,7 +213,9 @@ export default function SpacedRepetitionScreen() {
         <Pressable
           accessibilityRole="button"
           accessibilityLabel={L('Ôn ngay với bộ thẻ', 'Review now with flashcards')}
-          onPress={() => router.push('/vocabulary/topic/so-tu' as never)}
+          onPress={() =>
+            router.push((dueEntries.length > 0 ? { pathname: '/vocabulary/topic/so-tu', params: { due: '1' } } : '/vocabulary/topic/so-tu') as never)
+          }
           style={({ pressed }: { pressed: boolean }) => ({
             flexDirection: 'row',
             alignItems: 'center',

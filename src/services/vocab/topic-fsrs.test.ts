@@ -104,3 +104,15 @@ test('ôn ở Sổ từ (không có dữ liệu bộ tĩnh) vẫn chấm vào m�
   assert.ok(due.getTime() > endOfToday.getTime(), `ngày ôn mới ${due.toISOString()} phải sau hôm nay`);
   assert.equal(Object.keys(reviewed.entries).length, 1);
 });
+
+test('từ mới / đang học ôn trong ngày (kể cả trả lời sai) rời khỏi danh sách đến hạn hôm nay', () => {
+  if (!topicWordInfo(SLUG, WORD)) return;
+  const now = new Date(2026, 11, 1, 10, 0, 0);
+  const endOfToday = new Date(2026, 11, 1, 23, 59, 59, 999);
+  const id = topicEntryId(SLUG, WORD);
+  for (const correct of [true, false]) {
+    const once = gradeTopicWord(empty, SLUG, WORD, correct, now);
+    const due = new Date(once.cards[cardKey(id, 'word_to_meaning')]!.due);
+    assert.ok(due.getTime() > endOfToday.getTime(), `đúng=${correct}: ${due.toISOString()} phải sau hôm nay`);
+  }
+});

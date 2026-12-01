@@ -192,7 +192,7 @@ function LevelChooser({ slug, levels }: { slug: string; levels: string[] }) {
 }
 
 export default function VocabTopicScreen() {
-  const { slug, shuffle } = useLocalSearchParams<{ slug?: string; shuffle?: string }>();
+  const { slug, shuffle, due } = useLocalSearchParams<{ slug?: string; shuffle?: string; due?: string }>();
   const topic = useStudyDeck(typeof slug === 'string' ? slug : '');
   const { L, en } = useL();
 
@@ -233,13 +233,15 @@ export default function VocabTopicScreen() {
   // Chụp một lần lúc mở màn: chấm thẻ làm từ hết hạn ra khỏi danh sách, nếu không thì cả bộ xáo lại giữa chừng.
   const flashWords = useMemo(() => {
     const all = topic?.words ?? [];
-    if (shuffle !== '1') return all;
+    // "Ôn ngay" (?due=1) dùng cùng danh sách từ đến hạn nhưng không xáo; trước đây mở cả sổ từ theo thứ tự lưu,
+    // nên ôn 30 từ đầu sổ thường là từ chưa đến hạn và số "đến hạn" không giảm.
+    if (shuffle !== '1' && due !== '1') return all;
     const dueByDeck = dueBySlugToday({ entries, cards }, new Date());
     const pool = dueWordPool(dueByDeck, all, (deckSlug) => getStaticDeck(splitLevelSlug(deckSlug).base)?.words ?? [], NOTEBOOK_SLUG);
     return pool.length > 0 ? pool : all;
     // Cố ý không đưa entries/cards/topic vào mảng phụ thuộc: xem ghi chú "chụp một lần" ở trên.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [slug, shuffle, !!topic]);
+  }, [slug, shuffle, due, !!topic]);
 
   // Bộ có nhiều mức mà chưa chọn: hiện bước chọn cấp độ trước khi vào bài.
   if (typeof slug === 'string' && splitLevelSlug(slug).level === null) {
