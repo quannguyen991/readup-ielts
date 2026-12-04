@@ -21,6 +21,7 @@ import {
   WEEKDAY_LABELS,
 } from '@/services/vocab/spaced-repetition';
 import { CARD_KINDS, isDue } from '@/services/vocab/schedule';
+import { postponeAllDue } from '@/services/vocab/fsrs-due';
 import { addDays, dueDayByWord, unifiedLoad } from '@/services/vocab/review-schedule';
 import { todayKey } from '@/store/persist';
 
@@ -47,6 +48,14 @@ export default function SpacedRepetitionScreen() {
   const logWordsReviewed = useStudyStore((s) => s.logWordsReviewed);
   const logStudyTime = useStudyStore((s) => s.logStudyTime);
 
+  // Nút "Đặt lại về 0": bấm lần một để hỏi lại, lần hai mới làm (Alert không chạy trên web).
+  const [confirmReset, setConfirmReset] = useState(false);
+  const [resetDone, setResetDone] = useState<number | null>(null);
+  useEffect(() => {
+    if (!confirmReset) return;
+    const t = setTimeout(() => setConfirmReset(false), 6000);
+    return () => clearTimeout(t);
+  }, [confirmReset]);
   const [search, setSearch] = useState('');
   const [filterMode, setFilterMode] = useState<'all' | 'due' | 'forgetful' | 'mastered'>('all');
   // Số thẻ đang hiện: mỗi thẻ có đủ ví dụ + đồng/trái nghĩa nên hiện từng đợt 30.
@@ -272,6 +281,44 @@ export default function SpacedRepetitionScreen() {
             );
           })}
         </View>
+        {dueEntries.length > 0 || resetDone !== null ? (
+          <View style={{ marginTop: 12, flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 10 }}>
+            {resetDone !== null && dueEntries.length === 0 ? (
+              <Text className="font-nun-strong" style={{ fontSize: 14, color: '#6B6890' }}>
+                {L(`Đã dời ${resetDone} từ sang các ngày sau. Hôm nay còn 0 từ.`, `Moved ${resetDone} words to later days. 0 due today.`)}
+              </Text>
+            ) : (
+              <>
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel={L('Đặt lại số từ cần ôn về 0', 'Reset due words to 0')}
+                  onPress={() => {
+                    if (!confirmReset) {
+                      setConfirmReset(true);
+                      return;
+                    }
+                    const v = useVocabStore.getState();
+                    const n = dueEntries.length;
+                    const next = postponeAllDue({ entries: v.entries, cards: v.cards }, new Date());
+                    if (next.cards !== v.cards) useVocabStore.setState({ cards: next.cards });
+                    setConfirmReset(false);
+                    setResetDone(n);
+                  }}
+                  style={{ height: 40, justifyContent: 'center', paddingHorizontal: 16, borderRadius: 999, borderWidth: 2, borderColor: confirmReset ? '#D6336C' : 'rgba(42,34,181,0.35)', backgroundColor: confirmReset ? '#FFE3EC' : 'transparent' }}
+                >
+                  <Text className="font-nun-strong" style={{ fontSize: 14, color: confirmReset ? '#B0204F' : '#4B4775' }}>
+                    {confirmReset
+                      ? L(`Bấm lần nữa để dời ${dueEntries.length} từ sang ngày sau`, `Tap again to move ${dueEntries.length} words to later days`)
+                      : L('Đặt lại về 0', 'Reset to 0')}
+                  </Text>
+                </Pressable>
+                <Text className="font-nun-strong" style={{ flexShrink: 1, fontSize: 13, color: '#6B6890' }}>
+                  {L('Không xoá tiến độ: các từ chỉ được dời sang ngày sau, mỗi ngày tối đa 60 từ.', 'Progress is kept: words are only moved to later days, up to 60 a day.')}
+                </Text>
+              </>
+            )}
+          </View>
+        ) : null}
       </NeonWindow>
 
       {/* Hai khối: Mức độ nhớ & Dự báo ôn tập 7 ngày tới, cùng khung neon */}

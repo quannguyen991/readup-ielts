@@ -71,6 +71,39 @@ export function spreadBacklog(state: VocabSlice, now: Date, cap = DAILY_CAP): Vo
   return { entries: state.entries, cards };
 }
 
+/**
+ * ĐẶT LẠI VỀ 0: dời MỌI từ đang đến hạn (kể cả quá hạn) sang các ngày sau, từ ngày mai, mỗi ngày tối đa `cap` từ
+ * (tính cả từ đã xếp sẵn). Từ quá hạn lâu nhất được ôn sớm nhất. Không xoá tiến độ: chỉ đổi ngày đến hạn,
+ * độ nhớ (stability, reps…) giữ nguyên. Không có từ đến hạn thì trả về đúng `state` cũ.
+ */
+export function postponeAllDue(state: VocabSlice, now: Date, cap = DAILY_CAP): VocabSlice {
+  const today = dayKeyOf(now);
+  const load: Record<string, number> = {};
+  const due: { id: string; t: number }[] = [];
+  for (const e of Object.values(state.entries ?? {})) {
+    const d = earliestDue(state, e);
+    if (!d) continue;
+    const day = dayKeyOf(d);
+    if (day <= today) due.push({ id: e.id, t: d.getTime() });
+    else load[day] = (load[day] ?? 0) + 1;
+  }
+  if (!due.length) return state;
+  due.sort((a, b) => a.t - b.t);
+  const cards = { ...state.cards };
+  const dayAt = (offset: number) => new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset, 8, 0, 0, 0);
+  let offset = 1;
+  for (const { id } of due) {
+    while ((load[dayKeyOf(dayAt(offset))] ?? 0) >= cap) offset += 1;
+    const day = dayAt(offset);
+    load[dayKeyOf(day)] = (load[dayKeyOf(day)] ?? 0) + 1;
+    for (const kind of CARD_KINDS) {
+      const key = cardKey(id, kind);
+      if (cards[key]) cards[key] = { ...cards[key]!, due: day.toISOString() };
+    }
+  }
+  return { entries: state.entries, cards };
+}
+
 /** Các mục có thẻ đến hạn không muộn hơn `endMs` (mili giây). */
 export function dueEntriesBefore(state: VocabSlice, endMs: number): VocabEntry[] {
   return Object.values(state.entries ?? {}).filter((e) => {

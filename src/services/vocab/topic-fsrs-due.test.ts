@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import { NOTEBOOK_SLUG } from '@/data/study-decks';
-import { NOTEBOOK_DECK, spreadBacklog } from './fsrs-due';
+import { NOTEBOOK_DECK, postponeAllDue, spreadBacklog } from './fsrs-due';
 import { dueByBaseDeckToday, dueBySlugToday, dueEntriesToday, dueLemmasToday, entryInWords, forecastFsrs, studiedLemmas, type VocabSlice } from './topic-fsrs';
 
 const NOW = new Date(2026, 9, 30, 9, 0, 0); // 30/10/2026 09:00 giờ máy
@@ -122,4 +122,26 @@ test('dàn tồn đọng: hôm nay giữ cap từ quá hạn lâu nhất, phần
   assert.equal(Object.values(perDay).reduce((a, b) => a + b, 0), 26);
   // Chạy lại không đổi gì.
   assert.equal(spreadBacklog(out, NOW, 10), out);
+});
+
+test('đặt lại về 0: mọi từ đến hạn lùi sang từ ngày mai, mỗi ngày không quá cap, giữ nguyên tiến độ', () => {
+  const items = [] as { id: string; word: string; articleId: string | null; due: string; reps?: number }[];
+  for (let i = 0; i < 25; i += 1) items.push({ id: `o${i}`, word: `old${i}`, articleId: null, due: at(-30 + i, 9), reps: 3 });
+  items.push({ id: 'f1', word: 'future1', articleId: null, due: at(1, 9) });
+  const s = slice(items);
+  const out = postponeAllDue(s, NOW, 10);
+  assert.equal(dueEntriesToday(out, NOW).length, 0);
+  const perDay: Record<string, number> = {};
+  for (const e of Object.values(out.entries)) {
+    const d = new Date(out.cards[`${e.id}:word_to_meaning`]!.due);
+    const k = `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`;
+    perDay[k] = (perDay[k] ?? 0) + 1;
+  }
+  assert.ok(Object.values(perDay).every((n) => n <= 10));
+  assert.equal(Object.values(perDay).reduce((a, b) => a + b, 0), 26);
+  assert.equal((out.cards['o0:cloze'] as { reps: number }).reps, 3);
+  // từ quá hạn lâu nhất được ôn sớm nhất
+  assert.ok(out.cards['o0:cloze']!.due < out.cards['o24:cloze']!.due);
+  // không còn gì đến hạn thì không đổi
+  assert.equal(postponeAllDue(out, NOW, 10), out);
 });
