@@ -16,13 +16,13 @@ test('chưa học gì thì máy bay đứng ở Hà Nội', () => {
   assert.ok(Math.abs(p.x - WORLD_ART.hanoi.x) < 0.01 && Math.abs(p.y - WORLD_ART.hanoi.y) < 0.01);
 });
 
-test('học xong mọi thành phố thì máy bay tới Rome', () => {
+test('học xong mọi thành phố thì máy bay tới Marrakech (điểm cuối tuyến)', () => {
   const poi: Record<string, unknown> = {};
   for (const c of LEARNING_CITIES) Object.assign(poi, stars(c, 3));
   assert.equal(learningProgress({ poi } as never), 1);
   const p = positionAt(1);
-  assert.equal(p.to, 'rome');
-  assert.ok(Math.abs(p.x - WORLD_ART.rome.x) < 0.01 && Math.abs(p.y - WORLD_ART.rome.y) < 0.01);
+  assert.equal(p.to, 'marrakech');
+  assert.ok(Math.abs(p.x - WORLD_ART.marrakech.x) < 0.01 && Math.abs(p.y - WORLD_ART.marrakech.y) < 0.01);
 });
 
 test('mỗi sao kiếm được đều làm tiến độ tăng (mịn, không nhảy cóc)', () => {
@@ -49,6 +49,6 @@ test('vị trí đi liên tục dọc tuyến và không lùi', () => {
 });
 
 test('đích kế tiếp luôn nằm trên tuyến', () => {
-  assert.equal(nextStop(0), 'singapore');
+  assert.equal(nextStop(0), 'danang');
   assert.ok(FLIGHT_CHAIN.includes(nextStop(0.5)));
 });

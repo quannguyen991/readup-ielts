@@ -1,0 +1,202 @@
+[
+ {"slug":"ordering-food","title":"Gọi món ở nhà hàng","blurb":"Cách gọi món, hỏi thành phần và xin thêm đồ uống.","level":"medium","items":[
+  {"id":"tr-ordering-food-01","difficulty":"easy","vi":"Tôi xem danh sách đồ uống được không ạ?","en":"May I look at the drinks list, please?","hint":"Could I... là cách hỏi lịch sự."},
+  {"id":"tr-ordering-food-02","difficulty":"easy","vi":"Tôi muốn gọi một phần bò kho.","en":"I would like to order a beef stew.","hint":"Would like + danh từ, hoặc to + động từ."},
+  {"id":"tr-ordering-food-03","difficulty":"easy","vi":"Cho tôi thêm một cốc nước nữa.","en":"Could I have another glass of water?","hint":"Have + danh từ để xin thêm món."},
+  {"id":"tr-ordering-food-04","difficulty":"medium","vi":"Món này có chứa đậu phộng không? Tôi bị dị ứng.","en":"Does this dish contain peanuts? I'm allergic to them.","hint":"Be allergic to: bị dị ứng với."},
+  {"id":"tr-ordering-food-05","difficulty":"medium","vi":"Nếu được, tôi muốn đổi khoai tây chiên lấy rau luộc.","en":"If possible, I'd like to swap the fries for steamed vegetables.","hint":"Swap A for B: đổi A lấy B."},
+  {"id":"tr-ordering-food-06","difficulty":"medium","vi":"Chúng tôi đã đợi hơn nửa tiếng rồi, món của chúng tôi đâu?","en":"We have been waiting for over half an hour; where is our food?","hint":"Hiện tại hoàn thành tiếp diễn cho việc kéo dài đến nay."},
+  {"id":"tr-ordering-food-07","difficulty":"hard","vi":"Nếu không phiền, bạn có thể gói phần còn lại để chúng tôi mang về không?","en":"If you don't mind, could you pack up the leftovers so we can take them home?","hint":"Pack up: gói lại; if you don't mind là cách nhờ nhã nhặn."},
+  {"id":"tr-ordering-food-08","difficulty":"hard","vi":"Dù món ăn ngon, phần ăn lại quá ít so với số tiền chúng tôi trả.","en":"Although the food was delicious, the portions were too small for the price we paid.","hint":"Although + mệnh đề; too small for: quá nhỏ so với."}
+ ]},
+ {"slug":"bargaining-prices","title":"Hỏi giá và mặc cả","blurb":"Hỏi giá, hỏi về thuế và xin giảm giá khi mua sắm.","level":"medium","items":[
+  {"id":"tr-bargaining-prices-01","difficulty":"easy","vi":"Cái áo này bao nhiêu tiền vậy?","en":"How much is this shirt?","hint":"How much is...? dùng để hỏi giá."},
+  {"id":"tr-bargaining-prices-02","difficulty":"easy","vi":"Chiếc áo này có màu xanh không?","en":"Do you have this shirt in blue?","hint":"Smaller là dạng so sánh hơn của small."},
+  {"id":"tr-bargaining-prices-03","difficulty":"easy","vi":"Giảm giá được không ạ?","en":"Could you give me a discount?","hint":"Give someone a discount: giảm giá cho ai đó."},
+  {"id":"tr-bargaining-prices-04","difficulty":"medium","vi":"Giá này đã bao gồm thuế chưa?","en":"Does this price include tax?","hint":"Include: đã bao gồm; tax: thuế."},
+  {"id":"tr-bargaining-prices-05","difficulty":"medium","vi":"Nếu tôi mua hai cái, bạn có thể bớt một chút không?","en":"If I buy two, could you take a little off the price?","hint":"Take off: bớt đi một khoản tiền."},
+  {"id":"tr-bargaining-prices-06","difficulty":"medium","vi":"Tôi vẫn đang cân nhắc, cho tôi thêm chút thời gian được không?","en":"I'm still thinking it over, so could you give me some time?","hint":"Think over: cân nhắc kỹ."},
+  {"id":"tr-bargaining-prices-07","difficulty":"hard","vi":"Với mức giá này tôi không thể chấp nhận, nhưng tôi có thể trả thêm nếu thời gian bảo hành dài hơn.","en":"At this price I can't accept, but I could pay more if the warranty were longer.","hint":"Câu điều kiện loại hai: if + quá khứ, would + động từ."},
+  {"id":"tr-bargaining-prices-08","difficulty":"hard","vi":"Nếu cửa hàng không thể giảm giá, ít nhất hãy tặng tôi một túi đựng miễn phí.","en":"If the shop can't reduce the price, at least throw in a free bag for me.","hint":"Throw in: tặng kèm."}
+ ]},
+ {"slug":"doctor-visit","title":"Khám bệnh","blurb":"Mô tả triệu chứng, hỏi bác sĩ và hiểu lời dặn sau khi khám.","level":"medium","items":[
+  {"id":"tr-doctor-visit-01","difficulty":"easy","vi":"Tôi bị đau đầu từ sáng nay.","en":"I've had a headache since this morning.","hint":"Since + mốc thời gian."},
+  {"id":"tr-doctor-visit-02","difficulty":"easy","vi":"Tôi bị sốt và ho.","en":"I have a fever and a cough.","hint":"Have + tên triệu chứng."},
+  {"id":"tr-doctor-visit-03","difficulty":"easy","vi":"Bác sĩ có thể khám cho tôi không?","en":"Could the doctor see me, please?","hint":"See a patient: khám cho bệnh nhân."},
+  {"id":"tr-doctor-visit-04","difficulty":"medium","vi":"Tôi đã uống thuốc hạ sốt nhưng vẫn không đỡ hơn.","en":"I took some fever medicine, but I haven't felt any better.","hint":"Hiện tại hoàn thành cho tình trạng vẫn kéo dài."},
+  {"id":"tr-doctor-visit-05","difficulty":"medium","vi":"Tôi có cần làm xét nghiệm máu không ạ?","en":"Do I need to have a blood test?","hint":"Need to + động từ; have a test: làm xét nghiệm."},
+  {"id":"tr-doctor-visit-06","difficulty":"medium","vi":"Bác sĩ bảo tôi nên nghỉ ngơi ít nhất ba ngày.","en":"The doctor told me to rest for at least three days.","hint":"Tell someone to do: bảo ai làm gì."},
+  {"id":"tr-doctor-visit-07","difficulty":"hard","vi":"Nếu triệu chứng không cải thiện trong vài ngày, bạn nên quay lại để khám thêm.","en":"If your symptoms don't improve within a few days, you should come back for another check-up.","hint":"Câu điều kiện loại một; within: trong vòng."},
+  {"id":"tr-doctor-visit-08","difficulty":"hard","vi":"Vì tôi đang mang thai nên muốn biết thuốc này có an toàn không.","en":"Since I'm pregnant, I'd like to know whether this medicine is safe.","hint":"Whether: liệu có... hay không."}
+ ]},
+ {"slug":"bank-account","title":"Mở tài khoản ngân hàng","blurb":"Hỏi thủ tục mở tài khoản, phí dịch vụ và cách xử lý giao dịch.","level":"medium","items":[
+  {"id":"tr-bank-account-01","difficulty":"easy","vi":"Tôi muốn mở một tài khoản tiết kiệm.","en":"I'd like to open a savings account.","hint":"Open an account: mở tài khoản."},
+  {"id":"tr-bank-account-02","difficulty":"easy","vi":"Tôi cần chuẩn bị những giấy tờ gì?","en":"What documents do I need?","hint":"Need + danh từ số nhiều."},
+  {"id":"tr-bank-account-03","difficulty":"easy","vi":"Phí dịch vụ là bao nhiêu?","en":"How much is the service fee?","hint":"Service fee: phí dịch vụ."},
+  {"id":"tr-bank-account-04","difficulty":"medium","vi":"Tôi có thể rút tiền mặt bằng thẻ ở đâu?","en":"Where can I withdraw cash with my card?","hint":"Withdraw cash: rút tiền mặt."},
+  {"id":"tr-bank-account-05","difficulty":"medium","vi":"Ngân hàng có gửi tin nhắn khi có giao dịch không?","en":"Does the bank send a message when there is a transaction?","hint":"Transaction: giao dịch."},
+  {"id":"tr-bank-account-06","difficulty":"medium","vi":"Tôi vừa chuyển nhà nên muốn cập nhật thông tin tài khoản.","en":"I've just moved house, so I want to update my account details.","hint":"Hiện tại hoàn thành cho việc vừa xảy ra."},
+  {"id":"tr-bank-account-07","difficulty":"hard","vi":"Nếu quên mật khẩu, làm sao tôi có thể đặt lại mà không phải đến quầy giao dịch?","en":"If I forget my password, how can I reset it without visiting the branch?","hint":"Câu hỏi gián tiếp: how + to-infinitive."},
+  {"id":"tr-bank-account-08","difficulty":"hard","vi":"Ngân hàng đã khoá tài khoản vì phát hiện các giao dịch bất thường từ hôm qua.","en":"The bank froze my account because it detected unusual transactions from yesterday.","hint":"Freeze: đóng băng; detect: phát hiện."}
+ ]},
+ {"slug":"meetings-agenda","title":"Họp và chương trình nghị sự","blurb":"Hỏi lịch họp, xem lại chương trình và chốt quyết định.","level":"medium","items":[
+  {"id":"tr-meetings-agenda-01","difficulty":"easy","vi":"Cuộc họp bắt đầu lúc mấy giờ?","en":"What time does the meeting start?","hint":"What time does... start? hỏi giờ bắt đầu."},
+  {"id":"tr-meetings-agenda-02","difficulty":"easy","vi":"Chúng ta sẽ họp ở phòng số năm.","en":"We will meet in room number five.","hint":"Meet in + địa điểm."},
+  {"id":"tr-meetings-agenda-03","difficulty":"easy","vi":"Tôi sẽ gửi biên bản cho mọi người sau buổi họp.","en":"I'll send the minutes to everyone after the meeting.","hint":"Minutes: biên bản họp."},
+  {"id":"tr-meetings-agenda-04","difficulty":"medium","vi":"Trước khi bắt đầu, chúng ta hãy xem lại chương trình nghị sự.","en":"Before we begin, let's go over the agenda.","hint":"Go over: xem lại."},
+  {"id":"tr-meetings-agenda-05","difficulty":"medium","vi":"Có ai có ý kiến khác về phương án này không?","en":"Does anyone have a different opinion about this plan?","hint":"Have an opinion about: có ý kiến về."},
+  {"id":"tr-meetings-agenda-06","difficulty":"medium","vi":"Chúng ta cần quyết định xong trước thứ Sáu.","en":"We need to make a decision by Friday.","hint":"By + mốc thời gian: trước thời điểm đó."},
+  {"id":"tr-meetings-agenda-07","difficulty":"hard","vi":"Dù nhiều người đã đồng ý, chúng ta vẫn cần thêm dữ liệu trước khi chốt kế hoạch.","en":"Although many people agree, we still need more data before we finalize the plan.","hint":"Although + mệnh đề; finalize: chốt lại."},
+  {"id":"tr-meetings-agenda-08","difficulty":"hard","vi":"Nếu đến cuối tuần vẫn chưa có kết quả, chúng ta sẽ phải hoãn dự án sang quý sau.","en":"If there is still no result by the weekend, we will have to postpone the project until next quarter.","hint":"Câu điều kiện loại một; postpone: hoãn lại."}
+ ]},
+ {"slug":"flight-booking","title":"Đặt vé máy bay","blurb":"Đặt vé, hỏi hành lý, đổi chuyến và chính sách hoàn tiền.","level":"medium","items":[
+  {"id":"tr-flight-booking-01","difficulty":"easy","vi":"Tôi muốn đặt một vé khứ hồi đi Đà Nẵng.","en":"I'd like to book a return ticket to Da Nang.","hint":"Return ticket: vé khứ hồi."},
+  {"id":"tr-flight-booking-02","difficulty":"easy","vi":"Chuyến bay này có bao gồm hành lý ký gửi không?","en":"Does this flight include checked baggage?","hint":"Checked baggage: hành lý ký gửi."},
+  {"id":"tr-flight-booking-03","difficulty":"easy","vi":"Tôi muốn ngồi cạnh cửa sổ.","en":"I'd like a seat by the window.","hint":"By the window: cạnh cửa sổ."},
+  {"id":"tr-flight-booking-04","difficulty":"medium","vi":"Sáng mai có chuyến bay nào sớm hơn một chút không?","en":"Is there an earlier flight tomorrow morning?","hint":"Earlier: sớm hơn, dạng so sánh hơn."},
+  {"id":"tr-flight-booking-05","difficulty":"medium","vi":"Tôi cần đổi chuyến bay vì có việc gấp.","en":"I need to change my flight because of an urgent matter.","hint":"Because of + danh từ."},
+  {"id":"tr-flight-booking-06","difficulty":"medium","vi":"Vé này có được hoàn tiền nếu tôi huỷ không?","en":"Is this ticket refundable if I cancel?","hint":"Refundable: có thể hoàn tiền."},
+  {"id":"tr-flight-booking-07","difficulty":"hard","vi":"Nếu hãng hàng không huỷ chuyến, họ có phải bồi thường cho hành khách không?","en":"If the airline cancels the flight, must it compensate passengers?","hint":"Compensate: bồi thường."},
+  {"id":"tr-flight-booking-08","difficulty":"hard","vi":"Dù đã đặt vé từ tháng trước, tôi vẫn chưa nhận được xác nhận qua email.","en":"Although I booked the ticket last month, I still haven't received a confirmation by email.","hint":"Although + mệnh đề; hiện tại hoàn thành phủ định."}
+ ]},
+ {"slug":"library-study","title":"Học ở thư viện","blurb":"Mượn sách, giữ chỗ và hiểu quy định của thư viện.","level":"easy","items":[
+  {"id":"tr-library-study-01","difficulty":"easy","vi":"Tôi muốn mượn ba cuốn sách.","en":"I'd like to borrow three books.","hint":"Borrow: mượn."},
+  {"id":"tr-library-study-02","difficulty":"easy","vi":"Thư viện đóng cửa lúc mấy giờ?","en":"What time does the library close?","hint":"Close: đóng cửa."},
+  {"id":"tr-library-study-03","difficulty":"easy","vi":"Bạn có thể giữ chỗ giúp tôi không?","en":"Could you keep a seat for me?","hint":"Keep a seat: giữ chỗ."},
+  {"id":"tr-library-study-04","difficulty":"medium","vi":"Tôi quên mang thẻ thư viện nên không chắc có mượn được sách không.","en":"I forgot my library card, so I'm not sure whether I can borrow books.","hint":"Not sure whether: không chắc liệu."},
+  {"id":"tr-library-study-05","difficulty":"medium","vi":"Phòng học nhóm phải đặt trước ít nhất một ngày.","en":"Group study rooms must be booked at least one day in advance.","hint":"Must be + V3: bị động với must."},
+  {"id":"tr-library-study-06","difficulty":"medium","vi":"Cuốn sách này đã có người khác đặt trước rồi.","en":"This book has already been reserved by someone else.","hint":"Hiện tại hoàn thành bị động."},
+  {"id":"tr-library-study-07","difficulty":"hard","vi":"Nếu sách được trả muộn, thư viện sẽ tính tiền phạt theo từng ngày quá hạn.","en":"If a book is returned late, the library charges a fine for each day overdue.","hint":"Câu điều kiện loại một, bị động; overdue: quá hạn."},
+  {"id":"tr-library-study-08","difficulty":"hard","vi":"Dù thư viện rất yên tĩnh, nhiều sinh viên vẫn nói chuyện to khiến người khác khó tập trung.","en":"Although the library is quiet, many students talk loudly, which makes it hard for others to concentrate.","hint":"Although + mệnh đề; which làm mệnh đề bổ sung."}
+ ]},
+ {"slug":"exam-prep","title":"Ôn thi","blurb":"Nói về cách học, lịch ôn và cảm giác trước kỳ thi.","level":"medium","items":[
+  {"id":"tr-exam-prep-01","difficulty":"easy","vi":"Tôi học bài mỗi tối trong một tiếng.","en":"I study for one hour every evening.","hint":"Every + khoảng thời gian hoặc buổi."},
+  {"id":"tr-exam-prep-02","difficulty":"easy","vi":"Kỳ thi bắt đầu vào tuần sau.","en":"The exam starts next week.","hint":"Next week: tuần sau."},
+  {"id":"tr-exam-prep-03","difficulty":"easy","vi":"Tôi làm đề thi thử để kiểm tra tiến độ.","en":"I do practice tests to check my progress.","hint":"Practice test: đề thi thử."},
+  {"id":"tr-exam-prep-04","difficulty":"medium","vi":"Tôi thường ôn lại ghi chú trước khi đi ngủ.","en":"I usually review my notes before going to bed.","hint":"Before + V-ing: trước khi làm việc gì."},
+  {"id":"tr-exam-prep-05","difficulty":"medium","vi":"Nếu làm thêm nhiều bài tập, tôi sẽ tự tin hơn trong phòng thi.","en":"If I do more exercises, I'll feel more confident in the exam room.","hint":"Câu điều kiện loại một; confident in: tự tin về."},
+  {"id":"tr-exam-prep-06","difficulty":"medium","vi":"Tôi đã học xong chương này nhưng vẫn chưa hiểu phần cuối.","en":"I've finished this chapter, but I still don't understand the last part.","hint":"Hiện tại hoàn thành cho việc đã xong."},
+  {"id":"tr-exam-prep-07","difficulty":"hard","vi":"Dù áp lực rất lớn, cô ấy vẫn duy trì lịch học đều đặn suốt cả học kỳ.","en":"Despite the huge pressure, she kept up a regular study schedule throughout the whole semester.","hint":"Despite + danh từ; keep up: duy trì."},
+  {"id":"tr-exam-prep-08","difficulty":"hard","vi":"Nếu không chia mục tiêu thành các phần nhỏ theo tuần, bạn rất dễ bị quá tải khi kỳ thi đến gần.","en":"If you don't break your goals into weekly targets, you can easily become overwhelmed as the exam approaches.","hint":"Câu điều kiện loại một; overwhelmed: bị quá tải."}
+ ]},
+ {"slug":"complaints-refunds","title":"Phàn nàn và yêu cầu hoàn tiền","blurb":"Nêu vấn đề, yêu cầu gặp quản lý và đề nghị giải quyết.","level":"medium","items":[
+  {"id":"tr-complaints-refunds-01","difficulty":"easy","vi":"Món này bị nguội rồi.","en":"This food is cold.","hint":"Tính từ làm vị ngữ."},
+  {"id":"tr-complaints-refunds-02","difficulty":"easy","vi":"Tôi muốn gặp quản lý.","en":"I'd like to speak to the manager.","hint":"Speak to: nói chuyện với."},
+  {"id":"tr-complaints-refunds-03","difficulty":"easy","vi":"Đây là lần thứ hai tôi gặp lỗi này.","en":"This is the second time I've had this problem.","hint":"Second time: lần thứ hai; hiện tại hoàn thành."},
+  {"id":"tr-complaints-refunds-04","difficulty":"medium","vi":"Tuần trước tôi đã gửi yêu cầu hoàn tiền nhưng vẫn chưa nhận được phản hồi.","en":"I sent a refund request last week, but I still haven't received a reply.","hint":"Hiện tại hoàn thành phủ định."},
+  {"id":"tr-complaints-refunds-05","difficulty":"medium","vi":"Chúng tôi xin lỗi vì sự bất tiện này và sẽ xử lý ngay.","en":"We apologize for the inconvenience and will deal with it right away.","hint":"Apologize for: xin lỗi vì."},
+  {"id":"tr-complaints-refunds-06","difficulty":"medium","vi":"Bạn có thể giải thích vì sao đơn hàng bị giao nhầm địa chỉ không?","en":"Could you explain why the order was delivered to the wrong address?","hint":"Bị động quá khứ: was delivered."},
+  {"id":"tr-complaints-refunds-07","difficulty":"hard","vi":"Nếu dịch vụ không được cải thiện trong tuần này, tôi sẽ phải chuyển sang nhà cung cấp khác.","en":"If the service isn't improved this week, I'll have to switch to another provider.","hint":"Câu điều kiện loại một; switch to: chuyển sang."},
+  {"id":"tr-complaints-refunds-08","difficulty":"hard","vi":"Dù đã thanh toán đủ, tài khoản của tôi vẫn ghi nhận là chưa nhận được khoản tiền.","en":"Although I paid in full, my account still shows that the payment hasn't been received.","hint":"Although + mệnh đề; in full: đủ toàn bộ."}
+ ]},
+ {"slug":"hotel-checkin","title":"Nhận phòng khách sạn","blurb":"Đặt phòng, nhờ hỗ trợ tại quầy và hỏi về tiện nghi.","level":"easy","items":[
+  {"id":"tr-hotel-checkin-01","difficulty":"easy","vi":"Tôi đã đặt phòng trước qua mạng.","en":"I booked a room online in advance.","hint":"Book a room: đặt phòng."},
+  {"id":"tr-hotel-checkin-02","difficulty":"easy","vi":"Phòng của tôi ở tầng mấy?","en":"Which floor is my room on?","hint":"Which floor: tầng nào."},
+  {"id":"tr-hotel-checkin-03","difficulty":"easy","vi":"Bữa sáng được phục vụ lúc mấy giờ?","en":"What time is breakfast served?","hint":"Be served: được phục vụ."},
+  {"id":"tr-hotel-checkin-04","difficulty":"medium","vi":"Tôi muốn yêu cầu thêm một chiếc khăn tắm.","en":"I'd like to request one more bath towel.","hint":"Request: yêu cầu."},
+  {"id":"tr-hotel-checkin-05","difficulty":"medium","vi":"Phòng này có cửa sổ nhìn ra hồ không?","en":"Does this room have a window overlooking the lake?","hint":"Overlooking: nhìn ra."},
+  {"id":"tr-hotel-checkin-06","difficulty":"medium","vi":"Chúng tôi đến muộn nên xin giữ phòng đến nửa đêm.","en":"We arrived late, so could you hold the room until midnight?","hint":"Hold a room: giữ phòng."},
+  {"id":"tr-hotel-checkin-07","difficulty":"hard","vi":"Nếu máy điều hoà vẫn không chạy sau khi kỹ thuật viên sửa, chúng tôi muốn đổi sang phòng khác.","en":"If the air conditioner still doesn't work after the technician has repaired it, we would like to change to another room.","hint":"Câu điều kiện loại một; hiện tại hoàn thành cho hành động trước."},
+  {"id":"tr-hotel-checkin-08","difficulty":"hard","vi":"Dù đã đặt phòng đôi, chúng tôi phải nhận phòng đơn vì khách sạn đã hết phòng.","en":"Although we booked a double room, we had to accept a single room because the hotel was fully booked.","hint":"Although + mệnh đề; fully booked: hết phòng."}
+ ]},
+ {"slug":"emergency-call","title":"Tình huống khẩn cấp","blurb":"Gọi cấp cứu, mô tả vị trí và tình trạng người bị nạn.","level":"hard","items":[
+  {"id":"tr-emergency-call-01","difficulty":"easy","vi":"Có người bị thương trên đường.","en":"Someone is injured on the road.","hint":"Be injured: bị thương."},
+  {"id":"tr-emergency-call-02","difficulty":"easy","vi":"Làm ơn gọi xe cứu thương.","en":"Please call an ambulance.","hint":"Call an ambulance: gọi xe cứu thương."},
+  {"id":"tr-emergency-call-03","difficulty":"easy","vi":"Tôi cần giúp đỡ ngay lập tức.","en":"I need help immediately.","hint":"Immediately: ngay lập tức."},
+  {"id":"tr-emergency-call-04","difficulty":"medium","vi":"Chúng tôi đang ở góc đường phía sau trường học.","en":"We are at the corner behind the school.","hint":"Behind + địa điểm: phía sau."},
+  {"id":"tr-emergency-call-05","difficulty":"medium","vi":"Anh ấy vẫn còn tỉnh nhưng đang chảy rất nhiều máu.","en":"He is still conscious, but he is bleeding heavily.","hint":"Be bleeding: đang chảy máu."},
+  {"id":"tr-emergency-call-06","difficulty":"medium","vi":"Làm ơn đừng di chuyển người bị thương cho đến khi xe đến.","en":"Please don't move the injured person until the ambulance arrives.","hint":"Until: cho đến khi."},
+  {"id":"tr-emergency-call-07","difficulty":"hard","vi":"Nếu bạn không chắc vị trí, hãy mô tả các toà nhà gần đó để đội cứu hộ có thể tìm thấy bạn.","en":"If you're not sure of the location, describe nearby buildings so that the rescue team can find you.","hint":"Câu điều kiện loại một; so that: để."},
+  {"id":"tr-emergency-call-08","difficulty":"hard","vi":"Dù cậu bé đã được sơ cứu, em vẫn cần được đưa đến bệnh viện ngay vì có dấu hiệu bị sốc.","en":"Although the boy has received first aid, he needs to be taken to hospital immediately because he shows signs of shock.","hint":"Although + mệnh đề; signs of: dấu hiệu của."}
+ ]},
+ {"slug":"small-talk","title":"Trò chuyện xã giao","blurb":"Chào hỏi, hỏi thăm và bắt chuyện một cách tự nhiên.","level":"easy","items":[
+  {"id":"tr-small-talk-01","difficulty":"easy","vi":"Bạn đã ăn sáng chưa?","en":"Have you had breakfast yet?","hint":"Have you had...yet? hỏi đã làm việc gì chưa."},
+  {"id":"tr-small-talk-02","difficulty":"easy","vi":"Hôm nay thời tiết đẹp quá nhỉ?","en":"The weather is lovely today, isn't it?","hint":"Câu hỏi đuôi isn't it để gợi đồng tình."},
+  {"id":"tr-small-talk-03","difficulty":"easy","vi":"Lâu rồi không gặp bạn!","en":"It's been ages since I last saw you!","hint":"It's been + khoảng thời gian since."},
+  {"id":"tr-small-talk-04","difficulty":"medium","vi":"Dạo này bạn có làm gì thú vị không?","en":"Have you done anything interesting lately?","hint":"Lately: gần đây."},
+  {"id":"tr-small-talk-05","difficulty":"medium","vi":"Nghe nói bạn vừa chuyển nhà, công việc mới thế nào rồi?","en":"I heard you've moved house; how is the new job going?","hint":"Hear that: nghe nói rằng."},
+  {"id":"tr-small-talk-06","difficulty":"medium","vi":"Hôm qua tôi định gọi cho bạn nhưng điện thoại hết pin.","en":"I meant to call you yesterday, but my phone ran out of battery.","hint":"Mean to + động từ: định làm gì."},
+  {"id":"tr-small-talk-07","difficulty":"hard","vi":"Tôi rất vui được gặp lại bạn sau bao nhiêu năm, dù chúng ta đã lâu không liên lạc.","en":"I'm so glad to see you again after all these years, even though we've lost touch for a long time.","hint":"Even though + mệnh đề; lose touch: mất liên lạc."},
+  {"id":"tr-small-talk-08","difficulty":"hard","vi":"Nếu có dịp, chúng ta nên gặp nhau như hồi còn học đại học.","en":"If we get the chance, we should get together again like we used to at university.","hint":"Used to: đã từng làm gì trong quá khứ."}
+ ]},
+ {"slug":"apologies-requests","title":"Xin lỗi và đề nghị","blurb":"Xin lỗi đúng mức, nhờ vả lịch sự và xin phép.","level":"medium","items":[
+  {"id":"tr-apologies-requests-01","difficulty":"easy","vi":"Xin lỗi, tôi đến muộn.","en":"Sorry, I'm late.","hint":"Sorry + mệnh đề ngắn."},
+  {"id":"tr-apologies-requests-02","difficulty":"easy","vi":"Bạn có thể nói chậm hơn một chút không?","en":"Could you speak more slowly?","hint":"More slowly: chậm hơn."},
+  {"id":"tr-apologies-requests-03","difficulty":"easy","vi":"Tôi xin lỗi vì đã làm vỡ cái cốc.","en":"I'm sorry for breaking the glass.","hint":"Sorry for + V-ing: xin lỗi vì đã làm gì."},
+  {"id":"tr-apologies-requests-04","difficulty":"medium","vi":"Tôi không cố ý làm phiền bạn, mong bạn bỏ qua cho.","en":"I didn't mean to disturb you, so please forgive me.","hint":"Mean to: cố ý làm gì."},
+  {"id":"tr-apologies-requests-05","difficulty":"medium","vi":"Tôi ngồi ở bàn này có được không?","en":"Is it all right if I sit at this table?","hint":"Would you mind if...? hỏi xin phép lịch sự."},
+  {"id":"tr-apologies-requests-06","difficulty":"medium","vi":"Tôi muốn xin nghỉ buổi chiều vì có hẹn với bác sĩ.","en":"I'd like to ask for leave this afternoon because I have an appointment with the doctor.","hint":"Ask for leave: xin nghỉ."},
+  {"id":"tr-apologies-requests-07","difficulty":"hard","vi":"Nếu có thể, làm ơn sắp xếp lại lịch để tôi có thể tham dự buổi họp quan trọng này.","en":"If possible, could you please rearrange the schedule so that I can attend this important meeting?","hint":"So that + can: để có thể."},
+  {"id":"tr-apologies-requests-08","difficulty":"hard","vi":"Tôi thật sự xin lỗi vì đã không báo trước, và mong bạn cho tôi thêm một cơ hội.","en":"I'm truly sorry for not letting you know in advance, and I hope you'll give me another chance.","hint":"Let someone know: báo cho ai biết."}
+ ]},
+ {"slug":"opinions-debate","title":"Bày tỏ quan điểm","blurb":"Nêu ý kiến, đồng ý, phản đối và đưa lý lẽ.","level":"medium","items":[
+  {"id":"tr-opinions-debate-01","difficulty":"easy","vi":"Tôi nghĩ đây là một ý tưởng tốt.","en":"I think this is a good idea.","hint":"I think + mệnh đề."},
+  {"id":"tr-opinions-debate-02","difficulty":"easy","vi":"Tôi không đồng ý với bạn.","en":"I don't agree with you.","hint":"Agree with: đồng ý với."},
+  {"id":"tr-opinions-debate-03","difficulty":"easy","vi":"Theo tôi thì nên thử lại.","en":"In my opinion, we should try again.","hint":"In my opinion: theo tôi."},
+  {"id":"tr-opinions-debate-04","difficulty":"medium","vi":"Tôi tin rằng phần lớn người trẻ đều quan tâm đến môi trường.","en":"I believe most young people care about the environment.","hint":"Care about: quan tâm đến."},
+  {"id":"tr-opinions-debate-05","difficulty":"medium","vi":"Đúng là giá cả đã tăng, nhưng chất lượng cũng tốt hơn.","en":"It's true that prices have gone up, but the quality has improved too.","hint":"It's true that: đúng là."},
+  {"id":"tr-opinions-debate-06","difficulty":"medium","vi":"Tôi chưa chắc lắm, nhưng có thể thử trước khi quyết định.","en":"I'm not so sure, but I could try it before deciding.","hint":"Not so sure: chưa chắc lắm."},
+  {"id":"tr-opinions-debate-07","difficulty":"hard","vi":"Dù nhiều người cho rằng công nghệ làm mọi việc dễ hơn, tôi nghĩ nó cũng khiến chúng ta ít suy nghĩ hơn.","en":"Although many people argue that technology makes everything easier, I think it also makes us less willing to think for ourselves.","hint":"Although + mệnh đề; argue that: lập luận rằng."},
+  {"id":"tr-opinions-debate-08","difficulty":"hard","vi":"Nếu chính phủ thật sự muốn giảm ô nhiễm, họ phải kiểm soát các nhà máy trong thành phố chặt chẽ hơn.","en":"If the government really wants to reduce pollution, it must control factories in cities more strictly.","hint":"Câu điều kiện loại một; strictly: chặt chẽ."}
+ ]},
+ {"slug":"recycling-habits","title":"Thói quen tái chế","blurb":"Phân loại rác, giảm túi nilon và nói về tái chế.","level":"medium","items":[
+  {"id":"tr-recycling-habits-01","difficulty":"easy","vi":"Gia đình tôi phân loại rác ở nhà.","en":"My family sorts the rubbish at home.","hint":"Sort rubbish: phân loại rác."},
+  {"id":"tr-recycling-habits-02","difficulty":"easy","vi":"Chai nhựa nên được tái chế.","en":"Plastic bottles should be recycled.","hint":"Should be + V3: nên được."},
+  {"id":"tr-recycling-habits-03","difficulty":"easy","vi":"Tôi mang túi vải đi chợ.","en":"I take a cloth bag to the market.","hint":"Take to: mang đến."},
+  {"id":"tr-recycling-habits-04","difficulty":"medium","vi":"Nhiều gia đình đã bắt đầu dùng ít túi nilon hơn từ năm ngoái.","en":"Many families have started using fewer plastic bags since last year.","hint":"Since + mốc thời gian trong quá khứ."},
+  {"id":"tr-recycling-habits-05","difficulty":"medium","vi":"Nếu mỗi người chỉ mua những gì cần thiết, lượng rác sẽ giảm đáng kể.","en":"If everyone only bought what they needed, the amount of waste would drop significantly.","hint":"Câu điều kiện loại hai."},
+  {"id":"tr-recycling-habits-06","difficulty":"medium","vi":"Lon nhôm có thể được tái chế nhiều lần mà không mất chất lượng.","en":"Aluminium cans can be recycled many times without losing quality.","hint":"Can be + V3: có thể được làm; without + V-ing: không cần làm gì."},
+  {"id":"tr-recycling-habits-07","difficulty":"hard","vi":"Dù việc tái chế có vẻ đơn giản, nhiều loại rác vẫn không xử lý đúng cách vì thiếu nhà máy chuyên dụng.","en":"Although recycling seems simple, many types of waste still cannot be processed properly because there are not enough specialised plants.","hint":"Although + mệnh đề; because: vì."},
+  {"id":"tr-recycling-habits-08","difficulty":"hard","vi":"Các chiến dịch giáo dục sẽ hiệu quả hơn nếu được triển khai ngay tại trường học.","en":"Educational campaigns would be more effective if they were carried out directly in schools.","hint":"Câu điều kiện loại hai, bị động."}
+ ]},
+ {"slug":"gardening","title":"Làm vườn","blurb":"Chăm cây, tưới nước và chọn cây hợp khí hậu.","level":"medium","items":[
+  {"id":"tr-gardening-01","difficulty":"easy","vi":"Tôi tưới cây mỗi buổi sáng.","en":"I water the plants every morning.","hint":"Water: tưới nước."},
+  {"id":"tr-gardening-02","difficulty":"easy","vi":"Cây hoa hồng này cần nhiều ánh nắng.","en":"This rose needs a lot of sunlight.","hint":"Need + danh từ."},
+  {"id":"tr-gardening-03","difficulty":"easy","vi":"Cây cà chua đã cho quả rồi.","en":"The tomato plant has already produced fruit.","hint":"Hiện tại hoàn thành với already."},
+  {"id":"tr-gardening-04","difficulty":"medium","vi":"Đất trong vườn quá khô, bạn nên tưới nhiều nước hơn.","en":"The soil in the garden is too dry, so you should water it more.","hint":"Too + tính từ; more: nhiều hơn."},
+  {"id":"tr-gardening-05","difficulty":"medium","vi":"Tôi vừa trồng rau thơm ngay cạnh cửa bếp.","en":"I planted herbs right next to the kitchen door.","hint":"Next to: ngay cạnh."},
+  {"id":"tr-gardening-06","difficulty":"medium","vi":"Nếu không tỉa cành thường xuyên, cây sẽ mọc quá rậm.","en":"If you don't prune them regularly, the plants will grow too thick.","hint":"Câu điều kiện loại một; prune: tỉa cành."},
+  {"id":"tr-gardening-07","difficulty":"hard","vi":"Dù đã chăm sóc cẩn thận, nhiều cây con vẫn chết vì thời tiết quá lạnh mùa đông năm nay.","en":"Although we looked after the seedlings carefully, many of them died because the weather was too cold this winter.","hint":"Although + mệnh đề; look after: chăm sóc."},
+  {"id":"tr-gardening-08","difficulty":"hard","vi":"Nếu bạn muốn một khu vườn xanh quanh năm, hãy chọn những loại cây phù hợp với khí hậu địa phương.","en":"If you want a garden that stays green all year round, choose plants that suit the local climate.","hint":"Câu điều kiện loại một; suit: phù hợp với."}
+ ]},
+ {"slug":"car-service","title":"Bảo dưỡng xe","blurb":"Mô tả hư hỏng, hỏi chi phí sửa và cảnh báo khi lái xe.","level":"medium","items":[
+  {"id":"tr-car-service-01","difficulty":"easy","vi":"Xe của tôi cần thay dầu.","en":"My car needs an oil change.","hint":"Need + danh từ."},
+  {"id":"tr-car-service-02","difficulty":"easy","vi":"Lốp bên trái bị xẹp.","en":"The left tyre is flat.","hint":"Flat: xẹp."},
+  {"id":"tr-car-service-03","difficulty":"easy","vi":"Đèn báo xăng đã sáng.","en":"The fuel warning light has come on.","hint":"Come on: bật sáng."},
+  {"id":"tr-car-service-04","difficulty":"medium","vi":"Tôi muốn kiểm tra phanh trước chuyến đi xa.","en":"I want to check the brakes before a long trip.","hint":"Before + danh từ."},
+  {"id":"tr-car-service-05","difficulty":"medium","vi":"Xe này phát ra tiếng kêu lạ khi tôi đạp ga.","en":"This car makes a strange noise when I press the accelerator.","hint":"When + mệnh đề chỉ thời điểm."},
+  {"id":"tr-car-service-06","difficulty":"medium","vi":"Thợ máy nói chi phí sửa khoảng hai triệu đồng.","en":"The mechanic said the repair cost would be around two million dong.","hint":"Said that: lùi thì quá khứ."},
+  {"id":"tr-car-service-07","difficulty":"hard","vi":"Nếu hệ thống phanh có vấn đề, bạn nên dừng xe ngay và gọi cứu hộ thay vì tiếp tục lái.","en":"If there's a problem with the braking system, you should stop the car immediately and call a breakdown service instead of continuing to drive.","hint":"Câu điều kiện loại một; instead of + V-ing."},
+  {"id":"tr-car-service-08","difficulty":"hard","vi":"Dù đã thay lốp mới, xe vẫn bị lệch sang một bên khi phanh gấp, nên tôi nghi hệ thống treo có vấn đề.","en":"Although I've put on new tyres, the car still pulls to one side when I brake hard, so I suspect the suspension is faulty.","hint":"Although + mệnh đề; suspect: nghi ngờ."}
+ ]},
+ {"slug":"parenting","title":"Nuôi dạy con","blurb":"Nói về thói quen, sự tự lập và cách cha mẹ đồng hành cùng con.","level":"medium","items":[
+  {"id":"tr-parenting-01","difficulty":"easy","vi":"Con tôi thích vẽ tranh.","en":"My child likes drawing pictures.","hint":"Like + V-ing: thích làm việc gì đó."},
+  {"id":"tr-parenting-02","difficulty":"easy","vi":"Em bé phải đi ngủ trước chín giờ.","en":"The baby must go to bed before nine o'clock.","hint":"Must + động từ nguyên thể."},
+  {"id":"tr-parenting-03","difficulty":"easy","vi":"Chúng tôi cùng nhau đọc truyện mỗi tối.","en":"We read stories together every night.","hint":"Together: cùng nhau."},
+  {"id":"tr-parenting-04","difficulty":"medium","vi":"Cha mẹ nên lắng nghe con trước khi đưa ra lời khuyên.","en":"Parents should listen to their children before giving advice.","hint":"Before + V-ing: trước khi làm việc gì đó."},
+  {"id":"tr-parenting-05","difficulty":"medium","vi":"Con bé đã học cách tự buộc giày mà không cần giúp đỡ.","en":"She has learned to tie her shoes without help.","hint":"Learn to + động từ; without + danh từ."},
+  {"id":"tr-parenting-06","difficulty":"medium","vi":"Chúng tôi muốn con được tự do chọn môn thể thao mình thích.","en":"We want our child to be free to choose the sport they enjoy.","hint":"Want someone to: muốn ai làm gì."},
+  {"id":"tr-parenting-07","difficulty":"hard","vi":"Nếu cha mẹ quá nghiêm khắc, trẻ có thể sợ hãi và ngại chia sẻ những khó khăn của mình.","en":"If parents are too strict, children may become afraid and hesitate to share their problems.","hint":"Câu điều kiện loại một; hesitate to: ngại làm gì."},
+  {"id":"tr-parenting-08","difficulty":"hard","vi":"Dù thời gian dành cho con rất ít, chúng tôi cố bù đắp bằng những buổi đi chơi cuối tuần cùng nhau.","en":"Although we have little time for our children, we try to make up for it with weekend outings together.","hint":"Make up for: bù đắp cho."}
+ ]},
+ {"slug":"news-reporting","title":"Đưa tin và tin tức","blurb":"Thuật lại tin tức, trích nguồn và nêu phản ứng của người dân.","level":"medium","items":[
+  {"id":"tr-news-reporting-01","difficulty":"easy","vi":"Tin tức hôm nay rất đáng chú ý.","en":"Today's news is very interesting.","hint":"Interesting: đáng chú ý."},
+  {"id":"tr-news-reporting-02","difficulty":"easy","vi":"Hôm qua đã có một vụ tai nạn trên cầu.","en":"There was an accident on the bridge yesterday.","hint":"There was: đã có."},
+  {"id":"tr-news-reporting-03","difficulty":"easy","vi":"Báo cáo mới nhất vừa được công bố.","en":"The latest report has just been published.","hint":"Has just been + V3: vừa được."},
+  {"id":"tr-news-reporting-04","difficulty":"medium","vi":"Theo báo cáo, số người dùng xe điện đã tăng gấp đôi trong năm nay.","en":"According to the report, the number of electric scooter users has doubled this year.","hint":"According to: theo như."},
+  {"id":"tr-news-reporting-05","difficulty":"medium","vi":"Chính quyền thành phố cho biết sẽ mở thêm một tuyến xe buýt mới.","en":"The city authorities said they would open a new bus route.","hint":"Said that: lùi thì quá khứ."},
+  {"id":"tr-news-reporting-06","difficulty":"medium","vi":"Nhiều người dân đã lên tiếng phản đối dự án xây dựng này.","en":"Many residents have spoken out against this construction project.","hint":"Speak out against: công khai phản đối."},
+  {"id":"tr-news-reporting-07","difficulty":"hard","vi":"Dù các chuyên gia chưa thống nhất về nguyên nhân, họ đồng ý rằng cần có biện pháp khẩn cấp.","en":"Although experts have not yet agreed on the cause, they agree that urgent measures are needed.","hint":"Although + mệnh đề; be needed: cần có."},
+  {"id":"tr-news-reporting-08","difficulty":"hard","vi":"Nếu thông tin này được xác nhận, nhiều hộ dân có thể phải di dời trước khi mùa mưa bắt đầu.","en":"If this information is confirmed, many households may have to relocate before the rainy season begins.","hint":"Câu điều kiện loại một; may have to: có thể phải."}
+ ]},
+ {"slug":"startup-business","title":"Khởi nghiệp","blurb":"Nói về kế hoạch mở rộng, nhân sự và cạnh tranh trong kinh doanh.","level":"hard","items":[
+  {"id":"tr-startup-business-01","difficulty":"easy","vi":"Chúng tôi đang xây dựng một ứng dụng mới.","en":"We are building a new app.","hint":"Hiện tại tiếp diễn cho việc đang làm."},
+  {"id":"tr-startup-business-02","difficulty":"easy","vi":"Công ty cần thêm nhân sự.","en":"The company needs more staff.","hint":"More + danh từ không đếm được hoặc số nhiều."},
+  {"id":"tr-startup-business-03","difficulty":"easy","vi":"Khách hàng rất hài lòng với sản phẩm.","en":"Customers are very satisfied with the product.","hint":"Be satisfied with: hài lòng với."},
+  {"id":"tr-startup-business-04","difficulty":"medium","vi":"Chúng tôi dự định mở rộng sang thị trường Đông Nam Á trong năm tới.","en":"We plan to expand into Southeast Asian markets next year.","hint":"Plan to: dự định làm gì."},
+  {"id":"tr-startup-business-05","difficulty":"medium","vi":"Nhờ có nguồn vốn đầu tư, đội ngũ đã tuyển thêm bốn kỹ sư.","en":"Thanks to the investment, the team has hired four more engineers.","hint":"Thanks to: nhờ có."},
+  {"id":"tr-startup-business-06","difficulty":"medium","vi":"Đối thủ đang giảm giá để thu hút khách hàng mới.","en":"Competitors are cutting prices to attract new customers.","hint":"Cut prices: giảm giá."},
+  {"id":"tr-startup-business-07","difficulty":"hard","vi":"Nếu doanh thu không tăng trong sáu tháng tới, ban lãnh đạo buộc phải tái cấu trúc toàn bộ mô hình kinh doanh.","en":"If revenue doesn't increase in the next six months, the management will have to restructure the entire business model.","hint":"Câu điều kiện loại một; restructure: tái cấu trúc."},
+  {"id":"tr-startup-business-08","difficulty":"hard","vi":"Dù sản phẩm được đón nhận tích cực, mở rộng quy mô vẫn đòi hỏi một kế hoạch tài chính chặt chẽ.","en":"Although the product has been well received, scaling up still requires a tight financial plan.","hint":"Although + mệnh đề; well received: được đón nhận tốt."}
+ ]}
+]

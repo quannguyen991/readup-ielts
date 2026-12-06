@@ -84,6 +84,11 @@ export const HANOI_GEO: Geo[] = [
   { slug: 'cafegiang', lat: 21.0334664, lon: 105.854518, w: 4, h: 3 },
   { slug: 'banhmichao', lat: 21.0100501, lon: 105.8488412, w: 5, h: 3 },
   { slug: 'honguom', lat: 21.022074, lon: 105.8521728, w: 6, h: 4 },
+  { slug: 'hoangthanh', lat: 21.0344, lon: 105.8409, w: 8, h: 5 },
+  // Toạ độ ước lượng theo vị trí phố, CHƯA đối chiếu Google Maps (cần kiểm lại)
+  { slug: 'hangbac', lat: 21.034, lon: 105.8508, w: 5, h: 3 },
+  { slug: 'chohom', lat: 21.0062, lon: 105.8506, w: 6, h: 4 },
+  { slug: 'phunghung', lat: 21.0422, lon: 105.8488, w: 6, h: 3 },
   // Mẫu chung: quán vỉa hè và nhà ống, không có toạ độ thật
   { slug: 'board', lat: 21.217, lon: 105.804, w: 5, h: 3, generic: true },
   { slug: 'pho', lat: 21.034, lon: 105.8492, w: 5, h: 3, generic: true },
@@ -340,7 +345,7 @@ function buildHanoiGrid(): CityMap {
   // Địa điểm: cửa, xoá vật ở cửa.
   const doors = new Set<string>();
   const pois: Poi[] = [];
-  const catalog = poisOfCity('hanoi');
+  const catalog = poisOfCity('hanoi').filter((c) => !c.optional); // cửa hàng phụ (optional) nằm ở bản đồ rộng, không có ô trên lưới này
   for (const c of catalog) {
     const slug = c.id.split('-').slice(1).join('-');
     const slot = SLOTS.find((s) => s.slug === slug);

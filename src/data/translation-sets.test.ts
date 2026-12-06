@@ -24,7 +24,7 @@ const VI_DAU =
   /[àáâãèéêìíòóôõùúýăđĩũơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i;
 
 test('có đủ 66 bộ đề', () => {
-  assert.equal(TRANSLATION_SETS.length, 116, '10 bộ gom từ kho câu gốc + 40 bộ soạn thêm + 16 bộ mới + 30 bộ nữa + 20 bộ nữa');
+  assert.equal(TRANSLATION_SETS.length, 186, '10 bộ gom từ kho câu gốc + 106 bộ seed cũ + 20 bộ (extra4) + 50 bộ (extra5–7)');
 });
 
 test('mỗi bộ đều có câu, và tổng số câu khớp phần thống kê', () => {

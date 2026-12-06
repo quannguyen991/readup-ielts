@@ -1,0 +1,162 @@
+[
+ {"slug":"hiking-mountain","title":"Leo núi","blurb":"Hỏi đường mòn, mô tả độ khó và chuẩn bị cho chuyến leo núi.","level":"medium","items":[
+  {"id":"tr-hiking-mountain-01","difficulty":"easy","vi":"Đường lên đỉnh mất khoảng ba tiếng.","en":"The trail to the summit takes about three hours.","hint":"Take + thời gian: mất bao lâu."},
+  {"id":"tr-hiking-mountain-02","difficulty":"easy","vi":"Đoạn này khá dốc, bạn đi chậm thôi.","en":"This section is quite steep, so take it slowly.","hint":"Take it slowly: đi chậm."},
+  {"id":"tr-hiking-mountain-03","difficulty":"easy","vi":"Nhớ mang theo nhiều nước.","en":"Remember to bring plenty of water.","hint":"Plenty of: nhiều."},
+  {"id":"tr-hiking-mountain-04","difficulty":"medium","vi":"Chúng ta nên xuất phát sớm để kịp về trước khi trời tối.","en":"We should set off early so that we can get back before dark.","hint":"So that: để; set off: xuất phát."},
+  {"id":"tr-hiking-mountain-05","difficulty":"medium","vi":"Ở trên đỉnh, gió thổi rất mạnh nên cần mặc áo khoác.","en":"At the top, the wind is very strong, so you need a jacket.","hint":"Need + danh từ: cần."},
+  {"id":"tr-hiking-mountain-06","difficulty":"medium","vi":"Có một đoạn đường mòn bị trơn vì mưa tối qua.","en":"There is a stretch of path that is slippery because of last night's rain.","hint":"Because of: vì."},
+  {"id":"tr-hiking-mountain-07","difficulty":"hard","vi":"Nếu bạn cảm thấy chóng mặt, hãy dừng lại nghỉ và báo cho nhóm trước khi tiếp tục.","en":"If you feel dizzy, stop to rest and let the group know before you continue.","hint":"Câu điều kiện loại một; let someone know: báo cho ai."},
+  {"id":"tr-hiking-mountain-08","difficulty":"hard","vi":"Dù đã chuẩn bị kỹ, nhóm vẫn bị lạc đường vì sương mù dày đặc phủ kín lối mòn.","en":"Although the group had prepared thoroughly, they lost their way because dense fog covered the trail.","hint":"Although + mệnh đề; lose one's way: lạc đường."}
+ ]},
+ {"slug":"souvenir-shopping","title":"Mua quà lưu niệm","blurb":"Hỏi mua quà, mặc cả nhẹ và nhờ gói quà.","level":"easy","items":[
+  {"id":"tr-souvenir-shopping-01","difficulty":"easy","vi":"Bạn có bán đồ thủ công không?","en":"Do you sell handmade crafts?","hint":"Sell: bán."},
+  {"id":"tr-souvenir-shopping-02","difficulty":"easy","vi":"Cái này làm bằng gì vậy?","en":"What is this made of?","hint":"Made of: làm bằng."},
+  {"id":"tr-souvenir-shopping-03","difficulty":"easy","vi":"Bạn có thể gói quà cho tôi không?","en":"Could you wrap it up as a gift for me?","hint":"Wrap up: gói lại."},
+  {"id":"tr-souvenir-shopping-04","difficulty":"medium","vi":"Tôi muốn mua vài chiếc để tặng bạn bè ở nhà.","en":"I'd like to buy a few to give to my friends back home.","hint":"Back home: ở quê nhà."},
+  {"id":"tr-souvenir-shopping-05","difficulty":"medium","vi":"Nếu mua năm cái, bạn có thể giảm giá một chút không?","en":"If I buy five, could you give me a small discount?","hint":"Give a discount: giảm giá."},
+  {"id":"tr-souvenir-shopping-06","difficulty":"medium","vi":"Bạn có thể gửi hàng về nước giúp tôi không?","en":"Can you ship the items home for me?","hint":"Ship: gửi hàng."},
+  {"id":"tr-souvenir-shopping-07","difficulty":"hard","vi":"Nếu bạn muốn mang đồ gốm lên máy bay, hãy gói thật kỹ để tránh bị vỡ trong quá trình vận chuyển.","en":"If you want to take ceramics on the plane, pack them carefully to avoid breakage during transit.","hint":"Câu điều kiện loại một; breakage: sự vỡ hỏng."},
+  {"id":"tr-souvenir-shopping-08","difficulty":"hard","vi":"Dù món đồ này được làm thủ công, giá vẫn cao hơn nhiều so với hàng sản xuất đại trà.","en":"Although this item is handmade, its price is much higher than that of mass-produced goods.","hint":"Although + mệnh đề; mass-produced: sản xuất đại trà."}
+ ]},
+ {"slug":"museum-visit","title":"Tham quan bảo tàng","blurb":"Hỏi giờ mở cửa, mua vé và nghe hướng dẫn viên.","level":"easy","items":[
+  {"id":"tr-museum-visit-01","difficulty":"easy","vi":"Bảo tàng mở cửa lúc mấy giờ?","en":"What time does the museum open?","hint":"Open: mở cửa."},
+  {"id":"tr-museum-visit-02","difficulty":"easy","vi":"Vé vào cửa là bao nhiêu?","en":"How much is the admission ticket?","hint":"Admission: vé vào cửa."},
+  {"id":"tr-museum-visit-03","difficulty":"easy","vi":"Có hướng dẫn tiếng Anh không?","en":"Is there an English-speaking guide?","hint":"Guide: hướng dẫn viên."},
+  {"id":"tr-museum-visit-04","difficulty":"medium","vi":"Bạn có thể chụp ảnh ở khu trưng bày này không?","en":"Are we allowed to take photos in this gallery?","hint":"Be allowed to: được phép."},
+  {"id":"tr-museum-visit-05","difficulty":"medium","vi":"Bức tranh này được vẽ vào thế kỷ mười chín.","en":"This painting was created in the nineteenth century.","hint":"Be created: được tạo ra."},
+  {"id":"tr-museum-visit-06","difficulty":"medium","vi":"Tôi muốn xem thêm thông tin về lịch sử của hiện vật này.","en":"I'd like to learn more about the history of this artefact.","hint":"Learn more about: tìm hiểu thêm về."},
+  {"id":"tr-museum-visit-07","difficulty":"hard","vi":"Nếu bảo tàng đóng cửa sớm hơn dự kiến, chúng ta có thể quay lại vào ngày mai.","en":"If the museum closes earlier than expected, we could come back tomorrow.","hint":"Câu điều kiện loại một, could come back: có thể quay lại."},
+  {"id":"tr-museum-visit-08","difficulty":"hard","vi":"Dù phòng trưng bày rất đông, chúng tôi vẫn dành thời gian đọc kỹ từng bảng giới thiệu.","en":"Although the gallery was very crowded, we still took the time to read each information panel carefully.","hint":"Although + mệnh đề; take the time to: dành thời gian để."}
+ ]},
+ {"slug":"concert-tickets","title":"Mua vé hoà nhạc","blurb":"Đặt vé, hỏi chỗ ngồi và điều kiện vào cổng.","level":"medium","items":[
+  {"id":"tr-concert-tickets-01","difficulty":"easy","vi":"Còn vé cho buổi hoà nhạc tối thứ Bảy không?","en":"Are there any tickets left for Saturday's concert?","hint":"Tickets left: vé còn lại."},
+  {"id":"tr-concert-tickets-02","difficulty":"easy","vi":"Tôi muốn hai vé khu vực đứng.","en":"I'd like two standing tickets.","hint":"Standing: khu vực đứng."},
+  {"id":"tr-concert-tickets-03","difficulty":"easy","vi":"Cổng mở lúc bảy giờ rưỡi.","en":"The doors open at half past seven.","hint":"Doors open: cổng mở."},
+  {"id":"tr-concert-tickets-04","difficulty":"medium","vi":"Ghế ngồi này có tầm nhìn tốt lên sân khấu không?","en":"Does this seat have a good view of the stage?","hint":"Have a good view of: có tầm nhìn tốt."},
+  {"id":"tr-concert-tickets-05","difficulty":"medium","vi":"Vé đã bán hết trong vòng ba mươi phút.","en":"The tickets sold out within thirty minutes.","hint":"Sell out: bán hết."},
+  {"id":"tr-concert-tickets-06","difficulty":"medium","vi":"Tôi muốn hoàn vé vì không thể tham dự được nữa.","en":"I'd like to refund my ticket because I can no longer attend.","hint":"Refund a ticket: hoàn vé."},
+  {"id":"tr-concert-tickets-07","difficulty":"hard","vi":"Nếu buổi diễn bị hoãn vì thời tiết, vé của bạn vẫn có giá trị cho lịch diễn mới.","en":"If the performance is postponed due to bad weather, your ticket will remain valid for the rescheduled date.","hint":"Câu điều kiện loại một, bị động; remain valid: vẫn có giá trị."},
+  {"id":"tr-concert-tickets-08","difficulty":"hard","vi":"Dù đã xếp hàng từ sáng sớm, nhiều người vẫn không mua được vé vì số lượng quá hạn chế.","en":"Although many people queued from early morning, a large number still failed to buy tickets because the supply was so limited.","hint":"Although + mệnh đề; fail to buy: không mua được."}
+ ]},
+ {"slug":"cooking-class","title":"Lớp học nấu ăn","blurb":"Hỏi công thức, nguyên liệu và các bước chế biến.","level":"medium","items":[
+  {"id":"tr-cooking-class-01","difficulty":"easy","vi":"Bạn cần cho thêm một thìa muối.","en":"You need to add one spoonful of salt.","hint":"Add: thêm vào."},
+  {"id":"tr-cooking-class-02","difficulty":"easy","vi":"Đun sôi nước trước đã.","en":"Bring the water to the boil first.","hint":"Bring to the boil: đun sôi."},
+  {"id":"tr-cooking-class-03","difficulty":"easy","vi":"Thái hành thành lát mỏng.","en":"Slice the onion thinly.","hint":"Slice: thái lát."},
+  {"id":"tr-cooking-class-04","difficulty":"medium","vi":"Xào tỏi cho đến khi có mùi thơm.","en":"Fry the garlic until it smells fragrant.","hint":"Until: cho đến khi."},
+  {"id":"tr-cooking-class-05","difficulty":"medium","vi":"Ướp thịt khoảng ba mươi phút để gia vị thấm đều.","en":"Marinate the meat for about thirty minutes so that the seasoning soaks in evenly.","hint":"So that: để."},
+  {"id":"tr-cooking-class-06","difficulty":"medium","vi":"Đừng để lửa quá to kẻo cháy đáy nồi.","en":"Don't let the heat get too high, or the bottom of the pan will burn.","hint":"Or: nếu không thì."},
+  {"id":"tr-cooking-class-07","difficulty":"hard","vi":"Nếu nước sốt quá đặc, bạn có thể thêm một ít nước ấm và khuấy đều trước khi tắt bếp.","en":"If the sauce becomes too thick, you can add a little warm water and stir well before turning off the heat.","hint":"Câu điều kiện loại một; turn off the heat: tắt bếp."},
+  {"id":"tr-cooking-class-08","difficulty":"hard","vi":"Dù công thức trông đơn giản, việc canh đúng thời gian nướng mới là điều quyết định độ giòn của bánh.","en":"Although the recipe looks simple, timing the baking precisely is what determines the crispness of the cake.","hint":"Although + mệnh đề; timing: canh thời gian."}
+ ]},
+ {"slug":"bike-repair","title":"Sửa xe đạp","blurb":"Mô tả hư hỏng xe đạp, hỏi chi phí và thời gian sửa.","level":"easy","items":[
+  {"id":"tr-bike-repair-01","difficulty":"easy","vi":"Xe đạp của tôi bị xẹp bánh sau.","en":"My bike has a flat back tyre.","hint":"Flat tyre: lốp xẹp."},
+  {"id":"tr-bike-repair-02","difficulty":"easy","vi":"Phanh trước kêu rất to.","en":"The front brake squeaks loudly.","hint":"Squeak: kêu rít."},
+  {"id":"tr-bike-repair-03","difficulty":"easy","vi":"Bạn có thể sửa xích không?","en":"Can you fix the chain?","hint":"Fix: sửa chữa."},
+  {"id":"tr-bike-repair-04","difficulty":"medium","vi":"Sửa xong mất khoảng bao lâu?","en":"How long will the repair take?","hint":"How long will it take: mất bao lâu."},
+  {"id":"tr-bike-repair-05","difficulty":"medium","vi":"Tôi chỉ cần bơm lại lốp và tra dầu xích thôi.","en":"I just need the tyre pumped up and the chain oiled.","hint":"Need + tân ngữ + V3: cần được làm."},
+  {"id":"tr-bike-repair-06","difficulty":"medium","vi":"Chiếc xe này đã được bảo dưỡng định kỳ từ năm ngoái.","en":"This bike has been serviced regularly since last year.","hint":"Has been + V3: đã được."},
+  {"id":"tr-bike-repair-07","difficulty":"hard","vi":"Nếu bánh xe bị cong, thợ sẽ phải thay vành mới, và chi phí có thể cao hơn dự kiến.","en":"If the wheel is bent, the mechanic will have to replace the rim, and the cost may be higher than expected.","hint":"Câu điều kiện loại một; will have to: sẽ phải."},
+  {"id":"tr-bike-repair-08","difficulty":"hard","vi":"Dù tôi đã thay xích mới, xe vẫn trượt số khi lên dốc, nên có lẽ bộ líp cũng cần được kiểm tra.","en":"Although I've fitted a new chain, the bike still slips gears on hills, so the cassette probably needs checking too.","hint":"Although + mệnh đề; slip gears: trượt số."}
+ ]},
+ {"slug":"internet-setup","title":"Lắp đặt mạng internet","blurb":"Đăng ký lắp mạng, hỏi tốc độ và xử lý sự cố kết nối.","level":"medium","items":[
+  {"id":"tr-internet-setup-01","difficulty":"easy","vi":"Tôi muốn đăng ký lắp mạng cho căn hộ mới.","en":"I'd like to sign up for internet service at my new flat.","hint":"Sign up for service: đăng ký dịch vụ."},
+  {"id":"tr-internet-setup-02","difficulty":"easy","vi":"Khi nào thợ có thể đến lắp đặt?","en":"When can the technician come to install it?","hint":"Install: lắp đặt."},
+  {"id":"tr-internet-setup-03","difficulty":"easy","vi":"Tốc độ tải xuống là bao nhiêu?","en":"What is the download speed?","hint":"Download speed: tốc độ tải xuống."},
+  {"id":"tr-internet-setup-04","difficulty":"medium","vi":"Wi-Fi trong phòng ngủ rất yếu, dù đã đặt bộ phát ở phòng khách.","en":"The Wi-Fi in the bedroom is very weak, even though the router is in the living room.","hint":"Even though: dù cho."},
+  {"id":"tr-internet-setup-05","difficulty":"medium","vi":"Mạng bị ngắt từ tối qua nên tôi không thể làm việc.","en":"The connection has been down since last night, so I can't work.","hint":"Has been down since: bị ngắt từ."},
+  {"id":"tr-internet-setup-06","difficulty":"medium","vi":"Bạn có thể kiểm tra đường truyền từ xa giúp tôi không?","en":"Could you check the line remotely for me?","hint":"Remotely: từ xa."},
+  {"id":"tr-internet-setup-07","difficulty":"hard","vi":"Nếu tốc độ vẫn không đạt như cam kết sau một tuần, bạn có quyền yêu cầu hoàn phí một phần.","en":"If the speed still falls short of the promised level after one week, you are entitled to request a partial refund.","hint":"Câu điều kiện loại một; be entitled to: có quyền."},
+  {"id":"tr-internet-setup-08","difficulty":"hard","vi":"Dù nhà cung cấp đã hẹn đến trong ngày, thợ kỹ thuật vẫn tới muộn và phải hẹn lại lịch.","en":"Although the provider had promised a same-day visit, the technician arrived late and the appointment had to be rescheduled.","hint":"Although + mệnh đề; same-day visit: đến trong ngày."}
+ ]},
+ {"slug":"plumbing-repair","title":"Sửa ống nước","blurb":"Báo rò rỉ, mô tả sự cố nước và nhờ thợ đến xử lý.","level":"medium","items":[
+  {"id":"tr-plumbing-repair-01","difficulty":"easy","vi":"Vòi nước trong bếp bị rò rỉ.","en":"The kitchen tap is leaking.","hint":"Leak: rò rỉ."},
+  {"id":"tr-plumbing-repair-02","difficulty":"easy","vi":"Nước không chảy trong phòng tắm.","en":"There is no water running in the bathroom.","hint":"Running water: nước chảy."},
+  {"id":"tr-plumbing-repair-03","difficulty":"easy","vi":"Bạn có thể đến sửa hôm nay không?","en":"Could you come and fix it today?","hint":"Come and fix: đến sửa."},
+  {"id":"tr-plumbing-repair-04","difficulty":"medium","vi":"Có vẻ như đường ống dưới bồn rửa đã bị nứt.","en":"It seems that the pipe under the sink has cracked.","hint":"It seems that: có vẻ như."},
+  {"id":"tr-plumbing-repair-05","difficulty":"medium","vi":"Chúng tôi đã khoá van nước chính để tránh ngập nhà.","en":"We have turned off the main valve to prevent flooding in the house.","hint":"Turn off the valve: khoá van."},
+  {"id":"tr-plumbing-repair-06","difficulty":"medium","vi":"Nước nóng ra rất chậm sau khi sửa máy đun.","en":"Hot water comes out very slowly since the heater was repaired.","hint":"Since + mệnh đề quá khứ."},
+  {"id":"tr-plumbing-repair-07","difficulty":"hard","vi":"Nếu ống bị nứt ở tường, thợ sẽ phải đục một phần để thay đường ống mới.","en":"If the pipe is cracked inside the wall, the plumber will have to break open a section to replace it.","hint":"Câu điều kiện loại một; break open: đục mở."},
+  {"id":"tr-plumbing-repair-08","difficulty":"hard","vi":"Dù đã gọi thợ từ sáng, chúng tôi vẫn phải dùng xô nước vì đường ống chính bị tắc hoàn toàn.","en":"Although we called the plumber in the morning, we still had to use buckets of water because the main pipe was completely blocked.","hint":"Although + mệnh đề; blocked: bị tắc."}
+ ]},
+ {"slug":"electrician-visit","title":"Thợ điện đến nhà","blurb":"Báo mất điện, hỏi nguyên nhân và nhờ kiểm tra an toàn.","level":"medium","items":[
+  {"id":"tr-electrician-visit-01","difficulty":"easy","vi":"Đèn trong phòng khách bị chập chờn.","en":"The lights in the living room keep flickering.","hint":"Flicker: chập chờn."},
+  {"id":"tr-electrician-visit-02","difficulty":"easy","vi":"Ổ cắm này không còn hoạt động.","en":"This socket no longer works.","hint":"No longer: không còn."},
+  {"id":"tr-electrician-visit-03","difficulty":"easy","vi":"Cầu dao vừa bị nhảy.","en":"The circuit breaker has just tripped.","hint":"Has just + V3: vừa."},
+  {"id":"tr-electrician-visit-04","difficulty":"medium","vi":"Tôi nghe thấy mùi khét gần bảng điện.","en":"I can smell something burning near the fuse box.","hint":"Smell something burning: ngửi thấy mùi khét."},
+  {"id":"tr-electrician-visit-05","difficulty":"medium","vi":"Bạn có thể kiểm tra toàn bộ hệ thống dây điện trong nhà không?","en":"Could you check the entire wiring system in the house?","hint":"Entire: toàn bộ."},
+  {"id":"tr-electrician-visit-06","difficulty":"medium","vi":"Chúng tôi đã tắt điện ở khu vực bếp trước khi sửa.","en":"We switched off the power in the kitchen before starting the repair.","hint":"Switch off: tắt."},
+  {"id":"tr-electrician-visit-07","difficulty":"hard","vi":"Nếu dây điện bị chạm chập, bạn cần ngắt nguồn chính ngay và không tự ý chạm vào thiết bị.","en":"If the wires are short-circuiting, you must cut off the main supply immediately and avoid touching the equipment yourself.","hint":"Câu điều kiện loại một; short-circuit: chạm chập."},
+  {"id":"tr-electrician-visit-08","difficulty":"hard","vi":"Dù hệ thống đã được lắp từ vài năm trước, thợ điện vẫn đề nghị nâng cấp vì công suất không còn đủ dùng.","en":"Although the system was installed a few years ago, the electrician recommended an upgrade because its capacity is no longer sufficient.","hint":"Although + mệnh đề; capacity: công suất."}
+ ]},
+ {"slug":"neighbourhood-meeting","title":"Họp tổ dân phố","blurb":"Đề xuất ý kiến, bàn về vệ sinh chung và an ninh khu phố.","level":"medium","items":[
+  {"id":"tr-neighbourhood-meeting-01","difficulty":"easy","vi":"Cuộc họp tổ dân phố sẽ diễn ra vào tối thứ Năm.","en":"The neighbourhood meeting will take place on Thursday evening.","hint":"Take place: diễn ra."},
+  {"id":"tr-neighbourhood-meeting-02","difficulty":"easy","vi":"Chúng ta cần dọn dẹp con hẻm này.","en":"We need to clean up this alley.","hint":"Clean up: dọn dẹp."},
+  {"id":"tr-neighbourhood-meeting-03","difficulty":"easy","vi":"Ai có ý kiến gì không?","en":"Does anyone have any suggestions?","hint":"Have suggestions: có ý kiến."},
+  {"id":"tr-neighbourhood-meeting-04","difficulty":"medium","vi":"Tôi đề nghị lắp thêm đèn đường ở đầu ngõ để tăng an ninh.","en":"I propose installing more streetlights at the end of the lane to improve safety.","hint":"Propose + V-ing: đề nghị làm gì."},
+  {"id":"tr-neighbourhood-meeting-05","difficulty":"medium","vi":"Mỗi hộ nên đóng góp một khoản nhỏ cho quỹ bảo trì chung.","en":"Each household should contribute a small amount to the shared maintenance fund.","hint":"Contribute to: đóng góp vào."},
+  {"id":"tr-neighbourhood-meeting-06","difficulty":"medium","vi":"Chúng ta sẽ bỏ phiếu để quyết định phương án cuối cùng.","en":"We will vote to decide on the final option.","hint":"Vote to decide: bỏ phiếu quyết định."},
+  {"id":"tr-neighbourhood-meeting-07","difficulty":"hard","vi":"Nếu đa số hộ dân đồng ý, ban quản lý sẽ triển khai chương trình phân loại rác từ đầu năm sau.","en":"If most households agree, the management committee will launch a waste sorting programme early next year.","hint":"Câu điều kiện loại một; launch a programme: triển khai chương trình."},
+  {"id":"tr-neighbourhood-meeting-08","difficulty":"hard","vi":"Dù một số cư dân lo ngại về chi phí, nhiều người đồng tình rằng khu phố sạch đẹp sẽ có lợi cho tất cả.","en":"Although some residents are concerned about the cost, many agree that a clean neighbourhood would benefit everyone.","hint":"Although + mệnh đề; be concerned about: lo ngại về."}
+ ]},
+ {"slug":"vote-election","title":"Bầu cử và ý kiến cử tri","blurb":"Nói về bầu cử, phiếu bầu và quyền công dân.","level":"medium","items":[
+  {"id":"tr-vote-election-01","difficulty":"easy","vi":"Mọi người có quyền đi bầu cử từ mười tám tuổi.","en":"Everyone aged eighteen or over has the right to vote.","hint":"Have the right to: có quyền."},
+  {"id":"tr-vote-election-02","difficulty":"easy","vi":"Phòng bỏ phiếu mở cửa từ bảy giờ sáng.","en":"The polling station opens at seven in the morning.","hint":"Polling station: điểm bỏ phiếu."},
+  {"id":"tr-vote-election-03","difficulty":"easy","vi":"Bạn nhớ mang theo giấy tờ tuỳ thân.","en":"Remember to bring some identification.","hint":"Identification: giấy tờ tuỳ thân."},
+  {"id":"tr-vote-election-04","difficulty":"medium","vi":"Nhiều người trẻ cho rằng lá phiếu của mình không tạo ra sự khác biệt.","en":"Many young people feel that their vote makes no difference.","hint":"Make a difference: tạo ra khác biệt."},
+  {"id":"tr-vote-election-05","difficulty":"medium","vi":"Các ứng cử viên đã trình bày chương trình hành động trên truyền hình.","en":"The candidates presented their policy platforms on television.","hint":"Policy platform: chương trình chính sách."},
+  {"id":"tr-vote-election-06","difficulty":"medium","vi":"Tỷ lệ cử tri tham gia bỏ phiếu đã tăng so với lần trước.","en":"Voter turnout has increased compared with the previous election.","hint":"Voter turnout: tỷ lệ cử tri tham gia."},
+  {"id":"tr-vote-election-07","difficulty":"hard","vi":"Nếu cử tri không hiểu rõ các chính sách, họ có thể bị ảnh hưởng bởi những thông tin gây hiểu lầm.","en":"If voters do not fully understand the policies, they may be swayed by misleading information.","hint":"Câu điều kiện loại một; be swayed by: bị ảnh hưởng bởi."},
+  {"id":"tr-vote-election-08","difficulty":"hard","vi":"Dù hệ thống bầu cử được cải tiến nhiều, vẫn còn tranh luận về cách đảm bảo sự minh bạch.","en":"Although the electoral system has been considerably improved, debate continues over how to ensure transparency.","hint":"Although + mệnh đề; electoral system: hệ thống bầu cử."}
+ ]},
+ {"slug":"dental-clinic","title":"Khám răng","blurb":"Đặt lịch khám răng, mô tả đau nhức và hỏi về điều trị.","level":"medium","items":[
+  {"id":"tr-dental-clinic-01","difficulty":"easy","vi":"Tôi muốn đặt lịch khám răng vào thứ Ba.","en":"I'd like to book a dental check-up on Tuesday.","hint":"Book a check-up: đặt lịch khám."},
+  {"id":"tr-dental-clinic-02","difficulty":"easy","vi":"Răng hàm bên phải của tôi bị đau.","en":"My lower right molar is painful.","hint":"Painful: đau."},
+  {"id":"tr-dental-clinic-03","difficulty":"easy","vi":"Nướu của tôi bị chảy máu khi đánh răng.","en":"My gums bleed when I brush my teeth.","hint":"Bleed when: chảy máu khi."},
+  {"id":"tr-dental-clinic-04","difficulty":"medium","vi":"Nha sĩ đề nghị tôi lấy cao răng định kỳ sáu tháng một lần.","en":"The dentist recommended that I have a scale and polish every six months.","hint":"Recommend that: đề nghị rằng."},
+  {"id":"tr-dental-clinic-05","difficulty":"medium","vi":"Tôi có cần chụp X-quang trước khi điều trị không?","en":"Do I need an X-ray before the treatment?","hint":"Need an X-ray: cần chụp X-quang."},
+  {"id":"tr-dental-clinic-06","difficulty":"medium","vi":"Sau khi nhổ răng, bạn nên tránh ăn đồ quá nóng trong hai ngày.","en":"After the tooth extraction, you should avoid very hot food for two days.","hint":"Avoid + V-ing: tránh làm gì."},
+  {"id":"tr-dental-clinic-07","difficulty":"hard","vi":"Nếu đau kéo dài quá ba ngày hoặc sưng má, bạn nên quay lại phòng khám để được kiểm tra ngay.","en":"If the pain lasts longer than three days or your cheek swells, you should return to the clinic for an immediate check.","hint":"Câu điều kiện loại một; swell: sưng lên."},
+  {"id":"tr-dental-clinic-08","difficulty":"hard","vi":"Dù tôi rất sợ nha khoa, nha sĩ đã giải thích từng bước nên tôi cảm thấy bớt lo lắng hơn nhiều.","en":"Although I am very afraid of dentists, the dentist explained each step, so I felt much less anxious.","hint":"Although + mệnh đề; anxious: lo lắng."}
+ ]},
+ {"slug":"eye-test","title":"Kiểm tra mắt và mua kính","blurb":"Đo thị lực, chọn gọng kính và hỏi về tròng kính.","level":"easy","items":[
+  {"id":"tr-eye-test-01","difficulty":"easy","vi":"Mắt tôi bị mờ khi đọc sách.","en":"My eyes get blurry when I read.","hint":"Get blurry: bị mờ."},
+  {"id":"tr-eye-test-02","difficulty":"easy","vi":"Tôi cần đo lại độ cận.","en":"I need my eyesight re-tested.","hint":"Eyesight: thị lực."},
+  {"id":"tr-eye-test-03","difficulty":"easy","vi":"Gọng kính này nhẹ và thoải mái.","en":"This frame is light and comfortable.","hint":"Frame: gọng kính."},
+  {"id":"tr-eye-test-04","difficulty":"medium","vi":"Tôi thường xuyên nhìn màn hình máy tính nên mắt rất mỏi.","en":"I spend a lot of time looking at a computer screen, so my eyes get very tired.","hint":"Spend time doing: dành thời gian làm gì."},
+  {"id":"tr-eye-test-05","difficulty":"medium","vi":"Bạn có loại tròng chống ánh sáng xanh không?","en":"Do you have lenses that block blue light?","hint":"Block light: chặn ánh sáng."},
+  {"id":"tr-eye-test-06","difficulty":"medium","vi":"Kính mới sẽ sẵn sàng sau khoảng một tuần.","en":"The new glasses will be ready in about a week.","hint":"Will be ready in: sẽ sẵn sàng trong."},
+  {"id":"tr-eye-test-07","difficulty":"hard","vi":"Nếu bạn thường xuyên đau đầu sau khi đọc, bác sĩ có thể kiểm tra xem bạn có cần điều chỉnh độ kính không.","en":"If you often get headaches after reading, the optometrist may check whether your prescription needs adjusting.","hint":"Câu điều kiện loại một; prescription: độ kính."},
+  {"id":"tr-eye-test-08","difficulty":"hard","vi":"Dù gọng kính này đắt hơn các mẫu khác, nhân viên khuyên tôi chọn nó vì phù hợp với khuôn mặt tôi.","en":"Although this frame is more expensive than the others, the assistant recommended it because it suits my face shape.","hint":"Although + mệnh đề; suit one's face: hợp với khuôn mặt."}
+ ]},
+ {"slug":"hairdresser","title":"Đi cắt tóc","blurb":"Mô tả kiểu tóc mong muốn, hỏi về cắt và tạo kiểu.","level":"easy","items":[
+  {"id":"tr-hairdresser-01","difficulty":"easy","vi":"Tôi muốn cắt tóc ngắn hơn một chút.","en":"I'd like to have my hair cut a bit shorter.","hint":"Have something done: nhờ ai làm gì."},
+  {"id":"tr-hairdresser-02","difficulty":"easy","vi":"Bạn có thể tỉa mái cho tôi không?","en":"Could you trim my fringe?","hint":"Trim: tỉa."},
+  {"id":"tr-hairdresser-03","difficulty":"easy","vi":"Mất khoảng bao lâu để gội và sấy?","en":"How long does it take to wash and dry it?","hint":"How long does it take: mất bao lâu."},
+  {"id":"tr-hairdresser-04","difficulty":"medium","vi":"Tôi muốn nhuộm màu nâu nhẹ, không quá sáng.","en":"I'd like a soft brown colour, not too light.","hint":"Not too light: không quá sáng."},
+  {"id":"tr-hairdresser-05","difficulty":"medium","vi":"Bạn nghĩ kiểu tóc này có hợp với khuôn mặt tôi không?","en":"Do you think this hairstyle suits my face?","hint":"Suit: hợp với."},
+  {"id":"tr-hairdresser-06","difficulty":"medium","vi":"Tôi bị gàu nên muốn dùng dầu gội đặc biệt.","en":"I have dandruff, so I'd like to use a special shampoo.","hint":"Dandruff: gàu."},
+  {"id":"tr-hairdresser-07","difficulty":"hard","vi":"Nếu tóc bạn đã được uốn trước đó, nên đợi ít nhất hai tuần trước khi nhuộm để tránh làm hư tóc.","en":"If your hair has been permed before, you should wait at least two weeks before dyeing it to avoid damaging it.","hint":"Câu điều kiện loại một; perm: uốn tóc."},
+  {"id":"tr-hairdresser-08","difficulty":"hard","vi":"Dù kiểu tóc này trông đẹp trên ảnh, thợ cắt tóc giải thích rằng tóc của tôi sẽ khó giữ dáng hơn.","en":"Although this style looks lovely in the photo, the stylist explained that my hair would be harder to keep in shape.","hint":"Although + mệnh đề; keep in shape: giữ dáng."}
+ ]},
+ {"slug":"florist-order","title":"Đặt hoa","blurb":"Đặt hoa cho sự kiện, chọn màu và nhờ giao hàng.","level":"easy","items":[
+  {"id":"tr-florist-order-01","difficulty":"easy","vi":"Tôi muốn đặt một bó hoa hồng.","en":"I'd like to order a bunch of roses.","hint":"A bunch of: một bó."},
+  {"id":"tr-florist-order-02","difficulty":"easy","vi":"Bạn có hoa tươi màu trắng không?","en":"Do you have fresh white flowers?","hint":"Fresh: tươi."},
+  {"id":"tr-florist-order-03","difficulty":"easy","vi":"Bạn có thể giao hoa trong buổi chiều không?","en":"Can you deliver the flowers this afternoon?","hint":"Deliver: giao hàng."},
+  {"id":"tr-florist-order-04","difficulty":"medium","vi":"Tôi muốn hoa có màu hợp với bộ trang trí của phòng tiệc.","en":"I'd like flowers that match the decorations in the banquet hall.","hint":"Match: hợp với."},
+  {"id":"tr-florist-order-05","difficulty":"medium","vi":"Xin viết thiệp chúc mừng sinh nhật kèm theo bó hoa.","en":"Please include a birthday card with the bouquet.","hint":"Include: kèm theo."},
+  {"id":"tr-florist-order-06","difficulty":"medium","vi":"Hoa này sẽ giữ tươi lâu hơn nếu được đặt xa ánh nắng.","en":"These flowers will stay fresh longer if they are kept away from direct sunlight.","hint":"Stay fresh: giữ tươi."},
+  {"id":"tr-florist-order-07","difficulty":"hard","vi":"Nếu đơn hàng được đặt trước thứ Năm, cửa hàng sẽ chuẩn bị hoa theo đúng màu bạn yêu cầu.","en":"If the order is placed before Thursday, the shop will prepare the flowers in exactly the colours you requested.","hint":"Câu điều kiện loại một, bị động; in exactly the colours: đúng màu."},
+  {"id":"tr-florist-order-08","difficulty":"hard","vi":"Dù số lượng hoa đã được đặt từ tuần trước, cửa hàng vẫn phải đổi một vài loại vì nguồn hàng bị thiếu.","en":"Although the quantity was ordered last week, the shop still had to replace some varieties because of a shortage of supply.","hint":"Although + mệnh đề; shortage: thiếu hụt."}
+ ]},
+ {"slug":"sports-club-tryout","title":"Thử việc ở câu lạc bộ thể thao","blurb":"Đăng ký thử tập, hỏi lịch tập và yêu cầu về thể lực.","level":"medium","items":[
+  {"id":"tr-sports-club-tryout-01","difficulty":"easy","vi":"Tôi muốn đăng ký buổi thử tập của câu lạc bộ.","en":"I'd like to sign up for a trial session at the club.","hint":"Trial session: buổi thử."},
+  {"id":"tr-sports-club-tryout-02","difficulty":"easy","vi":"Các buổi tập diễn ra vào tối thứ Hai và thứ Tư.","en":"Training sessions take place on Monday and Wednesday evenings.","hint":"Take place: diễn ra."},
+  {"id":"tr-sports-club-tryout-03","difficulty":"easy","vi":"Tôi chưa từng chơi bóng đá theo đội.","en":"I've never played football in a team before.","hint":"Never + V3: chưa bao giờ."},
+  {"id":"tr-sports-club-tryout-04","difficulty":"medium","vi":"Huấn luyện viên sẽ đánh giá thể lực của từng người trong buổi đầu tiên.","en":"The coach will assess each player's fitness during the first session.","hint":"Assess: đánh giá."},
+  {"id":"tr-sports-club-tryout-05","difficulty":"medium","vi":"Bạn cần có giấy khám sức khoẻ trước khi tham gia thi đấu.","en":"You need a medical certificate before taking part in competitions.","hint":"Take part in: tham gia vào."},
+  {"id":"tr-sports-club-tryout-06","difficulty":"medium","vi":"Tôi đã tập chạy bộ đều đặn trong ba tháng qua.","en":"I have been running regularly for the past three months.","hint":"Have been + V-ing: đã làm liên tục."},
+  {"id":"tr-sports-club-tryout-07","difficulty":"hard","vi":"Nếu bạn vượt qua buổi thử, câu lạc bộ sẽ mời bạn tham gia lớp tập chính thức từ đầu mùa giải.","en":"If you pass the trial, the club will invite you to join the official squad from the start of the season.","hint":"Câu điều kiện loại một; squad: đội hình."},
+  {"id":"tr-sports-club-tryout-08","difficulty":"hard","vi":"Dù thể lực của tôi vẫn còn hạn chế, huấn luyện viên nhận xét rằng tinh thần học hỏi của tôi rất đáng khích lệ.","en":"Although my stamina is still limited, the coach remarked that my eagerness to learn was very encouraging.","hint":"Although + mệnh đề; stamina: thể lực."}
+ ]}
+]

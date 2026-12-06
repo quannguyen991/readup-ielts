@@ -88,7 +88,7 @@
     "ielts:crawl-catalog": "python scripts/ielts/crawl-public-catalog.py",
     "cambridge:anki-import": "python scripts/cambridge/import-anki-vocabulary.py",
     "ielts:audit-sources": "tsx scripts/ielts/audit-source-bank.ts",
-    "build:web": "expo export -p web --max-workers 2",
+    "build:web": "node scripts/sync-bodies.mjs && expo export -p web --max-workers 2",
     "setup:check": "tsx scripts/check-setup.ts",
     "test": "node scripts/sync-bodies.mjs && tsx --test \"src/**/*.test.ts\"",
     "typecheck": "tsc --noEmit",

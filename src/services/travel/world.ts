@@ -159,7 +159,7 @@ export const CITIES: Record<CityId, CityMeta> = {
     id: 'newyork', name: { vi: 'New York', en: 'New York' }, country: { vi: 'Hoa Kỳ', en: 'United States' },
     utcOffsetHours: -5, eurDst: false, level: 3, band: '7+',
     tagline: { vi: 'Tàu điện ngầm, Central Park, Broadway', en: 'Subway stops, Central Park, Broadway' },
-    tint: '#3D83B6', mapAt: { x: 9, y: 9 }, requires: 'seoul', poiCount: 5,
+    tint: '#3D83B6', mapAt: { x: 8, y: 10 }, requires: 'seoul', poiCount: 5,
   },
   istanbul: {
     id: 'istanbul', name: { vi: 'Istanbul', en: 'Istanbul' }, country: { vi: 'Thổ Nhĩ Kỳ', en: 'Türkiye' },

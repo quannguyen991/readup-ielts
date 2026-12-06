@@ -2,6 +2,10 @@ import SEED_BASE from './seed/translation-sets/index.json';
 import SEED_EXTRA from './seed/translation-sets/extra.json';
 import SEED_EXTRA2 from './seed/translation-sets/extra2.json';
 import SEED_EXTRA3 from './seed/translation-sets/extra3.json';
+import SEED_EXTRA4 from './seed/translation-sets/extra4.json';
+import SEED_EXTRA5 from './seed/translation-sets/extra5.json';
+import SEED_EXTRA6 from './seed/translation-sets/extra6.json';
+import SEED_EXTRA7 from './seed/translation-sets/extra7.json';
 import {
   SENTENCE_TOPIC_LABEL,
   TRANSLATION_SENTENCES,
@@ -122,6 +126,63 @@ const SEED_TOPIC: Record<string, SentenceTopic> = {
   'urban-planning': 'society', 'education-reform': 'education', 'privacy-data': 'technology',
   'ageing-society': 'society', 'cultural-heritage': 'society', inequality: 'society',
   'science-funding': 'education',
+  'ordering-food': 'health', 'bargaining-prices': 'economy', 'doctor-visit': 'health',
+  'bank-account': 'economy', 'meetings-agenda': 'work', 'flight-booking': 'travel',
+  'library-study': 'education', 'exam-prep': 'education', 'complaints-refunds': 'economy',
+  'hotel-checkin': 'travel', 'emergency-call': 'health', 'small-talk': 'society',
+  'apologies-requests': 'society', 'opinions-debate': 'society', 'recycling-habits': 'environment',
+  gardening: 'environment', 'car-service': 'technology', parenting: 'family',
+  'news-reporting': 'media', 'startup-business': 'work',
+  'wedding-invitation': 'society',
+  'moving-house': 'society',
+  'car-rental': 'travel',
+  'post-office': 'economy',
+  'pharmacy-visit': 'health',
+  'laundry-service': 'economy',
+  'gym-membership': 'health',
+  'lost-property': 'society',
+  'performance-review': 'work',
+  'salary-negotiation': 'work',
+  'project-deadline': 'work',
+  'conference-call': 'work',
+  'essay-writing': 'education',
+  'scholarship-application': 'education',
+  'language-exchange': 'education',
+  'ielts-band8-education-opinion': 'education',
+  'ielts-band9-technology-argument': 'technology',
+  'ielts-band8-environment-cause-effect': 'environment',
+  'ielts-band9-health-policy': 'health',
+  'ielts-band8-urbanisation-problem': 'society',
+  'ielts-band9-globalisation': 'society',
+  'ielts-band8-media-influence': 'media',
+  'ielts-band9-work-life-balance': 'work',
+  'ielts-band8-ageing-workforce': 'society',
+  'ielts-band9-cultural-identity': 'society',
+  'ielts-band8-transport-solutions': 'society',
+  'ielts-band9-economy-inflation': 'economy',
+  'traffic-accident-report': 'society',
+  'weather-warning': 'environment',
+  'first-date': 'family',
+  'job-resignation': 'work',
+  'apology-letter': 'economy',
+  'restaurant-review': 'health',
+  'camping-trip': 'travel',
+  'hiking-mountain': 'travel',
+  'souvenir-shopping': 'economy',
+  'museum-visit': 'education',
+  'concert-tickets': 'media',
+  'cooking-class': 'health',
+  'bike-repair': 'technology',
+  'internet-setup': 'technology',
+  'plumbing-repair': 'society',
+  'electrician-visit': 'technology',
+  'neighbourhood-meeting': 'society',
+  'vote-election': 'society',
+  'dental-clinic': 'health',
+  'eye-test': 'health',
+  'hairdresser': 'health',
+  'florist-order': 'economy',
+  'sports-club-tryout': 'health',
 };
 
 type SeedSet = {
@@ -133,7 +194,7 @@ type SeedSet = {
 };
 
 function seeded(): TranslationSet[] {
-  return ([...(SEED_BASE as SeedSet[]), ...(SEED_EXTRA as SeedSet[]), ...(SEED_EXTRA2 as SeedSet[]), ...(SEED_EXTRA3 as SeedSet[])]).map((s) => {
+  return ([...(SEED_BASE as SeedSet[]), ...(SEED_EXTRA as SeedSet[]), ...(SEED_EXTRA2 as SeedSet[]), ...(SEED_EXTRA3 as SeedSet[]), ...(SEED_EXTRA4 as SeedSet[]), ...(SEED_EXTRA5 as SeedSet[]), ...(SEED_EXTRA6 as SeedSet[]), ...(SEED_EXTRA7 as SeedSet[])]).map((s) => {
     const topic = SEED_TOPIC[s.slug] ?? 'society';
     return {
       id: `tset-${s.slug}`,
