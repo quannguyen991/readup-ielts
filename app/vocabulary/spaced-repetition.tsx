@@ -1,5 +1,5 @@
 import React, { useMemo, useState, useEffect } from 'react';
-import { Pressable, Text, TextInput, View, useWindowDimensions } from 'react-native';
+import { Pressable, ScrollView, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { router } from 'expo-router';
 
 import { Screen } from '@/components/layout/Screen';
@@ -7,6 +7,9 @@ import { NeonPageHero } from '@/components/neon/NeonPageHero';
 import { NEON_COLORS, NeonWindow, PixelText } from '@/components/neon/Neon';
 import { useNow } from '@/lib/clock';
 import { Icon } from '@/components/ui/Icon';
+import { Badge } from '@/components/ui/Badge';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
 import { pronounce } from '@/services/audio/pronounce';
 import { WordExtras } from '@/components/vocab/WordExtras';
 import { useVocabStore, type VocabEntry } from '@/store/useVocabStore';
@@ -30,7 +33,6 @@ import type { Locale } from '@/i18n/keys';
 
 /** Nhãn thứ bằng tiếng Anh, cùng thứ tự với `WEEKDAY_LABELS` (CN → Th7). */
 const WEEKDAY_EN = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-const MUTED = '#6B6890';
 
 export default function SpacedRepetitionScreen() {
   const { width } = useWindowDimensions();
@@ -191,27 +193,17 @@ export default function SpacedRepetitionScreen() {
   );
   const maxForecast = Math.max(1, ...forecast.map((f) => f.count));
 
-  const SOFT_SHADOW = { boxShadow: '0 4px 0 rgba(42,34,181,0.34)' } as object;
-  const dueNow = dueEntries.length;
-  const total = Object.keys(entries).length;
-  const filters: { key: typeof filterMode; label: string; count: number; on: string; onText: string }[] = [
-    { key: 'all', label: L('Tất cả', 'All'), count: total, on: NEON_COLORS.indigo, onText: '#FFFFFF' },
-    { key: 'due', label: L('Đến hạn', 'Due'), count: dueNow, on: '#FFD84A', onText: '#2B1D00' },
-    { key: 'forgetful', label: L('Hay quên', 'Often forgot'), count: levels.forgetful, on: NEON_COLORS.pink, onText: '#FFFFFF' },
-    { key: 'mastered', label: L('Nhớ sâu', 'Long-term'), count: levels.mastered, on: NEON_COLORS.cyan, onText: '#06332F' },
-  ];
-  const shownWords = wordList.slice(0, visible);
-
   return (
     <Screen>
+      {/* Đầu trang kiểu hero trang chủ: tên trang, số từ và nút ôn. */}
       <Pressable
         accessibilityRole="button"
         accessibilityLabel={L('Quay lại', 'Back')}
         onPress={() => router.back()}
-        style={({ pressed }: { pressed: boolean }) => ({ marginBottom: 12, alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', gap: 6, minHeight: 40, paddingHorizontal: 14, borderRadius: 999, borderWidth: 2, borderColor: NEON_COLORS.indigo, backgroundColor: '#FFFFFF', opacity: pressed ? 0.9 : 1, ...SOFT_SHADOW } as object)}
+        className="mb-3 flex-row items-center gap-1 self-start rounded-full bg-surfaceAlt px-3 py-1.5"
       >
-        <Icon name="chevron-left" size={16} color={NEON_COLORS.indigo} />
-        <Text className="font-nun-heavy" style={{ fontSize: 14, color: NEON_COLORS.indigo }}>{L('Quay lại', 'Back')}</Text>
+        <Icon name="chevron-left" size={16} color="#94A3B8" />
+        <Text style={{ fontSize: 13, fontWeight: '600', color: '#94A3B8' }}>{L('Quay lại', 'Back')}</Text>
       </Pressable>
 
       {/* Đầu trang cùng khung neon với trang "Hôm nay". */}
@@ -286,37 +278,8 @@ export default function SpacedRepetitionScreen() {
                 <Text className="font-nun-strong" style={{ fontSize: 13, color: hot ? '#2B1D00' : '#6B6890' }}>{label}</Text>
                 <PixelText size={28} color={hot ? '#2B1D00' : NEON_COLORS.indigo}>{d.count}</PixelText>
               </View>
-              <Text className="font-nun-heavy" style={{ fontSize: 13, color: 'rgba(255,255,255,0.85)' }}>
-                {summary.scheduled === 0
-                  ? L('Học một vòng để xếp lịch', 'Study a round to build the plan')
-                  : L(`Đã lên lịch ${summary.scheduled} từ · mai ${summary.tomorrow} · 7 ngày ${summary.week}`, `${summary.scheduled} scheduled · tomorrow ${summary.tomorrow} · 7 days ${summary.week}`)}
-              </Text>
-            </View>
-            <Text className="font-nun-heavy" style={{ fontSize: wide ? 26 : 21, lineHeight: wide ? 32 : 27, color: '#FFFFFF' }}>
-              {dueNow > 0 ? L(`${dueNow} từ đến hạn ôn`, `${dueNow} words due`) : L('Hôm nay chưa có từ đến hạn', 'Nothing due today')}
-            </Text>
-            <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 10, marginTop: 4 }}>
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel={L('Ôn ngay với bộ thẻ', 'Review now with flashcards')}
-                onPress={() => router.push('/vocabulary/topic/so-tu' as never)}
-                style={({ hovered, pressed }: { hovered?: boolean; pressed?: boolean }) => ({ flexGrow: 1, flexBasis: 200, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 10, minHeight: 56, paddingLeft: 22, paddingRight: 8, borderRadius: 28, backgroundColor: hovered ? '#FFE680' : '#FFD84A', borderWidth: 2, borderColor: '#FFF1A8', ...({ boxShadow: pressed ? '0 1px 0 #B88A00' : '0 5px 0 #B88A00' } as object), transform: [{ translateY: pressed ? 4 : 0 }] })}
-              >
-                <Text className="font-nun-heavy" style={{ fontSize: 18, color: '#2B1D00' }}>
-                  {dueNow > 0 ? L(`Ôn ngay (${dueNow})`, `Review now (${dueNow})`) : L('Ôn tất cả', 'Review all')}
-                </Text>
-                <NeonIcon name="next" height={40} />
-              </Pressable>
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel={L('Ôn với thứ tự ngẫu nhiên', 'Review in random order')}
-                onPress={() => router.push({ pathname: '/vocabulary/topic/so-tu', params: { shuffle: '1' } } as never)}
-                style={({ hovered }: { hovered?: boolean }) => ({ minHeight: 56, paddingHorizontal: 20, borderRadius: 28, alignItems: 'center', justifyContent: 'center', borderWidth: 2, borderColor: 'rgba(255,255,255,0.45)', backgroundColor: hovered ? 'rgba(255,255,255,0.16)' : 'rgba(255,255,255,0.08)' })}
-              >
-                <Text className="font-nun-heavy" style={{ fontSize: 15, color: '#FFFFFF' }}>{L('Trộn thẻ để ôn', 'Shuffle cards')}</Text>
-              </Pressable>
-            </View>
-          </View>
+            );
+          })}
         </View>
         {dueEntries.length > 0 || resetDone !== null ? (
           <View style={{ marginTop: 12, flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 10 }}>
@@ -410,100 +373,23 @@ export default function SpacedRepetitionScreen() {
         </NeonWindow>
       </View>
 
-      {/* Danh sách từ: tìm kiếm, lọc, rồi từng thẻ */}
-      <View style={{ gap: 14 }}>
-        <NeonHeading title={L('Từ đã học', 'Learned words')} icon="book" subtitle={L(`${wordList.length} / ${total} từ`, `${wordList.length} / ${total} words`)} />
-
-        <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 10 }}>
-          <View style={{ flexGrow: 1, flexBasis: 220, minWidth: 0, flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 46, paddingHorizontal: 16, borderRadius: 999, borderWidth: 2, borderColor: NEON_COLORS.indigo, backgroundColor: '#FFFFFF', ...SOFT_SHADOW }}>
-            <Icon name="search" size={16} color={NEON_COLORS.indigo} />
-            <TextInput
-              placeholder={L('Tìm theo từ, nghĩa hoặc ví dụ...', 'Search by word, meaning or example...')}
-              value={search}
-              onChangeText={changeSearch}
-              placeholderTextColor="#8D88B8"
-              accessibilityLabel={L('Tìm từ', 'Search words')}
-              style={{ flex: 1, minWidth: 0, fontSize: 14, color: NEON_COLORS.ink, outlineStyle: 'none' as never }}
-            />
-            {search ? (
-              <Pressable accessibilityRole="button" accessibilityLabel={L('Xoá tìm kiếm', 'Clear search')} onPress={() => changeSearch('')} hitSlop={10}>
-                <Text style={{ fontSize: 14, color: NEON_COLORS.indigo }}>✕</Text>
-              </Pressable>
-            ) : null}
-          </View>
-          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
-            {filters.map((f) => {
-              const on = filterMode === f.key;
-              return (
-                <Pressable
-                  key={f.key}
-                  accessibilityRole="button"
-                  accessibilityState={{ selected: on }}
-                  onPress={() => changeFilter(f.key)}
-                  style={({ pressed }: { pressed: boolean }) => ({ minHeight: 44, paddingHorizontal: 16, justifyContent: 'center', borderRadius: 999, borderWidth: 2, borderColor: NEON_COLORS.indigo, backgroundColor: on ? f.on : '#FFFFFF', opacity: pressed ? 0.9 : 1, ...SOFT_SHADOW } as object)}
-                >
-                  <Text className="font-nun-heavy" style={{ fontSize: 14, color: on ? f.onText : NEON_COLORS.indigo }}>{f.label} ({f.count})</Text>
-                </Pressable>
-              );
-            })}
-          </View>
-        </View>
-
-        <View style={{ gap: 12 }}>
-          {shownWords.map((entry) => {
-            const b = dueLabel(entry);
-            return (
-              <View
-                key={entry.id}
-                style={{ borderRadius: 20, borderWidth: 2, borderColor: NEON_COLORS.indigo, backgroundColor: '#FFFFFF', paddingHorizontal: 18, paddingVertical: 14, flexDirection: wide ? 'row' : 'column', alignItems: wide ? 'center' : 'flex-start', justifyContent: 'space-between', gap: 12, ...SOFT_SHADOW }}
-              >
-                <View style={{ flex: wide ? 1.2 : undefined, minWidth: 0 }}>
-                  <Text className="font-nun-heavy" style={{ fontSize: 19, color: NEON_COLORS.ink }}>{entry.word}</Text>
-                  <Text className="font-nun-strong" style={{ fontSize: 13, color: MUTED, marginTop: 2 }}>
-                    {entry.partOfSpeech ?? 'word'}
-                    {entry.phonetic ? ` · ${entry.phonetic}` : ''}
-                  </Text>
-                  <RelatedWords word={entry.lemma || entry.word} synonyms={entry.synonyms} antonyms={entry.antonyms} />
-                </View>
-
-                <View style={{ flex: wide ? 1.8 : undefined, minWidth: 0 }}>
-                  <Text className="font-nun-heavy" style={{ fontSize: 15, color: NEON_COLORS.ink }}>{entry.definitionVi ?? entry.definitionGeneral ?? '—'}</Text>
-                  {entry.exampleSentence ? (
-                    <View style={{ marginTop: 3 }}>
-                      <ExampleSentence example={entry.exampleSentence} word={entry.word} className="font-sans text-label text-muted" />
-                    </View>
-                  ) : null}
-                </View>
-
-                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, alignSelf: wide ? 'center' : 'flex-end' }}>
-                  {b ? (
-                    <View style={{ borderRadius: 999, paddingHorizontal: 10, paddingVertical: 4, backgroundColor: b.hot ? '#FFD84A' : '#F3F0FF' }}>
-                      <Text className="font-nun-heavy" style={{ fontSize: 12, color: b.hot ? '#2B1D00' : NEON_COLORS.indigo }}>{b.text}</Text>
-                    </View>
-                  ) : null}
-                  <Text className="font-nun-strong" style={{ fontSize: 12, color: MUTED }}>{formatRelativeTime(entry.createdAt, locale)}</Text>
-                  <Pressable
-                    accessibilityRole="button"
-                    accessibilityLabel={L(`Phát âm ${entry.word}`, `Pronounce ${entry.word}`)}
-                    onPress={() => void pronounce(entry.word)}
-                    style={({ pressed }: { pressed: boolean }) => ({ width: 44, height: 44, borderRadius: 14, alignItems: 'center', justifyContent: 'center', backgroundColor: NEON_COLORS.indigo, opacity: pressed ? 0.85 : 1 })}
-                  >
-                    <NeonIcon name="speaker" height={24} />
-                  </Pressable>
-                </View>
-              </View>
-            );
-          })}
-
-          {wordList.length > visible ? (
-            <Pressable
-              accessibilityRole="button"
-              onPress={() => setVisible((v) => v + 60)}
-              style={({ pressed }: { pressed: boolean }) => ({ alignSelf: 'center', minHeight: 48, paddingHorizontal: 24, justifyContent: 'center', borderRadius: 999, borderWidth: 2, borderColor: NEON_COLORS.indigo, backgroundColor: '#FFFFFF', opacity: pressed ? 0.9 : 1, ...SOFT_SHADOW } as object)}
-            >
-              <Text className="font-nun-heavy" style={{ fontSize: 15, color: NEON_COLORS.indigo }}>{L(`Xem thêm (${wordList.length - visible})`, `Show more (${wordList.length - visible})`)}</Text>
+      {/* Thanh tìm kiếm & lọc */}
+      <View className="mb-4 flex-row flex-wrap items-center gap-2">
+        <View className="min-w-[200px] flex-1 flex-row items-center rounded-xl border border-border bg-surface px-3 py-2">
+          <Icon name="search" size={16} color="#94A3B8" />
+          <TextInput
+            placeholder={L('Tìm theo từ, nghĩa hoặc ví dụ...', 'Search by word, meaning or example...')}
+            value={search}
+            onChangeText={setSearch}
+            placeholderTextColor="#94A3B8"
+            style={{ flex: 1, marginLeft: 8, fontSize: 13, color: '#0F172A', outlineStyle: 'none' as never }}
+          />
+          {search ? (
+            <Pressable onPress={() => setSearch('')}>
+              <Text style={{ fontSize: 12, color: '#94A3B8' }}>✕</Text>
             </Pressable>
           ) : null}
+        </View>
 
         <View className="flex-row gap-1.5">
           <Pressable
