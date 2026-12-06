@@ -20,5 +20,7 @@ for (const decks of [DESTINATION_DECKS, LISTENING_DECKS, BOOK_VOCAB_DECKS as any
   }
 }
 const todo = [...out.values()].filter((x) => x.needSyn || x.needEx);
-writeFileSync(process.argv[2], JSON.stringify(todo, null, 1));
+const outPath = process.argv[2];
+if (!outPath) throw new Error('Thiếu đường dẫn tệp đầu ra (argv[2]).');
+writeFileSync(outPath, JSON.stringify(todo, null, 1));
 console.log('todo', todo.length, 'syn', todo.filter((x) => x.needSyn).length, 'ex', todo.filter((x) => x.needEx).length);

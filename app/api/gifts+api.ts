@@ -41,7 +41,7 @@ async function inviteCode(admin: ReturnType<typeof getSupabaseAdmin>, userId: st
 export async function GET(request: Request): Promise<Response> {
   try {
     const who = await identify(request);
-    if ('error' in who) return who.error;
+    if (who.error) return who.error;
     const [snap, code] = await Promise.all([snapshot(who.admin, who.userId), inviteCode(who.admin, who.userId)]);
     const statusOf = new Map(snap.statuses.map((s) => [s.id, s]));
     return Response.json({
@@ -82,7 +82,7 @@ export async function GET(request: Request): Promise<Response> {
 export async function POST(request: Request): Promise<Response> {
   try {
     const who = await identify(request);
-    if ('error' in who) return who.error;
+    if (who.error) return who.error;
     const body = (await request.json().catch(() => ({}))) as { id?: string };
     const gift = findGift(body.id);
     if (!gift) return Response.json({ error: msg(request, 'Không có quà này.', 'No such gift.') }, { status: 404 });
