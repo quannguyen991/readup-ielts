@@ -2,7 +2,7 @@ import React, { useMemo, useState } from 'react';
 
 import { WordInfoModal } from '@/components/lookup/TapWord';
 import { ExampleSentence } from '@/components/vocab/ExampleSentence';
-import { examplesFor, relatedFor } from '@/services/vocab/word-extras';
+import { examplesFor, relatedFor, useWordExtrasReady } from '@/services/vocab/word-extras';
 
 import { WordExtrasRows } from './WordExtrasRows';
 
@@ -26,9 +26,12 @@ export function WordExtras({
   dark?: boolean;
 }) {
   const [picked, setPicked] = useState<string | null>(null);
+  // Chỉ mục nạp bất đồng bộ: `ready` đổi khi xong để bảng vẽ lại với câu và từ liên quan.
+  const ready = useWordExtrasReady();
   const data = useMemo(
     () => ({ examples: examplesFor(word, example), ...relatedFor(word, { synonyms, antonyms }) }),
-    [word, example, synonyms, antonyms],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [word, example, synonyms, antonyms, ready],
   );
   return (
     <>

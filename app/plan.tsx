@@ -73,11 +73,13 @@ export default function PlanScreen() {
 
   if (mau) return <TemplatePlan />;
 
-  const showSetup = !input || Boolean(sua) || !plan;
+  const showSetup = !input || Boolean(sua) || plan === null;
+  // Đã khai nhưng lộ trình còn đang nạp: không vẽ gì, để khỏi nháy form lập lộ trình.
+  const loading = plan === undefined && !showSetup;
   return (
     <Screen cat={showSetup ? 'think' : undefined}>
-      <CrossFade swapKey={showSetup ? 'setup' : 'plan'}>
-        {showSetup || !input || !plan ? (
+      <CrossFade swapKey={showSetup ? 'setup' : loading ? 'loading' : 'plan'}>
+        {loading ? null : showSetup || !input || !plan ? (
           <PlanSetup initial={input} />
         ) : (
           <RoadmapView input={input} plan={plan} onEdit={() => router.setParams({ sua: '1' })} />

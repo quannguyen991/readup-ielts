@@ -2,9 +2,9 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import { validateMath } from '@/lib/math/expr';
+import { buildWeeklyChallenge } from './challenge-build';
 import {
   better,
-  buildWeeklyChallenge,
   mergeWeekly,
   msUntilNextWeek,
   parseWeekId,

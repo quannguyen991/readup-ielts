@@ -1,4 +1,3 @@
-import glossary from '@/data/seed/bilingual/glossary.json';
 
 /**
  * Từ điển dựng sẵn cho kho đọc song ngữ — rê vào từ nào cũng có nghĩa NGAY.
@@ -19,7 +18,29 @@ import glossary from '@/data/seed/bilingual/glossary.json';
 
 export type OfflineGloss = { word: string; meaningVi: string; pos: string };
 
-const TABLE = glossary as unknown as Record<string, [string, string]>;
+import { loadGlossaryTable, type GlossaryTable as Table } from './glossary-source';
+
+/*
+  Bảng ~0,5 MB KHÔNG import tĩnh: nó được nạp qua `loadOfflineGlossary()` khi app mở (từ
+  root layout, không chặn render). Trước khi nạp xong, `offlineGloss` trả null — chỉ ảnh
+  hưởng vài giây đầu, còn lại tra như cũ.
+*/
+let TABLE: Table | null = null;
+let LOADING: Promise<void> | null = null;
+
+export function loadOfflineGlossary(): Promise<void> {
+  if (TABLE) return Promise.resolve();
+  if (!LOADING) {
+    LOADING = loadGlossaryTable()
+      .then((t) => {
+        TABLE = t;
+      })
+      .catch(() => {
+        LOADING = null;
+      });
+  }
+  return LOADING;
+}
 
 /** Các biến thể thử lần lượt: nguyên dạng, bỏ sở hữu cách, bỏ dấu nháy/gạch ở hai đầu. */
 function candidates(word: string): string[] {
@@ -30,7 +51,7 @@ function candidates(word: string): string[] {
 
 export function offlineGloss(word: string): OfflineGloss | null {
   for (const key of candidates(word)) {
-    const hit = TABLE[key];
+    const hit = TABLE?.[key];
     if (hit) return { word: key, meaningVi: hit[0], pos: hit[1] };
   }
   return null;

@@ -10,7 +10,7 @@
  * Thuần, chạy lại bao nhiêu lần cũng cho cùng kết quả (dữ liệu đã chuyển thì
  * không đổi nữa) — gọi được cả lúc nạp máy lẫn lúc đồng bộ.
  */
-import { SAT_MATH_VOCAB_LESSONS } from '@/data/lessons/vocab-lessons';
+import MATH_LESSON_WORDS from '@/data/sat-math-lesson-words.json';
 
 export const SAT_MATH_RESHUFFLE_AT = '2026-09-29T16:18:30.000Z';
 
@@ -22,9 +22,9 @@ function maps() {
   if (!wordHome || !lessonWords) {
     wordHome = new Map();
     lessonWords = new Map();
-    for (const l of SAT_MATH_VOCAB_LESSONS) {
-      lessonWords.set(l.slug, new Set(l.words.map((w) => w.word)));
-      for (const w of l.words) if (!wordHome.has(w.word)) wordHome.set(w.word, l.slug);
+    for (const [slug, words] of Object.entries(MATH_LESSON_WORDS as Record<string, string[]>)) {
+      lessonWords.set(slug, new Set(words));
+      for (const word of words) if (!wordHome.has(word)) wordHome.set(word, slug);
     }
   }
   return { wordHome, lessonWords };

@@ -6,7 +6,7 @@ import { resolveWord, type ResolvedWord } from '@/services/dictionary/word-looku
 import { pronounce } from '@/services/audio/pronounce';
 import { addMyWord, findMyWord, undoMyWord } from '@/services/vocab/my-words';
 import { useVocabStore } from '@/store/useVocabStore';
-import { examplesFor, relatedFor } from '@/services/vocab/word-extras';
+import { examplesFor, relatedFor, useWordExtrasReady } from '@/services/vocab/word-extras';
 import { WordExtrasRows } from '@/components/vocab/WordExtrasRows';
 import { color } from '@/theme/tokens';
 import { currentLocale, pick, useL } from '@/i18n/useL';
@@ -69,7 +69,9 @@ export function WordInfoModal({ word: firstWord, sentence: firstSentence, source
   const [trail, setTrail] = useState<string[]>([firstWord]);
   const word = trail[trail.length - 1]!;
   const sentence = trail.length === 1 ? firstSentence : '';
-  const extras = useMemo(() => ({ examples: examplesFor(word), ...relatedFor(word) }), [word]);
+  const extrasReady = useWordExtrasReady();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const extras = useMemo(() => ({ examples: examplesFor(word), ...relatedFor(word) }), [word, extrasReady]);
   const goTo = useCallback((w: string) => {
     setTrail((t) => [...t, w]);
     setState('loading');

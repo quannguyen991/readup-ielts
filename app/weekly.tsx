@@ -12,15 +12,14 @@ import { QuestionCard } from '@/components/sat-rw/QuestionCard';
 import { Badge, Button, Card } from '@/components/ui';
 import { Icon } from '@/components/ui/Icon';
 import { gradeMathItem } from '@/services/math/grade';
+import { buildWeeklyChallenge, type WeeklyItem } from '@/services/weekly/challenge-build';
 import {
-  buildWeeklyChallenge,
   formatDuration,
   msUntilNextWeek,
   parseWeekId,
   rankOf,
   weekId,
   weekLabel,
-  type WeeklyItem,
   type WeeklyResult,
 } from '@/services/weekly/challenge';
 import { downloadShareCard, shareResult, type ShareCardData } from '@/services/weekly/share-card';

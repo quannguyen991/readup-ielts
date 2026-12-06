@@ -36,6 +36,7 @@ import { useHydrated } from '@/components/layout/useHydrated';
 import { useRewardStore } from '@/store/useRewardStore';
 import { setPaletteId } from '@/theme/palette-state';
 import { startStreakBonus } from '@/services/activity/streak-bonus';
+import { loadOfflineGlossary } from '@/services/dictionary/offline-glossary';
 
 // Mọi lượt gọi `/api/...` mang theo ngôn ngữ đang chọn để máy chủ trả lời đúng
 // thứ tiếng. Chạy một lần lúc nạp module; gọi lại (HMR) vẫn chỉ bọc một lớp.
@@ -78,6 +79,10 @@ export default function RootLayout() {
   useEffect(() => startStreakBonus(), []);
   // Nạp sẵn index clip phát âm lúc rảnh để lần bấm loa đầu tiên không phải chờ.
   useEffect(() => warmPronunciation(), []);
+  // Bảng glossary ~0,5 MB nạp sau khi app mở, không chặn render (xem offline-glossary.ts).
+  useEffect(() => {
+    void loadOfflineGlossary();
+  }, []);
   const hydrated = useHydrated();
   // Sau khi đọc xong dữ liệu máy: chuyển lịch Leitner cũ sang thẻ FSRS chung (một lần, có sao lưu).
   useEffect(() => {

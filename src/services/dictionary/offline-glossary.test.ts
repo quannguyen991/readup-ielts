@@ -1,9 +1,13 @@
-import { test } from 'node:test';
+import { before, test } from 'node:test';
 import assert from 'node:assert/strict';
 
 import { BILINGUAL_ARTICLES } from '@/data/bilingual-repository';
 
-import { isGlossable, normaliseToken, offlineGloss, splitTokens } from './offline-glossary';
+import { isGlossable, loadOfflineGlossary, normaliseToken, offlineGloss, splitTokens } from './offline-glossary';
+
+before(async () => {
+  await loadOfflineGlossary();
+});
 
 test('từ điển dựng sẵn có nghĩa cho MỌI từ người đọc rê được trong kho song ngữ', () => {
   // Tách y như màn đọc: theo khoảng trắng, rồi thường hoá từng token.

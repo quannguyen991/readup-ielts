@@ -1,11 +1,15 @@
-import { test } from 'node:test';
+import { before, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 
 import { BILINGUAL_ARTICLES } from '@/data/bilingual-repository';
 
-import { isGlossable, normaliseToken, splitTokens } from './offline-glossary';
+import { isGlossable, loadOfflineGlossary, normaliseToken, splitTokens } from './offline-glossary';
 import { findRich, type RichEntry } from './rich-dictionary';
+
+before(async () => {
+  await loadOfflineGlossary();
+});
 
 type Packed = [string, string, string, string, string, string[]];
 

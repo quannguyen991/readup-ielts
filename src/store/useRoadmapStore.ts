@@ -1,9 +1,10 @@
-import { useMemo } from 'react';
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 
 import { STORAGE_PREFIX, storage } from './persist';
-import { buildCustomPlan, type CustomPlan, type PlanInput } from '@/services/plan/custom';
+import { useEffect, useState } from 'react';
+
+import type { CustomPlan, PlanInput } from '@/services/plan/custom';
 
 /**
  * Lộ trình của người học: những gì họ đã khai (mục tiêu, ngày thi, giờ học) và
@@ -63,7 +64,26 @@ export function mergeRoadmap(local: RoadmapPayload | null, remote: RoadmapPayloa
 }
 
 /** Lộ trình dựng từ bản khai, nhớ theo bản khai. */
-export function useCustomPlan(): CustomPlan | null {
+/**
+ * Lộ trình dựng từ `input`. Module dựng lộ trình (kéo theo kho bài viết và kho bài SAT) được
+ * nạp ĐỘNG khi người học đã khai, nên hook trả:
+ *   - null      — chưa khai gì (hiện lời mời lập lộ trình);
+ *   - undefined — đã khai, đang nạp (chưa hiện gì để khỏi nhấp nháy lời mời);
+ *   - CustomPlan — sẵn sàng.
+ */
+export function useCustomPlan(): CustomPlan | null | undefined {
   const input = useRoadmapStore((s) => s.input);
-  return useMemo(() => (input ? buildCustomPlan(input) : null), [input]);
+  const [built, setBuilt] = useState<{ input: PlanInput; plan: CustomPlan } | null>(null);
+  useEffect(() => {
+    if (!input) return;
+    let live = true;
+    void import('@/services/plan/custom').then((m) => {
+      if (live) setBuilt({ input, plan: m.buildCustomPlan(input) });
+    });
+    return () => {
+      live = false;
+    };
+  }, [input]);
+  if (!input) return null;
+  return built && built.input === input ? built.plan : undefined;
 }

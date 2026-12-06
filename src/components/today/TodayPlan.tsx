@@ -165,7 +165,7 @@ export function TodayPlanHero({ wide, greeting, displayName, recommended, due, m
       }
       footer={
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 8 }}>
-          {!plan ? <FooterLink label={L('Lập lộ trình', 'Plan')} onPress={() => router.push('/plan' as never)} /> : null}
+          {plan === null ? <FooterLink label={L('Lập lộ trình', 'Plan')} onPress={() => router.push('/plan' as never)} /> : null}
           <FooterLink label={L('Tiến độ', 'Progress')} onPress={() => router.push('/progress' as never)} />
         </View>
       }
