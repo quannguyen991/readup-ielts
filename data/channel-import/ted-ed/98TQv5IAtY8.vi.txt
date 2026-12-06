@@ -1,0 +1,37 @@
+Hãy tưởng tượng một hòn đảo nơi 100 người, đều là những nhà logic học hoàn hảo, bị giam cầm bởi một kẻ độc tài điên rồ.
+Không có lối thoát nào, ngoại trừ một quy tắc kỳ lạ.
+Bất kỳ tù nhân nào cũng có thể đến gặp lính gác vào ban đêm và xin được rời đi.
+Nếu họ có đôi mắt màu xanh lá cây, họ sẽ được trả tự do.
+Nếu không, họ sẽ bị ném vào miệng núi lửa.
+Trên thực tế, tất cả 100 tù nhân đều có mắt xanh lá cây, nhưng họ đã sống ở đó từ khi mới sinh ra, và tên độc tài đã bảo đảm rằng họ không thể biết được màu mắt của chính mình.
+Ở đó không có bất kỳ bề mặt phản chiếu nào, mọi nguồn nước đều đựng trong các vật chứa mờ đục, và quan trọng nhất là họ không được phép giao tiếp với nhau.
+Dù vậy, họ vẫn nhìn thấy nhau trong các buổi điểm danh mỗi sáng.
+Dẫu vậy, tất cả họ đều biết rằng sẽ chẳng ai mạo hiểm xin rời đi nếu không nắm chắc thành công 100%.
+Sau nhiều áp lực từ các tổ chức nhân quyền, tên độc tài miễn cưỡng đồng ý cho bạn đến thăm hòn đảo và nói chuyện với các tù nhân với các điều kiện: bạn chỉ được đưa ra một câu nói duy nhất, và không được tiết lộ bất kỳ thông tin mới nào cho họ.
+Bạn có thể nói gì để giúp giải thoát các tù nhân mà không chuốc lấy cơn thịnh nộ của tên độc tài?
+Sau khi suy nghĩ kỹ càng, bạn nói với đám đông: "Ít nhất một người trong số các bạn có mắt màu xanh lá cây."
+Tên độc tài tuy nghi ngờ nhưng tự trấn an rằng lời tuyên bố của bạn chẳng thể thay đổi được điều gì.
+Bạn rời đi, và cuộc sống trên hòn đảo dường như vẫn tiếp diễn như trước.
+Nhưng vào buổi sáng thứ một trăm sau chuyến thăm của bạn, tất cả các tù nhân đều đã biến mất, mỗi người trong số họ đều đã xin rời đi vào đêm hôm trước.
+Vậy làm thế nào bạn đã đánh lừa được tên độc tài?
+Sẽ rất hữu ích nếu nhận ra rằng số lượng tù nhân chỉ là một con số tùy ý.
+Chúng ta hãy đơn giản hóa vấn đề bằng cách tưởng tượng chỉ có hai người, Adria và Bill.
+Mỗi người nhìn thấy một người có mắt xanh lá cây, và theo những gì họ biết, đó có thể là người duy nhất.
+Trong đêm đầu tiên, cả hai đều ở yên tại chỗ.
+Nhưng khi nhìn thấy đối phương vẫn còn ở đó vào sáng hôm sau, họ thu được thông tin mới.
+Adria nhận ra rằng nếu Bill nhìn thấy một người không có mắt xanh lá cây bên cạnh mình, anh ấy đã rời đi ngay trong đêm đầu tiên sau khi kết luận rằng lời nói kia chỉ có thể ám chỉ bản thân anh.
+Đồng thời, Bill cũng nhận ra điều tương tự về Adria.
+Việc người kia đã chờ đợi cho mỗi tù nhân biết rằng mắt của chính họ ắt hẳn phải có màu xanh lá cây.
+Và vào sáng ngày thứ hai, cả hai người đều đã rời đi.
+Bây giờ hãy tưởng tượng có thêm tù nhân thứ ba.
+Adria, Bill và Carl mỗi người nhìn thấy hai người có mắt xanh lá cây, nhưng không chắc liệu những người khác cũng đang nhìn thấy hai người mắt xanh lá cây hay chỉ một người.
+Họ chờ qua đêm đầu tiên như trước, nhưng vào sáng hôm sau, họ vẫn chưa thể chắc chắn.
+Carl nghĩ: "Nếu mắt mình không phải màu xanh lá cây, Adria và Bill lúc này chỉ đang quan sát nhau, và giờ cả hai sẽ cùng rời đi vào đêm thứ hai."
+Nhưng khi nhìn thấy cả hai người vào sáng ngày thứ ba, anh nhận ra họ ắt hẳn cũng đã đang quan sát mình.
+Adria và Bill cũng đều trải qua quá trình suy luận tương tự, và tất cả bọn họ đều rời đi vào đêm thứ ba.
+Bằng cách sử dụng phương pháp quy nạp này, chúng ta có thể thấy mô hình sẽ lặp lại cho dù bạn thêm vào bao nhiêu tù nhân đi chăng nữa.
+Chìa khóa ở đây là khái niệm "tri thức chung", do triết gia David Lewis đặt ra.
+Thông tin mới không nằm ở bản thân câu nói của bạn, mà nằm ở việc tuyên bố điều đó với tất cả mọi người cùng một lúc.
+Giờ đây, bên cạnh việc biết có ít nhất một người mắt xanh lá cây, mỗi tù nhân còn biết rằng mọi người khác cũng đang theo dõi những người mắt xanh lá mà họ nhìn thấy, và ai trong số họ cũng biết điều đó, cứ tiếp diễn như vậy.
+Điều mà bất kỳ tù nhân nào chưa biết là liệu bản thân họ có phải là một trong những người mắt xanh lá cây mà người khác đang theo dõi hay không, cho tới khi số đêm trôi qua bằng đúng số tù nhân trên đảo.
+Dĩ nhiên, bạn đã có thể giúp các tù nhân tiết kiệm 98 ngày trên đảo bằng cách nói với họ rằng có ít nhất 99 người mắt xanh lá cây, nhưng khi đối phó với những kẻ độc tài điên rồ, tốt nhất là bạn nên rời đi thật sớm.

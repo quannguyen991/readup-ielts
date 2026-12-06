@@ -48,7 +48,7 @@ export const SIDEBAR_GROUPS: SidebarGroup[] = [
   {
     key: 'more',
     items: [
-      { key: 'friends', label: 'Tiến độ & Bạn bè', labelEn: 'Progress & Friends', href: '/progress', icon: 'trending', tint: '#FAD4CB', match: ['/errors', '/leaderboard', '/community', '/invite'] },
+      { key: 'friends', label: 'Tiến độ & Bạn bè', labelEn: 'Progress & Friends', href: '/progress', icon: 'trending', tint: '#FAD4CB', match: ['/errors', '/leaderboard', '/community', '/invite', '/gifts'] },
       { key: 'quest', label: 'Quest', labelEn: 'Quest', href: '/quest', icon: 'sparkle', tint: '#FFDCCB', navKey: 'quest' },
       { key: 'feature', label: 'Yêu cầu tính năng', labelEn: 'Feature requests', href: '/feature-requests', icon: 'star', tint: '#F3E3B5' },
     ],

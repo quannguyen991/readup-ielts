@@ -1,3 +1,4 @@
+import { TapChip } from '@/components/lookup/TapChip';
 import React, { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 
@@ -91,11 +92,11 @@ function Chips({ label, words, tone, bg }: { label: string; words: string[]; ton
         {label}
       </Text>
       {words.map((w) => (
-        <View key={w} className="rounded-pill px-2.5 py-1" style={{ backgroundColor: bg }}>
+        <TapChip key={w} word={w} className="rounded-pill px-2.5 py-1" style={{ backgroundColor: bg }}>
           <Text className="font-semi text-label" style={{ color: tone }}>
             {w}
           </Text>
-        </View>
+        </TapChip>
       ))}
     </View>
   );

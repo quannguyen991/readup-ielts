@@ -1,0 +1,58 @@
+Ở phòng thí nghiệm Kurzgesagt, chúng tôi thử nghiệm những ý tưởng rất quan trọng để xem điều gì xảy ra khi bạn kích nổ mọi thứ hoặc nghịch ngợm với hố đen. Nhiều người trong số các bạn đã gợi ý chúng tôi tìm hiểu một ý tưởng nghe có vẻ hợp lý: Bắn rác thải hạt nhân vào không gian. Đó là một trong những khái niệm có vẻ như là một
+giải pháp dễ dàng cho một trong những vấn đề chính của năng lượng hạt nhân. Nhưng hóa ra ý tưởng này không chỉ tồi mà còn tồi tệ một cách khủng khiếp, và càng nghĩ về nó thì bạn sẽ thấy nó càng tồi tệ hơn.
+Tại sao lại như vậy?
+Rác thải hạt nhân là gì?
+Rác thải hạt nhân là một thuật ngữ mơ hồ và được phân loại theo nhiều cấp độ khác nhau tùy từng quốc gia. Nhưng nhìn chung có ba mức độ lớn: 90% là rác thải hạt nhân cấp độ thấp – các dụng cụ, găng tay hoặc rác thải sử dụng tại cơ sở hạt nhân có thể bị nhiễm xạ nhẹ,
+với tính phóng xạ tồn tại trong thời gian ngắn. Loại này nhìn chung là an toàn cho việc xử lý thông thường.
+7% là rác thải hạt nhân cấp độ trung bình – chủ yếu là các vật liệu từng ở gần vùng lõi lò phản ứng đủ lâu để trở nên phóng xạ nguy hiểm. Với quy trình xử lý thích hợp, nó hoặc được chôn lấp an toàn, hoặc được nung chảy và trộn vào thủy tinh hoặc bê tông rồi lưu trữ sâu dưới lòng đất.
+Vì vậy 97% rác thải hạt nhân tương tự như các sản phẩm phụ độc hại từ các ngành công nghiệp khác. Không quá tuyệt vời, nhưng cũng không kinh khủng – chúng ta có thể xử lý được. 3% còn lại mới là nơi rắc rối của chúng ta bắt đầu.
+Rác thải hạt nhân cấp độ cao là nhiên liệu đã qua sử dụng có độ đậm đặc rất cao được lấy ra từ lõi lò phản ứng. Từng là uranium, giờ đây nó được tạo thành từ nhiều nguyên tố nguy hiểm và thường có tính phóng xạ cực cao. Thêm vào đó, nó còn cực kỳ nóng và hoàn toàn không dễ xử lý chút nào. Đây chính là thứ mà chúng ta muốn bắn vào không gian.
+Tổng cộng, khoảng 440 lò phản ứng hạt nhân đang hoạt động tạo ra khoảng 11.000 tấn rác thải hạt nhân cấp độ cao mỗi năm. Kể từ năm 1954, chúng ta đã tích tụ tới 400.000 tấn rác thải phóng xạ nguy hiểm.
+Hầu hết các quốc gia đối phó với nó bằng cách... không đối phó gì cả và đùn đẩy trách nhiệm về phía tương lai.
+Tuyệt vời! Vậy thì hãy phóng nó vào không gian thôi! Theo các nhà khoa học, không gian vô cùng rộng lớn và không có ai sống ở đó, vì thế nó có vẻ là nơi hoàn hảo để tống khứ đống hỗn độn này đi. Tuy nhiên, có một vài vấn đề nho nhỏ.
+Vấn đề 1: Chi phí không hề rẻ. Mặc dù các chuyến bay vào không gian ngày càng trở nên vừa túi tiền hơn, nhưng nó vẫn cực kỳ đắt đỏ. Chỉ riêng việc đưa một vật gì đó lên quỹ đạo tầm thấp của Trái Đất đã tốn trung bình khoảng 4.000 USD mỗi kilôgam.
+Để dễ hình dung, chi phí khai thác, phân tách và chế tạo một kilôgam nhiên liệu hạt nhân chỉ vào khoảng 1.600 USD, nên việc phóng rác thải vào vũ trụ đột nhiên khiến nhiên liệu hạt nhân cho các lò phản ứng đắt hơn rất nhiều và làm tăng vọt giá thành điện năng mà chúng tạo ra.
+Để phóng lượng rác thải hạt nhân của chỉ một lò phản ứng thôi sẽ tiêu tốn ít nhất 100 triệu USD mỗi năm.
+Để xử lý rác thải hạt nhân cấp độ cao của toàn bộ 440 nhà máy điện hạt nhân đang hoạt động, sẽ tốn khoảng 44 tỷ USD mỗi năm riêng cho chi phí phóng vào không gian trước khi tính thêm chi phí đóng gói, vận chuyển và an ninh.
+Được rồi, hãy giả sử chúng ta không quan tâm đến tiền bạc. Hiện tại chúng ta cũng không thể bắn toàn bộ rác thải hạt nhân vào không gian ngay cả khi muốn làm vậy. Đơn giản là không có đủ tên lửa.
+Vào năm 2021, chúng ta đã chứng kiến kỷ lục 135 vụ phóng vào không gian. Nếu chúng ta tái sử dụng toàn bộ số tên lửa đó và nhồi đầy rác thải hạt nhân vào chúng, tổng lượng rác có thể đưa lên Quỹ đạo Tầm thấp của Trái Đất, quỹ đạo gần nhất ngay phía trên khí quyển, chỉ đạt gần 800 tấn.
+Chúng ta sẽ cần số tên lửa gấp ít nhất 14 lần để xử lý lượng rác thải hạt nhân riêng của ngày nay, chưa kể đến việc giải quyết hàng trăm nghìn tấn đang nằm trong các kho lưu trữ tạm thời. Chúng ta sẽ cần tạo ra toàn bộ các ngành công nghiệp vũ trụ mới toanh để đáp ứng nhu cầu về những cỗ xe rác không gian khổng lồ
+và độc hại. Và mọi chuyện còn tồi tệ hơn thế!
+Vấn đề 2: Không gian là một bài toán khó. Chúng ta mới chỉ tính toán cho quỹ đạo tầm thấp của Trái Đất, nơi chúng ta đưa hầu hết tên lửa và vệ tinh lên.
+Việc xả rác vào không gian quanh Trái Đất với hàng nghìn thùng nhiên liệu hạt nhân đã qua sử dụng sẽ là một cơn ác mộng đối với việc quản lý rác vũ trụ và phòng tránh va chạm vệ tinh. Tệ hơn nữa, ở độ cao này vẫn còn một chút bầu khí quyển gây ra lực cản nhỏ, vì vậy chúng ta có thể phải hứng chịu những cơn mưa rác thải
+hạt nhân rơi xuống từ không gian chỉ trong vòng vài năm. Các chuyên gia sẽ gọi đây là một vấn đề cực kỳ nghiêm trọng.
+Rõ ràng, chúng ta phải phóng rác thải đi xa hơn. Nếu chúng ta muốn gửi nó lên Mặt Trăng chẳng hạn, chúng ta hoặc cần nhiều tên lửa hơn nữa hoặc phải chế tạo những tên lửa lớn hơn nhiều. Điều này làm cho nó thậm chí còn đắt đỏ hơn. Một chiếc tên lửa Saturn V duy nhất, loại tên lửa từng được dùng trong chương trình Apollo, với chi phí khoảng 1,5
+tỷ USD mỗi lần phóng sau khi đã điều chỉnh theo lạm phát, chỉ có thể đưa khoảng 43,5 tấn từ Trái Đất lên Mặt Trăng.
+Như vậy chúng ta sẽ cần khoảng 260 vụ phóng tên lửa Saturn V mỗi năm. Và tất nhiên, việc biến Mặt Trăng thành bãi tập bắn cho những tên lửa mang đầu đạn rác hạt nhân sẽ tạo ra một mớ hỗn độn khổng lồ.
+Vậy có lẽ đừng nhắm vào bất cứ thứ gì – không gian hoàn toàn trống rỗng, liệu chúng ta có thực sự cần một mục tiêu không?
+Bắn rác theo một hướng ngẫu nhiên bất kỳ, bạn đoán đúng rồi đấy, cũng là một ý tưởng tồi. Các quỹ đạo là những vòng lặp khép kín, có nghĩa là chúng có xu hướng quay trở lại nơi chúng bắt đầu. Thả đủ nhiều vào bầu trời theo các hướng ngẫu nhiên, và cuối cùng bạn sẽ nhận lại một cái rơi về. Vì vậy chúng ta sẽ muốn phóng rác thải
+hạt nhân vào sâu trong không gian, đồng nghĩa với việc chúng ta cần những tên lửa THẬM CHÍ CÒN LỚN HƠN NỮA và sẽ còn đắt đỏ hơn nhiều.
+Nhưng ngay cả khi đó chúng ta cũng không hoàn toàn an toàn. Trái Đất có thể va phải những chiếc quan tài liên hành tinh này vào một thời điểm nào đó trong tương lai xa và trải nghiệm một cơn mưa sao băng tuyệt đẹp tạo nên từ bụi phóng xạ.
+Được rồi. Nhưng bắn thẳng nó vào Mặt Trời thì sao?!
+Trớ trêu thay, bắn trúng Mặt Trời lại là một việc cực kỳ khó khăn.
+Trong khi Mặt Trời có lực hấp dẫn cực kỳ mạnh, mọi thứ trên Trái Đất đều đang chuyển động tương đối so với Mặt Trời, bao gồm cả những tên lửa mà chúng ta phóng lên, có nghĩa là một tên lửa sẽ phải "triệt tiêu" toàn bộ chuyển động quỹ đạo mà nó đang có quanh Mặt Trời để có thể ngừng quay trên quỹ đạo và rơi thẳng vào đó.
+Do đó, trên thực tế việc phóng một tên lửa bay hoàn toàn ra khỏi hệ Mặt Trời còn dễ hơn là phóng nó đâm vào Mặt Trời. Nhưng để làm được một trong hai điều này, chúng ta cần những tên lửa thậm chí còn lớn hơn nữa, có lẽ là lớn nhất mà chúng ta từng chế tạo.
+Ôi trời. Chẳng có cách nào hiệu quả cả.
+Vấn đề là: Mọi chuyện vẫn còn tồi tệ hơn thế nhiều.
+Vấn đề 3: Tên lửa có thể nổ tung. Kỹ thuật tên lửa đã có những bước tiến khổng lồ kể từ thời kỳ Apollo.
+Chúng ta đã làm cho chúng tương đối an toàn. Chúng ta đã phần lớn thay thế các loại nhiên liệu dễ nổ, độc hại gây ung thư của các thập kỷ trước bằng những hỗn hợp hợp lý hơn nhiều như oxy lỏng và hydro hoặc dầu hỏa. Những thiết kế mới nhất thậm chí còn tự hạ cánh để có thể tái sử dụng.
+Ấy thế mà, trong số 146 vụ phóng vào năm 2021, đã có 11 vụ thất bại. Điều đó có nghĩa là một số lượng đáng kể tên lửa mang rác thải phóng xạ cấp độ cao của chúng ta sẽ phát nổ ngay trên bệ phóng hoặc trong trường hợp xấu nhất: rã đám ở độ cao lớn hoặc đâm sầm xuống đất với tốc độ siêu thanh.
+Mỗi vụ thất bại sẽ tương đương với ít nhất một thảm họa Chernobyl thu nhỏ – nhưng thay vì được ngăn chặn dưới một tấm bê tông, chất phóng xạ sẽ phát tán ra khắp bầu khí quyển.
+Các hạt phóng xạ có thể bay tới những nơi rất xa nhờ nương theo những ngọn gió.
+Hầu hết sẽ rơi xuống đại dương nhưng một số sẽ đáp xuống các vùng đất có người sinh sống trên thế giới.
+Chúng có thể bao phủ các vùng đất nông nghiệp và tích tụ vào nguồn thực phẩm của chúng ta, hoặc xâm nhập vào nguồn cung cấp nước sinh hoạt. Điều đó, hiển nhiên, thật tồi tệ. Hãy tưởng tượng những thảm họa hạt nhân quy mô lớn xảy ra thường xuyên. Người dân chắc chắn sẽ không thể vui vẻ gì.
+Kết luận và quan điểm cá nhân. Rác thải hạt nhân rất đáng sợ. Nhưng nỗi sợ hãi về nó cùng những ý tưởng kinh khủng như bắn nó vào không gian cho thấy chúng ta hiểu về rủi ro kém đến mức nào. Bởi vì lượng lớn nhất các nguyên tố phóng xạ như uranium và radon thực chất lại do than đá thải ra. Việc đốt cháy
+hàng triệu tấn than mỗi năm để lại tro như một sản phẩm phế thải, bao gồm khoảng 36.000 tấn vật liệu phóng xạ. Dù ít phóng xạ hơn rác thải hạt nhân cấp độ cao, nhưng số lượng của nó lại nhiều hơn rất nhiều và được xử lý thiếu cẩn trọng hơn hẳn.
+Một phần lượng tro này được giữ lại bởi các bộ lọc, nhưng hầu hết chỉ đơn giản bị đẩy ngược lại vào các mỏ rò rỉ, vun thành những đống phơi mình trước gió hoặc đổ vào các ao hồ thường xuyên tràn vào sông suối.
+Sống trong bán kính 1,6 km tính từ một bãi tro than làm tăng nguy cơ mắc ung thư lên tới 2000 lần so với giới hạn chấp nhận được. Và điều này còn chưa kể đến các hóa chất độc hại khác như kim loại nặng, và tất nhiên là lượng khí thải CO2 khổng lồ của chúng. Ấy vậy mà, trong khi năng lượng hạt nhân còn nhiều khiếm khuyết và dạng thức
+hiện tại của nó có thể chỉ là một công nghệ mang tính quá độ, các nhà máy điện hạt nhân lại khó được chấp nhận hơn là than đá.
+Rác thải hạt nhân và việc thiếu thiện chí đối mặt với nó là một vấn đề có thật. Tuy nhiên nó không phải là không thể vượt qua. Có những phương pháp tốt để xử lý nó, như chôn sâu dưới lòng đất hoặc tái chế một phần thành nhiên liệu mới. Nhưng dù cuối cùng chúng ta giải quyết vấn đề này ra sao, chúng tôi hy vọng một điều đã rõ ràng:
+bắn rác thải hạt nhân vào không gian là một trong những ý tưởng tồi tệ nhất từ trước đến nay.
+Việc nghiên cứu điều điên rồ này, tiến hành tất cả những thử nghiệm quan trọng này và dĩ nhiên là tạo ra video này, đã tiêu tốn của chúng tôi khoảng 2.000 giờ làm việc – một con số điên rồ đối với một video YouTube.
+Và chúng tôi không thể làm được điều đó nếu không có các bạn!
+Nếu bạn thích những gì vừa xem, bạn có thể tiếp tục hành trình khoa học của mình với một trong các sản phẩm của chúng tôi. Chúng là những mảnh ghép thực sự của kurzgesagt mà bạn có thể mang về nhà và chạm vào. Và đó là cách tốt nhất để ủng hộ kênh này.
+Chẳng hạn như Lịch Kỷ nguyên Con người phiên bản giới hạn của chúng tôi sẽ mang đến cho bạn trọn vẹn một năm niềm vui.
+Tìm hiểu thêm về thế giới với các áp phích đồ họa thông tin được nghiên cứu kỹ lưỡng của chúng tôi, sở hữu Sổ tay Thói quen & Lòng biết ơn để nâng tầm cuộc sống bằng khoa học – hoặc làm mới tủ đồ của bạn với các phiên bản áo hoodie mới của chúng tôi.
+Nếu căn phòng của bạn cần một sự bừng sáng theo đúng nghĩa đen – hãy sở hữu một trong những tấm áp phích này. Chúng tôi cũng có sổ tay, thú nhồi bông, cốc uống nước & nhiều thứ khác – tất cả đều được thiết kế bằng tình yêu thương và sản xuất cẩn thận bởi chúng tôi tại kurzgesagt.
+Và nếu bạn đăng ký nhận bản tin của chúng tôi, chúng tôi sẽ cập nhật cho bạn mọi diễn biến đang xảy ra trong Vũ trụ kurzgesagt.
+Cảm ơn bạn rất, rất nhiều vì đã luôn ủng hộ chúng tôi!

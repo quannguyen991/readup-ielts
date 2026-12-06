@@ -131,9 +131,19 @@ function tagOf(slot: Slot): LoopTag {
 const byDue = (a: Slot, b: Slot) => a.due - b.due || b.lapses - a.lapses;
 
 /** Câu sẽ hỏi tiếp theo; null khi vòng đã xong. Hàm thuần — gọi mỗi lần render đều ra cùng một câu. */
+/**
+ * Từ mới kế tiếp trong các từ chưa học. Học xen kẽ: chọn NGẪU NHIÊN trong mọi từ còn lại
+ * (theo hạt giống và số câu đã trả lời, nên mỗi lần một khác). Tắt xen kẽ: theo đúng thứ tự bộ.
+ */
+export function nextFresh(state: LoopState, o: LoopOptions): string | undefined {
+  if (state.pending.length === 0) return undefined;
+  if (!o.interleave) return state.pending[0];
+  return state.pending[mix(state.seed, state.now, 'fresh') % state.pending.length];
+}
+
 export function pickNext(state: LoopState, o: LoopOptions): LoopItem | null {
   const active = state.slots.filter((s) => !s.done);
-  const fresh = state.pending[0];
+  const fresh = nextFresh(state, o);
   const item = (s: Slot): LoopItem => ({ word: s.word, kind: kindFor(s, state, o), tag: tagOf(s) });
 
   // 1) Câu đến hạn. Từ vừa hỏi không hỏi liền, trừ khi chỉ còn nó.
@@ -198,7 +208,8 @@ export function answerLoop(state: LoopState, correct: boolean, o: LoopOptions): 
   if (!head) return state;
   const existing = state.slots.find((s) => s.word === head.word);
   const slot = existing ?? newSlot(head.word);
-  const pending = !existing && state.pending[0] === head.word ? state.pending.slice(1) : state.pending;
+  // Từ mới vừa mở thì bỏ khỏi danh sách chưa học (không nhất thiết là phần tử đầu khi đã xáo).
+  const pending = !existing && state.pending.includes(head.word) ? state.pending.filter((w) => w !== head.word) : state.pending;
   const now = state.now + 1;
 
   let next: Slot;

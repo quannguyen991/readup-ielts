@@ -28,20 +28,21 @@ export default function VocabQuizHub() {
       <Appear>
         <LightHero
           scene="vocab"
+          plainTitle
           badge={L('QUIZ TỪ VỰNG', 'VOCABULARY QUIZ')}
           line1={L('Chọn một bộ từ,', 'Pick a word set,')}
           line2={L('vào trong là đủ cách luyện', 'every practice mode is inside')}
         >
           <View className="flex-row flex-wrap gap-2">
-            <Pressable accessibilityRole="link" onPress={() => router.push('/vocabulary/review' as never)} style={{ alignSelf: 'flex-start', paddingVertical: 11, paddingHorizontal: 15, borderRadius: 14, backgroundColor: '#FFFFFF', borderWidth: 1, borderColor: '#F3F0FB' }}>
-              <Text style={{ color: '#5A3B50', fontWeight: '700' }}>{L('Ôn Destination B1–C2 · phiếu 50 câu →', 'Review Destination B1–C2 · 50 questions →')}</Text>
+            <Pressable accessibilityRole="link" onPress={() => router.push('/vocabulary/review' as never)} style={{ alignSelf: 'flex-start', minHeight: 44, justifyContent: 'center', paddingVertical: 10, paddingHorizontal: 16, borderRadius: 14, backgroundColor: '#FFFFFF', borderWidth: 1, borderColor: '#F3F0FB' }}>
+              <Text style={{ color: '#5A3B50', fontFamily: 'Nunito_700Bold', fontSize: 15 }}>{L('Ôn Destination B1–C2 · phiếu 50 câu →', 'Review Destination B1–C2 · 50 questions →')}</Text>
             </Pressable>
             <Pressable
               accessibilityRole="button"
               onPress={() => setLookOpen(true)}
-              style={{ alignSelf: 'flex-start', paddingVertical: 11, paddingHorizontal: 15, borderRadius: 14, backgroundColor: '#FFFFFF', borderWidth: 1, borderColor: '#F3F0FB' }}
+              style={{ alignSelf: 'flex-start', minHeight: 44, justifyContent: 'center', paddingVertical: 10, paddingHorizontal: 16, borderRadius: 14, backgroundColor: '#FFFFFF', borderWidth: 1, borderColor: '#F3F0FB' }}
             >
-              <Text style={{ color: '#5A3B50', fontWeight: '700' }}>{L('Giao diện học →', 'Study look →')}</Text>
+              <Text style={{ color: '#5A3B50', fontFamily: 'Nunito_700Bold', fontSize: 15 }}>{L('Giao diện học →', 'Study look →')}</Text>
             </Pressable>
           </View>
         </LightHero>

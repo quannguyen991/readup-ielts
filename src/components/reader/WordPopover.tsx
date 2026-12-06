@@ -1,3 +1,4 @@
+import { TapChip } from '@/components/lookup/TapChip';
 import React, { useEffect, useState } from 'react';
 import { Modal, Platform, Pressable, Text, View, useWindowDimensions } from 'react-native';
 import Animated, {
@@ -236,18 +237,16 @@ export function WordPopover({
               </Text>
               <View className="mt-1.5 flex-row flex-wrap gap-1.5">
                 {rich.synonyms.map((s) => (
-                  <Pressable
+                  <TapChip
                     key={s}
-                    accessibilityRole="button"
-                    accessibilityLabel={L(`Nghe từ ${s}`, `Hear ${s}`)}
-                    onPress={() => speak(s)}
+                    word={s}
                     className="rounded-pill px-2.5 py-1"
                     style={{ backgroundColor: 'rgba(251,191,36,0.12)', borderWidth: 1, borderColor: 'rgba(251,191,36,0.32)' }}
                   >
                     <Text style={{ color: '#F3F0FB', fontSize: 12, fontStyle: 'italic', fontFamily: readingFont.body }}>
                       {s}
                     </Text>
-                  </Pressable>
+                  </TapChip>
                 ))}
               </View>
             </View>

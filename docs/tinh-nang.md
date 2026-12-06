@@ -1,9 +1,9 @@
 # Band 9: tất cả tính năng
 
-> Band 9 là ứng dụng web luyện **IELTS** và **SAT** bằng tiếng Việt, mở trong trình duyệt hoặc cài lên màn hình chính như một app. Có hai ngôn ngữ giao diện: Tiếng Việt và English.
-> Tài liệu này liệt kê những gì ứng dụng làm được, theo từng mảng, kèm giới hạn của từng tính năng (gói nào dùng được, chỉ máy tính, còn đang hoàn thiện). Số liệu được đếm trực tiếp từ nội dung đang có trong ứng dụng.
+> Band 9 là ứng dụng web luyện **IELTS** và **SAT** bằng tiếng Việt, mở trong trình duyệt hoặc cài lên màn hình chính như một app. Ngoài hai kỳ thi này còn có từ vựng và ngữ pháp **tiếng Trung (HSK)** và **tiếng Nhật (JLPT)**. Có hai ngôn ngữ giao diện: Tiếng Việt và English.
+> Tài liệu này liệt kê những gì ứng dụng làm được, theo từng mảng, kèm giới hạn của từng tính năng (gói nào dùng được, chỉ máy tính, còn đang hoàn thiện). Số liệu được đếm trực tiếp từ nội dung đang có trong mã nguồn. **Cập nhật 20/11/2026.**
 > Chỗ nào ghi **ĐANG HOÀN THIỆN** là tính năng đã có nhưng chưa đầy đủ hoặc chưa mở cho mọi người; tài liệu không tính chúng như đã xong.
-> Có thể dùng không cần tài khoản (dữ liệu lưu trên máy); đăng nhập là tuỳ chọn để đồng bộ giữa các thiết bị.
+> **Khách (chưa đăng nhập)** dùng ngay: Từ vựng, Reading, Luyện câu, Writing (xem đề, viết bài), luyện theo dạng IELTS, SAT Math, SAT Reading & Writing, Du ngoạn và Du học; dữ liệu lưu trên máy. Đăng nhập để đồng bộ giữa các thiết bị và mở Listening, Speaking, Thi thử, Đọc báo song ngữ, Cộng đồng, lớp học, Thi thử SAT đầy đủ. Đấu 1–1, Đề của tuần, Xếp hạng, Đổi quà và Đọc theo VOA đang tạm mở cho khách (cờ `TEMP_OPEN_PREFIXES`). Nguồn: `src/lib/access/member-gate.ts`.
 
 ## Trang chủ, tài khoản, cài đặt
 - **Trang giới thiệu.** Điểm vào đầu tiên. Có thẻ "Bạn đang học dở, tiếp tục học" cho người đã học, bốn chỉ số kho nội dung, các thẻ mảng học (Reading, Writing, SAT, Luyện câu, Sổ từ vựng, Lộ trình, Đọc báo song ngữ), ba bước mở đầu (chẩn đoán, lộ trình, thi thử), khối "Mời bạn, học miễn phí" và nút làm bài chẩn đoán.
@@ -18,8 +18,10 @@
 - **Tra từ khi bôi đen.** Ở mọi nơi trong app: nghĩa, nghĩa trong câu, ví dụ, nghe phát âm và nút "Lưu vào sổ từ".
 - **Hỏi nhanh.** Bong bóng hỏi đáp AI dùng ở mọi nơi trong app.
 - **Cài như app** trên điện thoại hoặc máy tính, có lối tắt "Hôm nay" và "Ôn từ vựng". Không dùng được khi mất mạng.
-- **Ưu đãi đang chạy.** Quà cuối tháng 9 (30/9 đến 30/10/2026): 2.000 sao, 7 ngày dùng thử Pro, mùa sao nhân đôi có trần 150 điểm mỗi ngày. Có trang chuyển tiến độ từ tên cũ ReadUp sang Band 9.
-- **Điều hướng.** Trên máy tính là thanh bên, thu gọn được; trên điện thoại là thanh tab dưới (Hôm nay, IELTS, SAT, Từ vựng, Quest) cùng trang "Tiện ích khác".
+- **Khuyến mãi cuối tháng 9** (30/9 đến 30/10/2026: 2.000 sao, 7 ngày dùng thử Pro, mùa sao nhân đôi có trần 150 điểm mỗi ngày) **đã kết thúc**. Có trang chuyển tiến độ từ tên cũ ReadUp sang Band 9.
+- **Điều hướng.** Trên máy tính là thanh bên, thu gọn được, các trang phụ lồng dưới mục đang học; trên điện thoại là thanh tab dưới cùng trang "Tiện ích khác". Ở khu Luyện nói, phòng thi IELTS ẩn thanh bên và có nút Home.
+- **Giao diện.** Nhiều bộ giao diện chọn được (vàng kim, pastel, pixel tím, cyber neon, Chiikawa); khu Hôm nay, Xếp hạng, Tiến độ, Lộ trình, IELTS/SAT và Luyện nói dùng khung neon pixel. Cỡ chữ phụ tối thiểu 13px.
+- **Thông báo và Tủ quà.** Trang Thông báo; trang **Tủ quà** có 27 tài liệu PDF miễn phí (xem mục Tủ sách). Trang **Yêu cầu tính năng** để góp ý, phân loại "tính năng mới" hoặc "cải thiện".
 
 ## Hôm nay, lộ trình, tiến độ, hồ sơ lỗi
 - **Trang "Hôm nay".** Bốn chỉ số (phút học so với mục tiêu, chuỗi ngày, band gần nhất, số thẻ từ tới hạn); khối "Hôm nay học gì" lấy từ lộ trình bạn lập và lớp học bạn tham gia; điểm SAT dự đoán; báo cáo cho phụ huynh; bài đọc gợi ý; tỉ lệ đúng theo dạng câu; sáu lối tắt "Mới trên Band 9" (Đề của tuần, Đấu 1–1, Đọc theo VOA, Vườn từ, Học từ bài bạn thích, Hồ sơ lỗi).
@@ -37,7 +39,12 @@
 - **Điểm SAT dự đoán.** Là khoảng với độ tin cậy 80%, cần ít nhất 10 câu mỗi phần; app cho biết cần làm thêm khoảng bao nhiêu câu để khoảng điểm hẹp lại.
 
 ## IELTS Reading
-- **Kho bài đọc.** **1.400 bài đọc toàn văn**: 567 IELTS và 833 SAT, từ các nguồn công khai hoặc được cấp phép (Wikipedia, Simple Wikipedia, Project Gutenberg, NASA...). Thêm 8 liên kết sang đề chính thức (Cambridge, College Board, Khan Academy) cho các đề có bản quyền.
+- **Kho bài đọc.** **1.917 bài đọc toàn văn**: 1.081 IELTS và 836 SAT, từ các nguồn công khai hoặc được cấp phép (Wikipedia, Simple Wikipedia, Project Gutenberg, NASA...).
+- **Luyện đọc.** Trang riêng gom bài đọc theo trình độ, tin hằng ngày (lấy từ nguồn Wikipedia, giấy phép CC BY-SA) và sách nói LibriVox.
+- **Luyện theo dạng bài (IELTS).** Chọn một dạng câu hỏi rồi làm các bộ 20 câu: **18 dạng** (Reading và Listening) có bộ đề, tổng **140 bộ, 2.794 câu**, mỗi câu có lời giải thích. Mỗi dạng có mô tả cách làm, mức độ thường gặp trong đề và độ khó.
+- **Bài thi 40 câu.** Bài tổng hợp Reading hoặc Listening gồm 4 phần, mỗi phần 10 câu trộn nhiều dạng, chấm ở cuối: band, phổ điểm, độ chính xác từng dạng, lịch sử các lần làm.
+- **Đề luyện IELTS (đề theo sách).** Danh mục gồm Cambridge IELTS 8 và 10 đến 21, Actual Test Vol 7, 8 và Vol 10 KEY, và Band 9 Master Prep; mỗi đề tách theo Listening, Reading, Writing, Speaking (**174 mục**), có chế độ Luyện tập và Đi thi, phòng thi kiểu máy với chấm band. **100 mục** có đáp án đã được kiểm với sách, **48 mục** gắn âm thanh. Lời giải từng câu Reading cho các đề Cambridge 17–21.
+  - **ĐANG KIỂM:** nội dung gốc của sách là tài liệu có bản quyền; việc phần nào được hiển thị công khai trên bản đang chạy phụ thuộc cấu hình triển khai, chưa được đối chiếu lại trong lần cập nhật tài liệu này.
   - Lọc theo kỳ thi, khổ bài (Passage 1, 2, 3, bài ngắn), band, độ khó, chủ đề, nguồn; có ô tìm kiếm và sắp xếp theo mới nhất, ngắn nhất, dễ nhất, khó nhất; đánh dấu "Đã lưu".
 - **Luyện tập.** Chọn bài lẻ, hoặc Full đề (3 passage, 60 phút), hoặc xen kẽ dạng bài; có thể chọn dạng câu hỏi muốn gặp.
 - **15 dạng câu hỏi IELTS**: True/False/Not Given, Yes/No/Not Given, Matching Headings, Matching Information, Matching Features, Matching Sentence Endings, Multiple Choice (một đáp án và chọn hai), Sentence Completion, Summary Completion, Short Answer, Note Completion, Table Completion, Flow-chart Completion, Diagram Label.
@@ -53,13 +60,16 @@
 
 ## Listening và Luyện câu
 - **Listening kiểu IELTS.** Làm đề nghe có đáp án với bốn dạng câu: điền chỗ trống, trắc nghiệm một đáp án, trắc nghiệm nhiều đáp án, nối. Hai chế độ: Luyện tập (tạm dừng, tua, nghe lại, đổi tốc độ) và Thi thật (nghe một lần, không tạm dừng, có 30 giây kiểm tra cuối phần). Có ghi chú nhanh, nháp lưu 12 giờ, lịch sử làm bài.
-  - **ĐANG HOÀN THIỆN:** hiện mới có một đề mẫu một phần. Âm thanh của đề đang được bổ sung; khi chưa có tệp, app đọc bản chữ bằng giọng máy và không tua được. Chưa nên coi đây là kho đề Listening đầy đủ.
+  - **Thư viện đề Listening:** **14 đề** (4 đề đầu và 10 đề Band 9 Listening Test 11–20 do Band 9 soạn), giao diện thư viện có thẻ chọn kiểu luyện, bộ lọc và thẻ đề. Giọng đọc là giọng Sarah/Adam dựng sẵn; khi thiếu tệp âm thanh, nút nghe dự phòng bằng giọng máy.
+  - Các đề Listening theo sách (Cambridge 10 đến 21) nằm ở mục "Đề luyện IELTS" trong phần Reading; Cambridge 21 có âm thanh công khai và câu hỏi lấy đúng từ sách. 40 đề khuôn mẫu cũ đã bị tắt vì mỗi phần quá ngắn và lặp kịch bản.
 - **Luyện câu.** Hai chế độ chính: Chép chính tả và Dịch câu.
   - **Chép chính tả:** nghe câu rồi gõ lại. Có chế độ "Ô chữ" (mỗi ô một chữ cái) và "Tự gõ", chọn giọng và tốc độ. Sai thì chữ sai tô đỏ, báo Thiếu hoặc Thừa. Bản dịch tiếng Việt hiện sau khi xong câu.
   - **Dịch câu:** đề là câu tiếng Việt, bạn gõ lại bằng tiếng Anh; gõ đúng từ nào thì từ đó mở ra. Có gợi ý số chữ cái và chữ đầu, mở hộ một từ, bảng "cách diễn đạt khác", từ vựng mới và tổng kết cuối buổi.
-  - **Thư viện bộ đề:** 50 bộ chép chính tả (600 câu, 4 trình độ, 50 chủ đề) và 50 bộ dịch câu (500 câu), ngoài ra có 100 câu chép và 100 câu dịch rời.
+  - **Thư viện bộ đề:** **120 bộ chép chính tả (1.440 câu)** và **116 bộ dịch câu (1.160 câu)**, theo trình độ và chủ đề, ngoài ra có câu chép và câu dịch rời.
+  - **Học qua video:** thư viện **1.763 video từ 75 kênh**, trình độ A2 đến C1, có phân trang và bộ lọc. Nhiều video đã có phụ đề tiếng Anh dựng sẵn (nạp tự động khi mở) và bản dịch tiếng Việt, nên không phải dán phụ đề thủ công như trước.
+  - **Động từ bất quy tắc (167 động từ), đọc đuôi -s và -ed, Luyện ngữ pháp (85 bài từ A1 đến C2)** là các mục luyện riêng nằm dưới IELTS.
 - **Thư viện nghe VOA.** 251 bài VOA Learning English, 9 chuyên mục, trình độ A2 đến C1, đã có sẵn lời. Nghe hết bài rồi trả lời; khi chọn đáp án app hỏi thêm bạn nghe thấy ở đâu; chấm xong bấm câu dẫn chứng để nghe lại đúng chỗ.
-- **Chép theo video.** 220 video từ 10 kênh YouTube, trình độ A2 đến C1. Lần đầu với mỗi video bạn cần dán phụ đề một lần (YouTube không cho lấy tự động); app nhớ cho lần sau. Có ba cách luyện: Shadowing, Chép chính tả, Quiz. Dùng được cả với link YouTube bạn dán.
+- **Chép theo video.** Dùng video trong thư viện trên (và bộ chép chính tả tuyển từ TEDx, BBC, CNN, Kurzgesagt, Vox). Video đã có phụ đề dựng sẵn thì mở là học; video chưa có thì bạn dán phụ đề một lần (YouTube không cho lấy tự động) và app nhớ cho lần sau. Có ba cách luyện: Shadowing, Chép chính tả, Quiz. Dùng được cả với link YouTube bạn dán.
 - **Đọc theo VOA (shadowing).** Nghe câu mẫu, bấm micro đọc lại; từ nào máy nghe rõ thì xanh, hụt thì đỏ. Có điểm từng câu, điểm trung bình và danh sách "từ bạn hay đọc hụt". Cần Chrome hoặc Edge để chấm giọng.
 
 ## Writing
@@ -74,7 +84,14 @@
 - **Giới hạn.** Gói Free có 3 lượt AI mỗi tháng dùng chung cho các tính năng AI.
 
 ## Speaking
-- **Phòng luyện nói với giám khảo AI** theo ba phần Part 1, 2, 3. Ngân hàng đề tự soạn, không chép đề thật: 12 chủ đề Part 1 (mỗi chủ đề 4 câu) và 12 thẻ đề Part 2, mỗi thẻ có 4 câu Part 3 liên quan. Chọn chủ đề ngẫu nhiên hoặc tự chọn.
+- **Khu Luyện nói AI (hub).** Một khu riêng dưới IELTS, giao diện kiểu "Hôm nay", có tìm kiếm và điều hướng:
+  - **Gia sư AI: 28 gia sư**, mỗi gia sư một vai (ngữ pháp, phân tích giọng nói, hội thoại tình huống...), nói chuyện bằng tiếng Anh ngắn; có bìa vuông 3D và 8 công cụ đi kèm.
+  - **Lộ trình IELTS Speaking 20 bài** và **luyện theo Part**; **64 chủ đề** (24 chủ đề mới cùng phần học kèm) kèm bài học.
+  - **40 đề thi thử Speaking** và **đề nói giao tiếp** (20 chủ đề, 100 đề).
+  - **Nói chuyện** tự do với AI, **Khám phá**, **Presentation Coach**, **Lồng tiếng video** và **Đọc theo VOA**.
+  - **Phiếu chấm chi tiết** sau mỗi bài: band, bốn tiêu chí đối chiếu thang mô tả, kết quả từng Part, đáp án từng câu; hiệu ứng ghi âm và AI phân tích câu trả lời. Cần đăng nhập, tính vào hạn mức AI.
+  - Trang **Bài mẫu** (khung neon, hơn 60 biểu tượng pixel minh hoạ chủ đề).
+- **Phòng luyện nói và Forecast** theo ba phần Part 1, 2, 3. Ngân hàng đề tự soạn, không chép đề thật: **27 chủ đề Part 1** và **32 thẻ đề Part 2**, kèm **84 bài mẫu dự đoán (Forecast)**. Chọn chủ đề ngẫu nhiên hoặc tự chọn.
 - **Trong phòng.** Có thời gian chuẩn bị Part 2 (đếm ngược), ghi chú từ khoá, chữ hiện theo lời bạn nói, nghe lại câu hỏi, nói lại câu này, bỏ qua câu, ẩn chữ câu hỏi. Có chế độ "Thi thật" và chế độ gõ phím khi không dùng micro.
 - **Phiếu điểm.** Band ước lượng theo bốn tiêu chí, kèm điểm mạnh và việc cần sửa ở lượt sau, chấm lại được. Cần đăng nhập và tốn lượt AI; phát âm chỉ là ước lượng vì AI chỉ thấy chữ máy nhận được.
   - Các chỉ số **đo ngay trên máy, không cần AI**: tốc độ nói (từ mỗi phút), từ đệm trên 100 từ, số lần ngắt từ 2 giây, độ dài trung bình câu trả lời.
@@ -84,7 +101,11 @@
 ## Từ vựng
 - **Thư viện bộ từ.** Lọc: Tất cả, Đang học, Của bạn, Chủ đề IELTS, Nghe IELTS, SAT Math, SAT Verbal; có ô tìm kiếm.
 - **Nội dung từ vựng.**
-  - 50 chủ đề IELTS, mỗi chủ đề 50 từ, tổng **2.500 từ**, xếp dễ đến khó theo band 5–6, 6–7, 7–8, 8+; có phiên âm, nghĩa Việt, ví dụ, cụm đi kèm, nhiều từ có từ đồng nghĩa.
+  - 50 chủ đề IELTS, mỗi chủ đề 170 từ, tổng **8.500 từ**, có band và mức CEFR; mỗi từ có phiên âm, nghĩa Việt, định nghĩa tiếng Anh, ví dụ, cụm đi kèm, nhiều từ có từ đồng nghĩa.
+  - **Oxford 3000 (3.000 từ), Oxford nâng cao (2.000 từ) và 849 từ bổ sung**, chọn theo mức A1 đến C1; trang **Từ vựng A1–C1** và **Từ vựng theo mức**; **Từ điển chuyên sâu**.
+  - **Bộ từ theo sách:** 18 bộ từ vựng theo giáo trình (Erica's Vocabulary, SAT Power Vocab, English Vocabulary in Use bốn cấp độ, 1100 Words You Need to Know, Irodori, HSK, JLPT...), **31 bộ Global Success**, **144 bộ học Cambridge IELTS 10–21** (bìa chòm sao, kệ bộ bổ trợ), và **Vocabulary for IELTS** (20 bộ, 1.660 từ cộng 400 từ bổ sung).
+  - **Thành ngữ thông dụng (100)**, **cặp từ dễ nhầm (40)**, **từ học thuật AWL (120 từ)**, **động từ bất quy tắc (167)**.
+  - **Định nghĩa tiếng Anh cho 7.671 từ**, chọn hiển thị nghĩa Việt hoặc Anh khi học.
   - 21 bộ "Nghe IELTS" (840 từ) theo từng phần của đề nghe.
   - 17 bài từ vựng SAT (11 Verbal và 6 Math) với 587 từ.
   - Sổ từ cá nhân và các bộ tự tạo.
@@ -99,8 +120,8 @@
   - Kiểm tra: 20 câu trộn bốn dạng (trắc nghiệm, điền từ, điền vào câu, đúng/sai), chấm khi nộp.
   - Bóng bay: trò chơi có bảng điểm cao riêng từng bộ.
 - **Cài đặt học.** Bật/tắt từng dạng câu; chiều hỏi (Anh→Việt, Việt→Anh, chỉ nghe); học theo thứ tự hay xáo trộn; tự sang câu khi đúng; chấp nhận từ đồng nghĩa khi gõ; trả lời bằng giọng nói; tự phát âm; lọc "chỉ từ gắn sao" hoặc "chưa thuộc"; xoá tiến độ một bộ.
-- **Nền và hiệu ứng khi học** (tuỳ chọn, mặc định tắt): chọn trong 12 tranh nổi tiếng hoặc ngẫu nhiên; có nền cảnh bay pixel; cảnh thành phố pixel chuyển động (Tokyo đêm mưa, Paris hoàng hôn, London chiều mưa, Singapore pháo hoa, Hồ Gươm sớm mai, và cảnh theo thành phố bạn đang ở trong Du ngoạn); nền bản đồ bay; và vài nền khác như vũ trụ, hoa anh đào, rừng sương mù, hoàng hôn, đêm mưa.
-- **Phát âm từ.** Một giọng nữ đọc tiếng Anh dựng sẵn cho phần lớn từ; từ nào chưa có thì tạm dùng giọng máy trong trình duyệt. Tự đọc khi từ hiện ra hoặc khi lật thẻ (có thể tắt trong cài đặt học).
+- **Nền và hiệu ứng khi học** (tuỳ chọn, mặc định tắt): **21 nền** (tranh nổi tiếng, anh đào đêm, tuyết, Giáng sinh, Tết, đom đóm, biển sâu, Paris đêm, sa mạc, oải hương, kẹo pastel, torii, vàng kim, tím loang...) hoặc ngẫu nhiên; có nền cảnh bay pixel; cảnh thành phố pixel chuyển động (Tokyo đêm mưa, Paris hoàng hôn, London chiều mưa, Singapore pháo hoa, Hồ Gươm sớm mai, và cảnh theo thành phố bạn đang ở trong Du ngoạn); nền bản đồ bay; và vài nền khác như vũ trụ, hoa anh đào, rừng sương mù, hoàng hôn, đêm mưa.
+- **Phát âm từ.** Giọng dựng sẵn cho phần lớn từ (giọng nữ Aoede mặc định, thêm giọng Sarah, Adam và giọng Anh–Anh Emma, có thể chọn); câu ví dụ có clip giọng Emma (21.744 câu). Từ nào chưa có clip thì tạm dùng giọng máy trong trình duyệt. Tự đọc khi từ hiện ra hoặc khi lật thẻ (có thể tắt trong cài đặt học).
 - **Ôn từ vựng SAT.** Các chủ đề từ SAT Verbal (theo nghĩa) và SAT Math (thuật ngữ đề bài), mỗi chủ đề ba mức: Dễ (chọn nghĩa), Vừa (đọc định nghĩa chọn từ), Khó (điền từ vào câu, đồng và trái nghĩa). Qua mức mới lên mức.
 - **Học từ bài bạn thích.** Dán một bài tiếng Anh, app lọc ra từ đáng học (bỏ từ thông dụng); bạn chọn từ, điền nghĩa tiếng Việt, đặt tên và tạo bộ học (tối thiểu 4 từ). Có bài mẫu và danh sách bộ đã tạo.
 - **Vườn từ.** Mỗi từ là một cây; không ôn thì héo, nhớ sâu thì nở hoa. Cây 3D xoay được, có danh sách "Cây cần tưới trước" và nút "Tưới" dẫn sang ôn. Trên web có đảo 3D, thiết bị khác có bản phẳng.
@@ -121,8 +142,26 @@
 - **Thi thử SAT đầy đủ.** 98 câu, 134 phút làm bài (144 phút tính cả nghỉ), hai phần mỗi phần hai module, có giờ nghỉ giữa Đọc và Viết với Math. Module 2 thích ứng, nộp module là không quay lại. Tổng điểm 400 đến 1600 là ước lượng; có xem lại từng câu.
 - **Từ vựng SAT.** Xem mục Từ vựng.
 
+## Tiếng Trung và tiếng Nhật
+- **Từ vựng nhiều ngôn ngữ.** Cùng khung học như từ vựng tiếng Anh (lật thẻ, trắc nghiệm ABCD, nghe, điền vào câu, nghe chép), có nghĩa tiếng Việt hoặc Anh để chọn, ví dụ, từ đồng nghĩa, cụm đi kèm, phát âm dựng sẵn và hình **thứ tự nét viết tay chuyển động** cạnh chữ in. Có luyện nhận diện giọng nói tiếng Trung và tiếng Nhật.
+- **Tiếng Trung.** Lộ trình HSK 1 đến 6; bộ từ **HSK 3.0 (11.000 từ)**, bảng chuẩn quốc tế LinZi (10.960 từ), HSK 2.0 ôn tập (4.991), TOCFL (7.162), tần suất Mandarin (9.754), giáo trình Hán ngữ (3.256 từ); **173 bài ngữ pháp HSK** và **60 bài hội thoại**, có lối vào từ lộ trình HSK.
+- **Tiếng Nhật.** Lộ trình JLPT N5 đến N1; **7.811 từ JLPT**, 4 bộ giáo trình Irodori (6.833 từ); **127 mẫu ngữ pháp N5–N1** và **2.383 chữ kanji N5–N1**; tìm nhanh ngay ở lộ trình; bài điền vào chỗ trống cho ngữ pháp.
+- **Nghe chép chính tả và dịch câu** cho cả hai ngôn ngữ (thêm 330 câu).
+- **Giao diện theo skin** cho khu Trung/Nhật, có họa tiết lề; nền học tiếng Trung có dải họa tiết liền mạch.
+- **Nguồn và giới hạn.** HSK 3.0 theo đại cương 2025; JLPT không có danh sách từ chính thức nên bộ từ chỉ là bộ ôn tập tham khảo.
+
+## Luyện thi khác
+- **HSA tiếng Anh** (kỳ thi đánh giá năng lực): chẩn đoán, lộ trình, đề luyện theo chủ đề và đề thi (20 đề tiếng Anh), từ vựng và phòng thi riêng; kết quả vào nhật ký học chung chứ không có bảng xếp hạng riêng.
+- **TOEIC và TOEFL:** có khung bài đọc, ngữ pháp, từ vựng và nghe nhưng được ghi **Đang cập nhật**, chưa nên coi là bộ luyện đầy đủ.
+
+## Tủ sách PDF và Tủ quà
+- **Tủ sách PDF** (`/tu-sach`): tải bản đầy đủ có in email và mã đơn của người tải.
+- **Tủ quà** (từ 18/11/2026): **27 tài liệu PDF**, hơn 5.000 trang, gồm 16 bộ (bài mẫu Writing Task 1 và 2, Speaking Part 1, 2, 3, ý tưởng và từ vựng, paraphrase, 60 bài đọc ngắn, động lực 30 ngày) và 11 cuốn sách trọn bộ (IELTS bốn kỹ năng, từ vựng, SAT); có bản dịch tiếng Việt, bài tập kèm đáp án.
+  - Quà đầu tiên mở sau một ngày học thật. Mở thêm bằng: mời bạn (mỗi bạn tính khi đã học 3 ngày khác nhau; các mốc 3, 5, 10, 15, 20, 30, 50 bạn), giữ chuỗi 7, 14, 30, 60 ngày (đã nhận rồi đứt chuỗi cũng không mất), học đủ số giờ cộng dồn, hoặc lọt top bảng tháng.
+  - Dùng cho học cá nhân, không bán lại.
+
 ## Đọc báo song ngữ
-- **125 bài Anh–Việt** (1.549 đoạn, 2.654 mục từ vựng, 898 câu hỏi hiểu bài) từ 6 nguồn: Band 9 Analysis, VOA Learning English, Global Voices, NASA Science, Wikinews, Wikipedia. Có link bài gốc và giấy phép.
+- **245 bài Anh–Việt** (1.912 đoạn, 2.929 mục từ vựng, 1.122 câu hỏi hiểu bài) từ 6 nguồn: Band 9 Analysis, VOA Learning English, Global Voices, NASA Science, Wikinews, Wikipedia. Có link bài gốc và giấy phép.
 - **Lọc.** Chọn tờ báo, trình độ, chủ đề; sắp xếp theo mới nhất, dễ trước, ngắn trước.
 - **Trong bài.** Bản gốc và bản dịch đặt cạnh nhau theo từng đoạn. Rê chuột vào từ để xem nghĩa, ví dụ, từ đồng nghĩa. Ba tab: Bản dịch, Câu hỏi (chấm và làm lại được), Từ vựng (phiên âm, cụm đi kèm, họ từ, nút "Lưu" vào sổ từ).
 - **Cài đặt đọc.** Mặt chữ, cỡ chữ, nền sáng hoặc tối, toàn màn hình, nền tranh nổi tiếng.
@@ -135,7 +174,7 @@
 - **Thành phố Tri thức** (chỉ trên máy tính, màn rộng từ 1024px). Bạn xây thành phố 3D qua 5 kỷ với 29 loại công trình, trong đó có các nhà kỹ năng (Từ Vựng, Nghe, Đọc Hiểu, Học Viện Ngôn Ngữ). Vật liệu Gỗ, Đá, Gạch, Thép, Kính kiếm từ chính việc học: Gỗ từ câu từ vựng đúng, Đá từ bài đọc hiểu, Gạch từ luyện nghe, Thép từ thi thử đầy đủ hoặc bài Writing được chấm, Kính từ chuỗi ngày 7, 14, 30. Có chợ đổi sao lấy vật liệu, đi dạo, câu cá và bắt bọ (mỗi lần là một câu từ vựng), "Nhà của tôi" với 19 món nội thất, khu cộng đồng và thăm thành phố của bạn học, phòng trưng bày công trình.
 - **Chuyến bay từ vựng.** Bay qua 39 thành phố chia 4 hành trình (Bắc–Nam Việt Nam, Đông Á và Đông Nam Á, Châu Âu cổ kính, Vòng quanh thế giới). Mỗi câu đúng bay thêm một quãng; chuyển thành phố theo số câu đúng hoặc theo giờ. Có 8 phương tiện (máy bay, khinh khí cầu, siêu nhân, kỳ lân, rồng hiền, tên lửa, đĩa bay, thảm bay), ngày và đêm theo giờ địa phương thật, thời tiết, "Hộ chiếu bay".
 - **Du ngoạn thế giới.** Trò chơi du lịch bằng bài tập trên bản đồ pixel chuyển động (sóng, mây, thuyền, cá voi, hải âu, máy bay).
-  - **8 thành phố** (Hà Nội, Đà Nẵng, TP.HCM, Singapore, London, Paris, Amsterdam, Rome) với **127 địa điểm**. Mỗi địa điểm là một lượt tham quan gồm nghe chọn, điền chỗ trống, chép chính tả, đáp lời, sắp xếp, dịch. Địa điểm mở dần; mở thành phố mới khi xong 60% thành phố yêu cầu. Nhân vật nói chuyện bằng tiếng Anh.
+  - **8 thành phố** (Hà Nội, Đà Nẵng, TP.HCM, Singapore, London, Paris, Amsterdam, Rome) với **291 địa điểm** trong danh mục (Hà Nội 104, TP.HCM 91, Đà Nẵng 25, các thành phố nước ngoài 12 đến 15 mỗi nơi). Dữ liệu còn có bản đồ cho 11 thành phố nữa (Tokyo, Seoul, New York, Istanbul, Cairo, Sydney, Mexico City, Rio, Cape Town, Marrakech, Shanghai) với 6 đến 7 địa điểm khởi đầu mỗi nơi; chưa kiểm các thành phố này đã mở chơi cho người dùng hay chưa. Mỗi địa điểm là một lượt tham quan gồm nghe chọn, điền chỗ trống, chép chính tả, đáp lời, sắp xếp, dịch. Địa điểm mở dần; mở thành phố mới khi xong 60% thành phố yêu cầu. Nhân vật nói chuyện bằng tiếng Anh.
   - **Vé máy bay** kiếm ở Quầy vé: kiểm tra hải quan 5 câu (đúng 4 được 1 vé), ôn 10 từ đến hạn được 1 vé, hoặc đổi 150 sao lấy 1 vé (tối đa 3 vé mỗi ngày). Giá vé theo khoảng cách; về nhà luôn miễn phí.
   - **Hộ chiếu** với con dấu từng thành phố, điểm và phần thưởng; **vali** có 122 quà lưu niệm (20 món hiếm); địa điểm bí mật và hướng dẫn địa điểm.
   - Đường bay "học tới đâu bay tới đó": máy bay trên bản đồ tiến dần theo tiến độ học.
@@ -167,14 +206,16 @@
 - **Học thử 5 ngày.** Chọn Plus hoặc Pro, một lần mỗi tài khoản, không cần thẻ, hết hạn tự về Free. Mở nội dung của gói đã chọn nhưng lượt AI vẫn như Free.
 - **Thanh toán.** Chuyển khoản ngân hàng bằng mã QR, kèm mã đối chiếu; gói được bật trong vài giờ, chậm nhất hôm sau. Người đã trả trước ngày 03/09/2026 giữ giá cũ đến hết kỳ đã trả. Có giảm giá 20% các ngày 1–2/1, 1–2/6, 1–2/9 hằng năm và giảm 5% khi gia hạn sớm trong 7 ngày trước khi hết hạn.
 - **Mua nhóm.** Chỉ gói năm, nhóm 3, 5 hoặc 10 người; mức giảm Plus 10/15/20%, Pro 12/18/25%, Max 15/22/30%. Mỗi người tự thanh toán phần của mình, không ai giữ tiền hộ ai.
-- **Mời bạn, học miễn phí.** Mã mời riêng, chép link hoặc chia sẻ. Một lượt hợp lệ khi bạn được mời tạo tài khoản và làm xong ít nhất một bài trong 30 ngày đầu. 15 lượt được 3 tháng Pro; 30 lượt thì phần thưởng nâng lên Max.
+- **Mời bạn, học miễn phí.** Mã mời riêng, chép link hoặc chia sẻ. Mã mời khai được trong 30 ngày đầu của tài khoản. Một lượt hợp lệ khi bạn được mời đã học thật ở ít nhất 3 ngày khác nhau (luật dùng chung với Tủ quà). 15 lượt được 3 tháng Pro; 30 lượt thì phần thưởng nâng lên Max.
 - **Quản trị** (chỉ tài khoản quản trị): đối chiếu thanh toán, nhóm mua chung, người dùng và gói, tặng sao.
 
 ## Những điều cần biết thêm
-- **Listening chưa phải kho đề đầy đủ.** Mới có đề mẫu; đề đầy đủ và âm thanh đang được bổ sung.
-- **Lịch sử Việt Nam chưa mở.** Đang chờ đủ thuyết minh và kiểm nguồn từng cảnh.
+- **Listening tự soạn còn ít.** Thư viện Band 9 có 14 đề; đề đầy đủ theo sách nằm ở mục Đề luyện IELTS và cần đối chiếu việc hiển thị nội dung có bản quyền.
+- **Lịch sử Việt Nam chưa mở.** Mục học lịch sử đang bị tắt trong mã (`HISTORY_LEARNING_ENABLED = false`) và ẩn khỏi menu; nội dung chờ đủ thuyết minh và kiểm nguồn từng cảnh.
 - **Writing luyện từng phần** chưa chấm tự động cho Dàn ý, Thân bài, Kết luận.
 - **Trợ giảng AI.** Gói học ghi trợ giảng AI trong bài đọc và bài mẫu Writing thuộc Pro trở lên, nhưng việc giới hạn theo gói ở một số nút chưa được áp dụng đồng đều.
 - **Giới hạn gói Free** về số bài đọc mỗi ngày và số từ trong sổ (5 bài, 100 từ) được ghi trong bảng gói nhưng chưa được chặn thật trong ứng dụng; các giới hạn có chặn thật là chặng SAT Math, lượt thi thử Math, lượt AI và chứng chỉ ký số.
-- **Giọng đọc từ vựng.** Đang được bổ sung dần để mọi từ cùng một giọng.
+- **Giọng đọc từ vựng.** Đã có nhiều giọng (Aoede, Sarah, Adam, Emma); một số từ chưa có clip dựng sẵn nên tạm dùng giọng máy.
+- **TOEIC và TOEFL** hiện chỉ có khung và ghi "Đang cập nhật"; đề HSA tiếng Anh có trang riêng (xem mục Luyện thi khác).
+- **Số liệu chưa đếm lại ngày 20/11/2026:** SAT Math và SAT Verbal, Writing, Thành phố Tri thức, Chuyến bay từ vựng, Xếp hạng, Đổi quà, gói học và giá. Các số này giữ nguyên từ bản 03/10/2026 (riêng giá và gói đã đối chiếu lại với mã, vẫn đúng).
 - **Điểm số là ước lượng.** Band IELTS, điểm SAT và phát âm đều chỉ là ước lượng để định hướng luyện tập, không thay thế kết quả thi chính thức.

@@ -1,0 +1,61 @@
+Hôm nay, chúng tôi sẽ trả lời những câu hỏi ngớ ngẩn nhất – à khoan, những câu hỏi TUYỆT VỜI và ĐÁNG KINH NGẠC NHẤT từ các bạn – những khán giả của chúng tôi! Tại kurzgesagt, chúng tôi là chuyên gia trong việc giải quyết những câu hỏi ngớ ngẩn, và bên cạnh những câu hỏi của riêng mình, chúng tôi nhận được hàng trăm câu hỏi từ các bạn gần như mỗi ngày!
+Vậy nên hãy cùng trả lời một số câu hỏi trong số đó một cách hết sức nghiêm túc và khoa học nhé!
+Câu hỏi 1: Bạn cần bao nhiêu con sứa để cấp điện cho Tokyo?
+Tokyo là một "con quái thú" háu ăn, ngấu nghiến khoảng 280 terawatt giờ điện mỗi năm.
+Lượng năng lượng đó nhiều hơn hai mươi quốc gia này cộng lại, và nhiều hơn toàn bộ nước Úc.
+Liệu chúng ta có thể cấp điện cho Tokyo bằng nguồn năng lượng tái tạo đầy sáng tạo của mình không?
+Một số loài sứa như Aequorea victoria hay sứa pha lê có chứa các protein huỳnh quang và phát sáng trong bóng tối. Nếu bạn đặt một con trước một tấm pin mặt trời tí hon, bạn sẽ thu được khoảng một microwatt giờ năng lượng. Để đáp ứng nhu cầu năng lượng
+khổng lồ của Tokyo, bạn sẽ cần: một tỷ ba trăm triệu tỷ con sứa phát sáng.
+Hmmm... Số lượng đó quá nhiều. Chúng ta có thể dùng những con lớn hơn không?
+Còn loài Nemopilema nomurai, sứa Nomura thì sao! Những sinh vật thực sự to béo, nặng tương đương một cây đàn piano và phát triển rộng tới 2 mét, chúng được trang bị khoảng một nghìn chiếc xúc tu khẳng khiu dài tới bốn mét giúp chúng hút sinh vật phù du từ nước.
+Trong những năm gần đây, số lượng của chúng đã bùng nổ, tàn phá các hệ sinh thái địa phương.
+Sử dụng những con sứa kích cỡ bằng chiếc tủ lạnh này để cấp điện cho Tokyo cuối cùng sẽ cho chúng một công việc hữu ích hơn. Chúng không phát sáng trong bóng tối nhưng sứa vốn mang tính "điện", đúng không nào?
+Thật không may: không phải vậy.
+Nếu bạn từng bị sứa đốt, bạn sẽ biết cảm giác đó như một luồng điện giật đau đớn – nhưng cơn đau thực chất đến từ hàng trăm tế bào châm (nematocyst) bên trong xúc tu của chúng, những khẩu súng phi tiêu tí hon chứa đầy nọc độc.
+Vậy làm thế nào để chúng ta lấy năng lượng từ sứa?
+Chúng ta sẽ vắt kiệt năng lượng từ chúng bằng sức mạnh của hiệu ứng áp điện (piezoelectricity)!
+Hiệu ứng áp điện là một điện tích tích tụ trong một số vật liệu rắn như tinh thể hoặc xương khi bạn tác động lực và bóp nghẹt chúng.
+Ví dụ, một tinh thể thạch anh được tạo thành từ các nguyên tử tích điện dương và tích điện âm sắp xếp theo các hình kim tự tháp lặp đi lặp lại.
+Điện tích của chúng thường triệt tiêu lẫn nhau. Nhưng nếu bạn tác dụng đủ áp lực, các nguyên tử sẽ dịch chuyển khỏi vị trí và các kim tự tháp trở nên hơi méo mó. Tích điện dương ở một bên và tích điện âm ở bên kia – giống như một cục pin. Cùng nhau, chúng tạo nên một điện tích trên
+toàn bộ tinh thể. Hiệu ứng áp điện cung cấp năng lượng cho sóng siêu âm định vị sonar, bấm giờ cho đồng hồ thạch anh, và một số hộp đêm sử dụng nó để thắp sáng đèn chỉ từ việc dậm chân của các vũ công.
+Vì vậy, kế hoạch là thế này: chúng ta sẽ tạo ra một cục pin khổng lồ từ sứa bằng cách khai thác chuyển động thôi miên của hàng trăm chiếc xúc tu dài và mảnh khảnh của sứa Nomura.
+Đầu tiên, chúng ta nhét con sứa của mình, từng xúc tu một, vào một loại đồ lặn làm từ nylon-11,11: một vật liệu tiên tiến đã được tối ưu hóa cho việc sản xuất năng lượng và có đặc tính áp điện tương tự như thạch anh.
+Tiếp theo, chúng ta quan sát khi mỗi cú giật của xúc tu uốn cong các sợi nano nylon tí hon của bộ đồ sứa, chuyển đổi chuyển động của nó thành điện năng. Tất cả những gì chúng ta cần làm bây giờ là cắm con sứa của mình vào một bộ thu dòng điện bằng dây cáp đồng để rồi... hoàn toàn thất vọng.
+Ngay cả với khoảng 1.000 xúc tu được bọc trong sợi nylon phát điện, lượng điện tạo ra chỉ tổng cộng khoảng 1 Watt, tương đương 10 kWh mỗi năm.
+Đủ năng lượng để chạy máy tính xách tay của bạn trong hai mươi ngày. Không tệ, nhưng ở đây chúng ta muốn cấp điện cho cả thành phố Tokyo cơ mà!
+Chúng ta cần nhiều sứa hơn! NHIỀU HƠN NỮA! Khoảng 29 tỷ con! Nghe có vẻ rất nhiều, và đúng là như vậy thật, nhưng hiện tại có tới 27 tỷ con gà đang sống trên Trái Đất. Vì thế vấn đề chủ yếu nằm ở động lực của chúng ta mà thôi.
+Một con sứa Nomura duy nhất có thể sinh ra hàng triệu con sứa con mỗi tháng, và với đủ lượng sinh vật phù du để ăn, chúng có thể phát triển từ kích thước bằng một hạt gạo lên kích thước của một con người trong vòng chưa đầy một năm.
+Nếu chúng ta muốn nhân giống thật nhiều và thật nhanh, tất cả những gì chúng ta cần làm về cơ bản là hút cạn sinh vật phù du ở Thái Bình Dương.
+Và tất nhiên chúng ta sẽ cần không gian để chứa tất cả chúng. Dành cho mỗi con Nomura một khối không gian lập phương mỗi cạnh 5 mét nghe có vẻ hào phóng, nhưng nó chỉ vừa đủ để chứa các xúc tu.
+Tất cả các khối lập phương chứa sứa đó cộng lại thành một chiếc bể có thể tích gấp khoảng bảy lần tổng thể tích của Núi Phú Sĩ.
+Với ngần ấy xúc tu và dây cáp, vấn đề lớn nhất của chúng ta sẽ là hiện tượng đoản mạch.
+Chúng ta cần bọc cách điện cho toàn bộ 29 tỷ sợi cáp. Và đừng quên bọc cách điện cho chính các xúc tu nữa. Giờ đây, ngay cả khi những con sứa bị vướng víu vào nhau, chúng ta vẫn có thể duy trì nguồn cung cấp điện ổn định cho những người dân tuyệt vời của Tokyo.
+Tất nhiên trên thực tế, nhà máy điện sứa của chúng ta sẽ rất khó bảo trì.
+Sứa Nomura có lẽ sẽ chết liên tục và cần phải được thay thế. Và chi phí để xây dựng toàn bộ mớ hỗn độn này cũng như giết chết đại dương để nuôi sống chúng sẽ giống như việc bạn bỏ ra 1 triệu đô la chỉ để mua một tờ tiền 1 đô la vậy.
+Chúng tôi không hề nói bất kỳ điều gì trong số này là một ý tưởng hay ho. Nhưng giờ đây khi chúng tôi đã làm xong các phép tính, chẳng có gì ngăn cản bạn thử nghiệm cả.
+Được rồi, hãy đưa ra câu hỏi hoàn toàn ngớ ngẩn tiếp theo – à, hoàn toàn hợp lý tiếp theo nào!
+Câu hỏi 2: Điều gì sẽ xảy ra nếu trời mưa chuối thay vì mưa nước trong cả một ngày?
+Được rồi, đầu tiên, chúng tôi đã thử tính toán xem điều gì sẽ xảy ra nếu trong một ngày, mỗi hạt mưa rơi xuống đều biến thành một quả chuối. Hóa ra trong một cơn bão, vài triệu giọt mưa có thể rơi xuống một mét vuông. Số lượng đó nhanh chóng chồng chất tương đương với một tiểu hành tinh
+chuối đâm sầm vào hành tinh và tiêu diệt mọi sự sống. Dù nghe rất vui, nhưng thế này thì hơi quá đà rồi.
+Thay vào đó, hãy lấy thể tích mưa trung bình rơi xuống hành tinh của chúng ta trong một ngày, khoảng 1,33 nghìn tỷ tấn nước – một khối cầu nước khổng lồ lắc lư có đường kính 14 km.
+Bây giờ hãy đổi lượng nước này thành chuối.
+Mỗi quả chuối nặng khoảng 120 gam, mang lại cho chúng ta một lượng mưa chuối hàng ngày là 11,1 triệu tỷ quả chuối, tổng trọng lượng là 1,33 nghìn tỷ tấn. Nếu chúng ta đối chiếu với các mô hình lượng mưa trung bình toàn cầu, ngay cả Sa mạc Sahara cũng sẽ nhận được khoảng 15 nghìn tỷ quả chuối.
+Nếu một quả chuối cỡ trung bình có khoảng 105 calo, thì chỉ riêng 15 nghìn tỷ quả chuối ở Sahara đã có thể nuôi sống toàn bộ dân số thế giới trong hơn hai tháng. Đối với toàn thế giới nói chung, lượng calo của tất cả chuối mưa cộng lại thành một con số khổng lồ là 1,2 tỷ tỷ calo. Chỉ với
+một ngày mưa chuối, chúng ta có thể tiếp tục nuôi sống tất cả mọi người trên Trái Đất trong hơn một trăm năm.
+Tất nhiên trên thực tế, cơn mưa chuối sẽ vô cùng thảm khốc.
+Một quả chuối rơi từ độ cao khoảng 3.000 mét, độ cao của một đám mây mưa tầm trung, sẽ đạt vận tốc 240 mét mỗi giây và lao xuống mặt đất với động năng tương đương việc bạn thả một quả bóng bowling từ tòa nhà cao 50 mét. Và chúng ta
+đang thả gần mười ba trên mười một triệu tỷ quả chuối như vậy trên khắp hành tinh.
+Một trong những thành phố mưa nhiều nhất và do đó chịu ảnh hưởng nặng nề nhất là Luân Đôn. Nơi đây sẽ phải đối mặt với một trận bão gồm 21 tỷ quả chuối, tương đương 2,5 triệu tấn. Trận mưa màu vàng chết chóc phá hủy mái nhà, làm vỡ tan các cửa kính và tàn phá các tượng đài quốc gia. Xương người hoàn toàn không thể chống đỡ nổi trận gió mùa này,
+vì vậy chúng ta sẽ cần phải trú ẩn khỏi cuộc oanh tạc của chuối ở trong nhà hoặc dưới lòng đất.
+Trên khắp thế giới, các thành phố và cơ sở hạ tầng, sông ngòi và rừng nhiệt đới bị hư hại nghiêm trọng và tắc nghẽn bởi một lớp sinh tố chuối đang bắt đầu thối rữa. Hàng nghìn tỷ quả chuối dầm nát đang trôi nổi trên đại dương, làm tắc nghẽn các bờ biển.
+Hãy hình dung hậu quả của tất cả những vụ tràn dầu tồi tệ nhất và những siêu bão kết hợp lại, nhưng tồi tệ hơn nhiều và diễn ra ở khắp mọi nơi. Và rắc rối của chúng ta mới chỉ bắt đầu. Đống bột chuối thối rữa chứa 160 tỷ tấn khí mê-tan, gấp 280 lần lượng phát thải hàng năm hiện tại của toàn bộ
+hành tinh chúng ta. Khí mê-tan giữ nhiệt gấp khoảng 28 lần so với CO2. Thêm một lượng khí nhà kính lớn như vậy một cách nhanh chóng sẽ dẫn đến sự tăng vọt nhiệt độ toàn cầu đột ngột và thảm khốc.
+Hầu hết các hệ sinh thái sẽ không thể chịu đựng nổi và chúng ta sẽ chứng kiến một sự kiện tuyệt chủng hàng loạt tàn khốc.
+Tóm lại, mưa chuối là một thảm họa ở cấp độ tận thế.
+Được rồi, hy vọng câu hỏi của bạn đã được giải đáp thỏa đáng. Đã đến lúc kết thúc ngày hôm nay – xin vui lòng tiếp tục gửi cho chúng tôi những câu hỏi tuyệt vời của bạn, ngay cả và đặc biệt là nếu chúng ngớ ngẩn, chúng tôi đang thu thập chúng và sẽ trả lời nhiều hơn nữa trong tương lai!
+Chà, mọi chuyện leo thang nhanh thật đấy! Giống như lần tôi tải một phần mềm ngẫu nhiên từ một trang web mờ ám – hoàn toàn chẳng thông minh chút nào.
+Chúng tôi đã dùng thử NordVPN để tránh loại thảm họa đó. Hãy truy cập NordVPN.com/Kurzgesagt để đảm bảo các trang web độc hại bị chặn, trình theo dõi web bị dừng lại và những quảng cáo phiền toái bị ẩn đi.
+Tính năng Threat Protection của NordVPN quét các tệp trong quá trình tải xuống và tự động loại bỏ phần mềm độc hại cùng trình theo dõi - và họ sẽ cảnh báo bạn về bất kỳ ứng dụng nào có vẻ rủi ro – tôi đang nhìn bạn đấy nhé!
+Ngoài ra, NordVPN còn cung cấp nhiều tính năng hơn nữa: Mùa hè là mùa du lịch và NordVPN mã hóa kết nối của bạn khi bạn kết nối với các trạm Wi-Fi lạ trong khách sạn, sân bay hoặc quán cà phê. Bạn có thể chọn từ hơn 7.000 máy chủ tốc độ cao tại 111 quốc gia trên toàn thế giới.
+Nhờ đó bạn cũng có thể truy cập nội dung quê nhà từ nước ngoài. Bạn cũng có thể đặt vé máy bay, khách sạn hoặc thuê xe hơi rẻ hơn nhờ sự chênh lệch giá ở các quốc gia khác nhau - bất kể bạn đang lướt web bằng máy tính, máy tính bảng hay điện thoại thông minh.
+NordVPN tương thích với tất cả các nền tảng lớn và có thể sử dụng trên 10 thiết bị cùng lúc. Nếu bạn muốn khám phá tất cả các dịch vụ mà NordVPN cung cấp, hãy truy cập NordVPN.com/Kurzgesagt để nhận thêm 4 tháng cho gói 2 năm - hoàn toàn không có rủi ro với chính sách đảm bảo hoàn tiền trong 30 ngày của NordVPN.

@@ -1,0 +1,46 @@
+Điệp viên của bạn sắp thâm nhập vào một ván bài poker sinh tử trong căn phòng bí mật phía sau sòng bạc lớn.
+Bạn đang lần theo dấu vết của một hội sát thủ tinh nhuệ, mỗi kẻ đều mang theo một lá bài đặc trưng tương ứng với vai trò của mình.
+Bạn đã nhận được tin tình báo từ một nguồn đáng tin cậy 100% về cách thức hoạt động của chúng.
+Thủ đoạn của chúng là dụ các nạn nhân vào một ván bài cược lớn với một hoặc nhiều sát thủ cùng ngồi tại bàn.
+Trò chơi là một biến thể của poker sử dụng một bộ bài chuẩn duy nhất, nơi mỗi người chơi được chia bí mật hai lá bài.
+Mỗi sát thủ sẽ lập tức lén lút tráo một trong hai lá bài được chia hợp lệ bằng lá bài đặc trưng của mình.
+Sau đó, người chia bài tự động sẽ lật ba lá bài chung trên bàn.
+Sau khi đặt cược, các sát thủ sẽ hạ lá bài đặc trưng của mình xuống làm tín hiệu cho thấy họ đã sẵn sàng.
+Khi lá bài cuối cùng xuất hiện, chúng sẽ bắt đầu thực hiện phi vụ tàn độc của mình.
+Ván bài hôm nay cũng không ngoại lệ, và nhiệm vụ của bạn là nhận diện những kẻ sát thủ để cứu sống tất cả các nạn nhân.
+Mọi người tại bàn đều là sát thủ hoặc nạn nhân, và phải có ít nhất một người thuộc mỗi nhóm.
+Ván bài sắp bắt đầu thì điệp viên của bạn tìm thấy lối đi bí mật và khéo léo giành được một chỗ ngồi tại bàn.
+Trong khi đó, bạn theo dõi diễn biến thông qua một thiết bị bay không người lái siêu nhỏ hình côn trùng.
+Nếu có thể tìm ra ai đã tráo lá bài được chia hợp lệ bằng một lá bài mới, bạn có thể nhận diện các sát thủ và cảnh báo điệp viên qua tai nghe của cô ấy.
+Trò chơi bắt đầu.
+Thiết bị bay không bắt được mánh khóe tráo bài của ai, nhưng nó đã kịp nhìn thấy các lá bài mà mỗi người chơi đang cầm.
+Đột nhiên — thảm họa ập đến.
+Ai đó đã đập trúng chiếc drone, làm gián đoạn tín hiệu hình ảnh ngay trước khi ba lá bài chung được lật mở.
+Nó chuyển sang chế độ khẩn cấp và chỉ vừa đủ hoạt động để gửi về chuỗi dữ liệu sau đây về ba lá bài chung trước khi tắt ngúm hoàn toàn.
+Và chỉ có vậy; bạn đã mất đi tai mắt trong căn phòng.
+Điệp viên của bạn không thể nhìn thấy bài của người khác hay báo tin gì cho bạn, vì vậy nhiệm vụ giải mã này hoàn toàn phụ thuộc vào bạn, và phải thật nhanh chóng.
+Ai là những kẻ sát thủ?
+Hãy tạm dừng ở đây để tự mình tìm ra lời giải.
+Đáp án sau 3... 2... 1... Bạn có thể bắt đầu bằng việc kết hợp hai quy tắc đầu tiên.
+Quy tắc thứ hai cho biết có ít nhất hai lá Q, và quy tắc đầu tiên cho biết có ít nhất một lá K.
+Do đó chúng ta chắc chắn có hai lá Q và một lá K.
+Quy tắc thứ nhất tiếp tục cho biết lá K nằm ở giữa hoặc ở bên trái.
+Đó là tất cả những gì chúng ta biết lúc này, vì vậy hãy xem xét các chất bài.
+Theo cùng logic đó, chúng ta biết rằng phải có hai lá bích và một lá cơ.
+Và theo quy tắc thứ ba, lá cơ đó phải nằm ở giữa hoặc bên phải.
+Bây giờ chúng ta có thể lập một bảng với bốn khả năng xảy ra.
+Chúng ta có thể loại bỏ trường hợp này, vì nó đòi hỏi bộ bài phải có hai lá Q bích.
+Chúng ta không thể loại trừ các khả năng còn lại, nhưng trên thực tế ta cũng không cần thiết phải làm vậy; trong mọi trường hợp, ba lá bài luôn là K bích, Q cơ và Q bích, theo các thứ tự khác nhau.
+Và thật trùng hợp là mỗi người chơi này đều đang cầm một trong những lá bài đó.
+Vậy họ chính là những kẻ sát thủ, đúng không?
+Khoan đã, có điều gì đó rất bất thường.
+Người chơi số 2 và nữ điệp viên đều cầm cùng một lá bài giống nhau.
+Vì vậy, một trong số đó ắt hẳn phải là lá bài đặc trưng của sát thủ.
+Nhưng theo nguồn tin tình báo, có ít nhất một nạn nhân không phải là nữ điệp viên.
+Làm sao điều đó có thể xảy ra?
+Ôi không. Chỉ có một khả năng duy nhất: điệp viên của bạn chính là kẻ sát thủ mang biệt danh K rô, và cô ta đã thao túng bạn suốt thời gian qua.
+Nạn nhân duy nhất chính là người chơi số 2.
+Bạn lao vào, tóm lấy người chơi số 2 ngay trước khi vòng cược kết thúc, rồi cùng nhau chạy thoát.
+Trên đường tháo chạy, ánh mắt bạn chạm phải ánh nhìn của người cộng sự phản bội.
+Bạn chăm chú nhìn nét mặt cô ấy, tuyệt vọng tìm kiếm bất kỳ dấu hiệu nào của sự ân hận hay hối lỗi.
+Tất cả những gì bạn nhận lại chỉ là một gương mặt lạnh như tiền.

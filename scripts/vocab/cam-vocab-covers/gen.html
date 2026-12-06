@@ -23,6 +23,7 @@ function hsl2hex(h, s, l) { const c = (1 - Math.abs(2 * l - 1)) * s, x = c * (1 
   return '#' + [r, g, b].map(v => Math.round((v + m) * 255).toString(16).padStart(2, '0')).join(''); }
 function palette(n) {
   const fixed = {
+    9: { c: '#7AA2FF', light: '#B5CBFF', mid: '#3A5BC0', dark: '#1A2A5C', deep: '#0B1430' },
     10: { c: '#8E7BFF', light: '#B9AEFF', mid: '#5442B8', dark: '#241C4F', deep: '#120D2E' },
     11: { c: '#2FD0B8', light: '#86EAD9', mid: '#12887A', dark: '#0A3836', deep: '#04201F' },
     12: { c: '#FF7A6B', light: '#FFB4A8', mid: '#C74A3D', dark: '#4A1814', deep: '#2A0C09' },

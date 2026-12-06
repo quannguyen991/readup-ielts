@@ -63,6 +63,11 @@ export default function ThongBaoChiTietScreen() {
         ))}
       </Card>
 
+      {item.kind === 'qua-tang' ? (
+        <View className="mt-4 self-start">
+          <Button label="Mở Tủ quà" variant="brand" iconRight="chevron-right" onPress={() => router.push('/gifts' as never)} />
+        </View>
+      ) : (
       <Card className="mt-4 gap-3">
         <Text className="font-heavy text-body text-ink">Gửi hồ sơ</Text>
         {CONTACT.channels.length > 0 ? (
@@ -84,6 +89,7 @@ export default function ThongBaoChiTietScreen() {
           <Text className="font-sans text-body text-muted">Kênh nhận hồ sơ đang được cập nhật. Bạn xem lại trang Liên hệ sau nhé.</Text>
         )}
       </Card>
+      )}
     </Screen>
   );
 }

@@ -291,13 +291,13 @@ function MathCoursePath({ progressBySet }: { progressBySet: ReturnType<typeof us
   return (
     <View className="mt-4 gap-3">
       <HeroShell radius={26} style={{ padding: 22, gap: 10 }}>
-        <Text className="font-strong" style={{ fontSize: 13, letterSpacing: 2, color: 'rgba(27,17,64,0.75)' }}>
+        <Text className="font-strong" style={{ fontSize: 13, letterSpacing: 2, color: 'rgba(255,255,255,0.8)' }}>
           {L(`${SAT_MATH_COURSE_UNITS.length} UNIT · 4 MẢNG · 3 MỨC`, `${SAT_MATH_COURSE_UNITS.length} UNITS · 4 DOMAINS · 3 LEVELS`)}
         </Text>
-        <Text className="font-heavy" style={{ fontSize: 24, lineHeight: 30, color: '#1B1140' }}>
+        <Text className="font-heavy" style={{ fontSize: 24, lineHeight: 30, color: '#FFFFFF' }}>
           {L('Lộ trình học SAT Math', 'SAT Math learning path')}
         </Text>
-        <Text className="font-sans" style={{ fontSize: 15, lineHeight: 22, color: 'rgba(27,17,64,0.9)', maxWidth: '62%' }}>
+        <Text className="font-sans" style={{ fontSize: 15, lineHeight: 22, color: 'rgba(255,255,255,0.92)', maxWidth: '62%' }}>
           {L(
             'Bốn mảng, ba mức; điểm thấp chỉ bạn quay lại đúng kỹ năng cần ôn.',
             'Four domains, three levels; low scores point you back to the skill to review.',

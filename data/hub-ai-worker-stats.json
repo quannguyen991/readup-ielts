@@ -1,12 +1,12 @@
 {
-  "totalCycles": 2,
-  "postsCreated": 2,
+  "totalCycles": 3,
+  "postsCreated": 3,
   "postsIngested": 2,
   "lastRun": {
-    "at": "2026-11-14T16:24:20.597Z",
-    "topic": "Học vocab bằng list từ rời rạc vs. học theo collocation & ngữ cảnh",
-    "postId": 568,
-    "channel": "Band 9 · Threads",
-    "status": "scheduled"
+    "at": "2026-11-18T02:08:08.590Z",
+    "topic": "Học từ vựng rời rạc: nhớ nghĩa nhưng không dùng được",
+    "postId": 713,
+    "channel": "Band 9 · Facebook",
+    "status": "created"
   }
 }

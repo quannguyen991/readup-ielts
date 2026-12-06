@@ -1,0 +1,242 @@
+{
+  "videoId": "XkHJyqZqjxE",
+  "title": "Can you solve the secret assassin society riddle? - Alex Rosenthal",
+  "channel": "TED-Ed",
+  "level": "B1",
+  "topic": "Kiến thức phổ thông",
+  "durationSeconds": 301,
+  "source": "manual",
+  "lang": "en",
+  "sentences": [
+    {
+      "start": 7.25,
+      "end": 14.34,
+      "text": "Your agent is about to infiltrate a life or death poker game in a hidden back room of the grand casino."
+    },
+    {
+      "start": 14.38,
+      "end": 22.27,
+      "text": "You’re on the trail of an elite society of assassins, each of whom carries a signature playing card corresponding to their role."
+    },
+    {
+      "start": 22.64,
+      "end": 27.52,
+      "text": "You’ve received intel from a 100% reliable source about how they operate."
+    },
+    {
+      "start": 27.73,
+      "end": 33.36,
+      "text": "Their M.O. is to invite their victims to a high stakes game with one or more killers at the table."
+    },
+    {
+      "start": 33.74,
+      "end": 41.12,
+      "text": "The game is a variant of poker played with a single, fair deck where every player receives two cards in secret."
+    },
+    {
+      "start": 41.24,
+      "end": 48.84,
+      "text": "Each assassin immediately and covertly swaps one of the cards they’ve been fairly dealt with their signature card."
+    },
+    {
+      "start": 49.21,
+      "end": 53.38,
+      "text": "Then the robo-dealer reveals three shared cards on the table."
+    },
+    {
+      "start": 53.67,
+      "end": 58.85,
+      "text": "After betting, the assassins play their signature cards as a signal that they’re ready."
+    },
+    {
+      "start": 59.1,
+      "end": 63.23,
+      "text": "When the last one comes out, they go about their grim business."
+    },
+    {
+      "start": 63.35,
+      "end": 69.52,
+      "text": "Today's game is no different, and your mission is to identify the assassins and save all the victims."
+    },
+    {
+      "start": 69.65,
+      "end": 75.78,
+      "text": "Everyone at the table is either an assassin or a victim, and there must be at least one of each."
+    },
+    {
+      "start": 76.11,
+      "end": 82.87,
+      "text": "The game is about to begin when your agent finds the secret passage and talks her way into a seat at the table."
+    },
+    {
+      "start": 83.33,
+      "end": 87.25,
+      "text": "Meanwhile, you’re monitoring the proceedings with an insect drone."
+    },
+    {
+      "start": 87.42,
+      "end": 97.34,
+      "text": "If you can figure out who has swapped out a fairly dealt card with a new one, you can identify the assassins and alert your agent through her earpiece."
+    },
+    {
+      "start": 97.64,
+      "end": 98.89,
+      "text": "The game begins."
+    },
+    {
+      "start": 98.89,
+      "end": 105.77,
+      "text": "Your drone doesn’t catch anyone’s sleight of hand, but it does manage to get a look at the cards each player holds."
+    },
+    {
+      "start": 106.06,
+      "end": 107.85,
+      "text": "Suddenly — disaster."
+    },
+    {
+      "start": 107.94,
+      "end": 113.57,
+      "text": "Someone swats the drone, breaking your video feed before the reveal of the shared cards."
+    },
+    {
+      "start": 113.73,
+      "end": 123.54,
+      "text": "It goes into emergency mode and is just operational enough to send the following string of data about those three shared cards before shutting down for good."
+    },
+    {
+      "start": 123.66,
+      "end": 127.29,
+      "text": "And that’s it; you’ve lost your eyes and ears in the room."
+    },
+    {
+      "start": 127.42,
+      "end": 135.09,
+      "text": "Your spy can’t see anyone else’s cards or tell you anything, so it’s up to you to figure this out, and fast."
+    },
+    {
+      "start": 135.13,
+      "end": 136.92,
+      "text": "Who are the assassins?"
+    },
+    {
+      "start": 137.51,
+      "end": 139.3,
+      "text": "Pause here to figure it out yourself."
+    },
+    {
+      "start": 139.3,
+      "end": 147.48,
+      "text": "Answer in 3 Answer in 2 Answer in 1 You can start by combining the first two rules."
+    },
+    {
+      "start": 147.56,
+      "end": 153.57,
+      "text": "The second tells us that there are at least two queens, and the first that there's at least one king."
+    },
+    {
+      "start": 153.65,
+      "end": 156.32,
+      "text": "So we must have two queens and a king."
+    },
+    {
+      "start": 156.61,
+      "end": 161.16,
+      "text": "The first rule then tells us that the king is either in the middle or the left."
+    },
+    {
+      "start": 161.24,
+      "end": 164.66,
+      "text": "That’s all we can do for now, so let’s look at the suits."
+    },
+    {
+      "start": 164.7,
+      "end": 169.12,
+      "text": "By the same logic, we know that there must be two spades and one heart."
+    },
+    {
+      "start": 169.12,
+      "end": 174.17,
+      "text": "And by the third rule, that heart must be in the middle or on the right."
+    },
+    {
+      "start": 174.5,
+      "end": 177.63,
+      "text": "We can now make a table with our four possibilities."
+    },
+    {
+      "start": 177.63,
+      "end": 182.76,
+      "text": "We can eliminate this one, because it would require the deck having two queens of spades."
+    },
+    {
+      "start": 182.89,
+      "end": 194.86,
+      "text": "We can’t rule out any other options, but we don’t actually need to; in every case, the three cards are the king of spades, the queen of hearts, and the queen of spades, in different orders."
+    },
+    {
+      "start": 195.23,
+      "end": 199.44,
+      "text": "And it just so happens that each of these players holds one of those cards."
+    },
+    {
+      "start": 199.53,
+      "end": 201.28,
+      "text": "So, they’re the assassins, right?"
+    },
+    {
+      "start": 201.45,
+      "end": 203.74,
+      "text": "Well, hold on, there’s something odd."
+    },
+    {
+      "start": 203.74,
+      "end": 207.16,
+      "text": "Player 2 and the agent both hold the same card."
+    },
+    {
+      "start": 207.33,
+      "end": 211.33,
+      "text": "So, one of those must be a signature assassin card."
+    },
+    {
+      "start": 211.54,
+      "end": 216.34,
+      "text": "But you know from your Intel that there’s at least one victim who is not the agent."
+    },
+    {
+      "start": 216.42,
+      "end": 217.59,
+      "text": "How can that be?"
+    },
+    {
+      "start": 217.8,
+      "end": 227.31,
+      "text": "Oh, no. There’s only one possibility: your spy is the assassin known as the king of diamonds, and she’s been playing you this whole time."
+    },
+    {
+      "start": 227.39,
+      "end": 229.93,
+      "text": "The only victim is player 2."
+    },
+    {
+      "start": 230.06,
+      "end": 235.15,
+      "text": "You rush in, grab hold of player 2 just before the bidding ends, and make a run for it."
+    },
+    {
+      "start": 235.15,
+      "end": 238.57,
+      "text": "On your way out, you lock eyes with your backstabbing partner."
+    },
+    {
+      "start": 238.73,
+      "end": 243.03,
+      "text": "You search her features, desperate for any sign of remorse or apology."
+    },
+    {
+      "start": 243.11,
+      "end": 245.49,
+      "text": "All you get back is a poker face."
+    }
+  ]
+}

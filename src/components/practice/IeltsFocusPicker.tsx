@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { View, useWindowDimensions } from 'react-native';
+import { Pressable, Text, View, useWindowDimensions } from 'react-native';
 import { router } from 'expo-router';
 
 import { Grid } from '@/components/layout/Grid';
@@ -48,6 +48,51 @@ const ITEM_ICON: Record<string, NeonIconId> = {
 /** Bảng màu xoay vòng cho các thẻ, cùng họ với trang SAT. */
 const TONES = ['sunset', 'ocean', 'berry', 'lime', 'gold', 'grape'] as const;
 
+/** Màu ô số của từng bước — cùng bảng với trang SAT. */
+const STEP_COLORS = ['#FF5DB1', '#6A3FE0', '#19B8C8', '#FF8A3D'];
+
+/** Bốn bước theo thứ tự nên làm, cùng khuôn với "Lộ trình 4 bước" của SAT. */
+const IELTS_STEPS: {
+  key: string;
+  title: { vi: string; en: string };
+  sub: { vi: string; en: string };
+  primary: { vi: string; en: string };
+  href: string;
+  more?: { key: string; vi: string; en: string; href: string }[];
+}[] = [
+  {
+    key: 'read',
+    title: { vi: 'Đọc bài thật', en: 'Read real passages' },
+    sub: { vi: 'Đọc bài báo song ngữ, tra từ ngay trong bài', en: 'Read bilingual articles, look up words in place' },
+    primary: { vi: 'Luyện đọc', en: 'Reading' },
+    href: '/luyen-doc',
+    more: [{ key: 'lib', vi: 'Kho bài đọc', en: 'Reading library', href: '/library' }],
+  },
+  {
+    key: 'drill',
+    title: { vi: 'Luyện theo dạng bài', en: 'Drill by question type' },
+    sub: { vi: 'Từng dạng câu hỏi, từ dễ đến khó', en: 'Each question type, easy to hard' },
+    primary: { vi: 'Vào luyện', en: 'Start drilling' },
+    href: '/ielts/skills',
+  },
+  {
+    key: 'tests',
+    title: { vi: 'Đề thật Cambridge', en: 'Real Cambridge tests' },
+    sub: { vi: 'Làm đề đầy đủ, chấm ngay và xem lời giải', en: 'Full tests, instant marking and explanations' },
+    primary: { vi: 'Chọn đề', en: 'Pick a test' },
+    href: '/ielts-source-practice',
+    more: [{ key: 'mock', vi: 'Thi thử Reading', en: 'Reading mock', href: '/mock-tests' }],
+  },
+  {
+    key: 'write',
+    title: { vi: 'Viết & nói', en: 'Write & speak' },
+    sub: { vi: 'Chấm Writing theo tiêu chí, luyện Speaking với gia sư AI', en: 'Writing scored by criteria, Speaking with an AI tutor' },
+    primary: { vi: 'Viết bài', en: 'Write' },
+    href: '/write',
+    more: [{ key: 'speak', vi: 'Luyện nói', en: 'Speaking', href: '/hub/ielts' }],
+  },
+];
+
 /**
  * Trang tổng quan IELTS, bố cục như trang SAT: đầu trang hero và một lưới thẻ gọn,
  * mỗi thẻ một tông màu, một icon pixel và nhãn kỹ năng. Không còn mục kỹ năng có
@@ -56,17 +101,23 @@ const TONES = ['sunset', 'ocean', 'berry', 'lime', 'gold', 'grape'] as const;
 export function IeltsFocusPicker() {
   const { L, locale } = useL();
   const { width } = useWindowDimensions();
-  const wide = width >= 768;
+  const wide = width >= 900;
+  const tablet = width >= 768;
 
   const items = useMemo(
     () => NAV_GROUPS.flatMap((g) => g.items).find((i) => i.key === 'ielts')?.children ?? [],
     [],
   );
 
+  const ordered = useMemo(
+    () => IELTS_SKILL_ORDER.flatMap((skill) => items.filter((i) => IELTS_SKILL_OF[i.key] === skill).map((item) => ({ item, skill }))),
+    [items],
+  );
+
   return (
-    <View style={{ gap: 22 }}>
+    <View className="w-full self-center" style={{ gap: 18, maxWidth: 1080 }}>
       <OverviewHero
-        variant="sunset"
+        variant="neon"
         text="IELTS"
         pills={IELTS_SKILL_ORDER.flatMap((skill) => {
           const n = items.filter((i) => IELTS_SKILL_OF[i.key] === skill).length;

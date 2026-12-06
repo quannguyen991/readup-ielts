@@ -1,3 +1,4 @@
+import { TapWordChips } from '@/components/lookup/TapChip';
 import React, { useEffect, useLayoutEffect } from 'react';
 import { Pressable, Text, View, useWindowDimensions } from 'react-native';
 import { levelLabel, posIpa } from '@/data/study-decks';
@@ -184,16 +185,7 @@ function Label({ children, big }: { children: string; big?: boolean }) {
 }
 
 function Chips({ words, big }: { words: string[]; big?: boolean }) {
-  const theme = useStudyTheme();
-  return (
-    <View className="flex-row flex-wrap gap-1.5">
-      {words.map((w) => (
-        <View key={w} className="rounded-pill px-2.5 py-0.5" style={{ backgroundColor: theme.chipBg }}>
-          <Text className={`font-mid ${big ? 'text-bodyLg' : 'text-label'}`} style={{ color: theme.chipInk }}>{w}</Text>
-        </View>
-      ))}
-    </View>
-  );
+  return <TapWordChips words={words} big={big} />;
 }
 
 /**

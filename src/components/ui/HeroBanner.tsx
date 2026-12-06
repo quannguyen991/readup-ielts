@@ -5,6 +5,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 
 import { HeroBackdrop } from '@/components/home/HeroBackdrop';
 import { HeroArt } from '@/components/illust/HeroArt';
+import { TitleArtImage, titleArtFor } from '@/components/neon/TitleArt';
 
 const INK = '#0B0520';
 const HERO_RING = ['#FF5FA2', '#FFD84A', '#3A8CFF', '#8A3FE0'] as unknown as [string, string, ...string[]];
@@ -37,6 +38,7 @@ export function HeroBanner({
   className,
 }: HeroBannerProps) {
   const { width } = useWindowDimensions();
+  const titleArt = titleArtFor(title);
   return (
     <LinearGradient colors={HERO_RING} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ borderRadius: 18, padding: 2 }}>
       <View style={{ borderRadius: 16, overflow: 'hidden', backgroundColor: INK }}>
@@ -47,9 +49,13 @@ export function HeroBanner({
             .join(' ')}
         >
           <View className="min-w-0 flex-1">
-            <Text className="font-heavy text-hero" style={{ color: '#1B1140' }}>{title}</Text>
+            {titleArt ? (
+              <TitleArtImage art={titleArt} height={width >= 1024 ? 76 : 60} label={title} />
+            ) : (
+              <Text className="font-heavy text-hero" style={{ color: '#FFFFFF' }}>{title}</Text>
+            )}
             {subtitle ? (
-              <Text className="mt-2 max-w-[520px] font-sans text-bodyLg" style={{ color: 'rgba(27,17,64,0.85)' }}>
+              <Text className="mt-2 max-w-[520px] font-sans text-bodyLg" style={{ color: 'rgba(255,255,255,0.9)' }}>
                 {subtitle}
               </Text>
             ) : null}

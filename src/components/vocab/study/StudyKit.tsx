@@ -1,3 +1,4 @@
+import { TapChip, TapWordChips } from '@/components/lookup/TapChip';
 import React, { useEffect, useLayoutEffect, useRef } from "react";
 
 import { ExampleSentence } from "@/components/vocab/ExampleSentence";
@@ -593,17 +594,10 @@ function FbRow({ label, children, right }: { label: string; children: React.Reac
 
 /** Một hàng chip nhỏ có nhãn mờ; không có gì thì không vẽ. */
 function ChipRow({ label, items }: { label: string; items: readonly string[] }) {
-  const t = useStudyTheme();
   if (items.length === 0) return null;
   return (
     <FbRow label={label}>
-      <View className="flex-row flex-wrap gap-1.5">
-        {items.map((w) => (
-          <View key={w} className="rounded-pill px-2.5 py-0.5" style={{ backgroundColor: t.chipBg }}>
-            <Text className="font-sans text-label" style={{ color: t.chipInk }}>{w}</Text>
-          </View>
-        ))}
-      </View>
+      <TapWordChips words={items} />
     </FbRow>
   );
 }
@@ -702,9 +696,9 @@ export function SynAnt({ word, center }: { word: StudyWord; center?: boolean }) 
         <View key={r.label} className={`flex-row flex-wrap items-center gap-1.5 ${center ? 'justify-center' : ''}`}>
           <Text className="mr-0.5 font-sans text-label text-muted">{r.label}</Text>
           {r.words.map((w) => (
-            <View key={w} className="rounded-pill px-2 py-0.5" style={{ backgroundColor: theme.chipBg }}>
+            <TapChip key={w} word={w} className="rounded-pill px-2 py-0.5" style={{ backgroundColor: theme.chipBg }}>
               <Text className="font-mid text-label" style={{ color: theme.chipInk }}>{w}</Text>
-            </View>
+            </TapChip>
           ))}
         </View>
       ))}

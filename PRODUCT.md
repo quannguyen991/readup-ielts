@@ -25,10 +25,11 @@ IELTS và SAT nằm chung một app.
 
 ## Capabilities and Constraints
 
-- Khách (chưa đăng nhập) dùng ngay: Từ vựng, Reading, Luyện câu, SAT Math, SAT Reading & Writing, Du ngoạn, Du học. Cần tài khoản: Listening, Speaking, Writing, Thi thử, Đọc báo song ngữ, Cộng đồng (nguồn: `src/lib/access/member-gate.ts`).
+- Khách (chưa đăng nhập) dùng ngay: Từ vựng, Reading, Luyện câu, Writing (xem đề, viết bài), luyện theo dạng IELTS, SAT Math, SAT Reading & Writing, Du ngoạn, Du học. Cần tài khoản: Listening, Speaking, Thi thử, Đọc báo song ngữ, Cộng đồng, lớp học (nguồn: `src/lib/access/member-gate.ts`, đối chiếu 20/11/2026).
 - Tài khoản mới được tặng 14 ngày gói Plus (`WELCOME_DAYS`).
 - Expo / React Native Web, deploy Vercel; tên miền `band9-ielts.vercel.app` và `9band.com`.
-- Giọng phát âm từ vựng: Gemini Aoede.
+- Giọng phát âm từ vựng: Aoede mặc định; còn có Sarah, Adam và Emma (Anh–Anh) để chọn.
+- Ngoài IELTS và SAT, app có từ vựng và ngữ pháp tiếng Trung (HSK) và tiếng Nhật (JLPT), thêm luyện HSA tiếng Anh; TOEIC/TOEFL ghi "Đang cập nhật".
 
 ## Brand Commitments
 
@@ -38,7 +39,7 @@ IELTS và SAT nằm chung một app.
 ## Evidence on Hand
 
 - Ảnh chụp thật các màn trong app (Du ngoạn, màn học từ, luyện thi) có thể chụp từ bản đang chạy.
-- Số liệu nội dung trên trang `/intro` cũ (1.400 bài đọc, 151 bộ đề Math, 3.232 câu toán, 60 đề Writing) là con số app tự ghi, chưa kiểm lại.
+- Số liệu nội dung đã đếm lại từ dữ liệu ngày 20/11/2026: 1.917 bài đọc (1.081 IELTS, 836 SAT), 8.500 từ IELTS theo 50 chủ đề, 245 bài báo song ngữ, 28 gia sư AI Speaking, 1.763 video. Các con số trên trang `/intro` (151 bộ đề Math, 3.232 câu toán, 60 đề Writing) chưa đếm lại.
 - Chưa có lời chứng thực, số người dùng hay điểm thi của học viên. Không được bịa.
 
 ## Product Principles

@@ -5,7 +5,7 @@ import { Image, Platform, Pressable, ScrollView, Text, View, type ViewStyle } fr
 import { Link, router, usePathname } from "expo-router";
 
 import { Logo } from "./Logo";
-import { SidebarMosaic } from "./SidebarMosaic";
+import { NeonBackdrop } from "@/components/neon/Neon";
 import { ensureTaskMotionCss } from "@/components/motion/task-motion";
 
 ensureTaskMotionCss();
@@ -21,6 +21,7 @@ import { SIDEBAR_WIDTH, useSidebarStore } from "@/store/useSidebarStore";
 import { formatStars } from "@/services/gamification/shop";
 import {
   GLASS_SIDEBAR_THEME,
+  NEON_SIDEBAR_THEME,
   SidebarAtmosphereOverlay,
   useSidebarTheme,
   type SidebarThemeConfig,
@@ -71,7 +72,10 @@ export function Sidebar({ compact = false, expanded = false, glass = false }: { 
   // Khu Tiếng Trung / Tiếng Nhật: thanh bên đổi theo skin người học chọn (màn làm bài và nền cảnh giữ nguyên).
   const ea = useEaSidebar();
   const eaOn = !!ea && !compact && !glass && !pixel;
-  const themeConfig = glass ? GLASS_SIDEBAR_THEME : eaOn ? ea!.config : theme.themeConfig;
+  const baseThemeConfig = glass ? GLASS_SIDEBAR_THEME : eaOn ? ea!.config : theme.themeConfig;
+  // Thử nghiệm: theme mặc định dùng bố cục neon (như trang Hôm nay); theme khác giữ nguyên.
+  const neonOn = !compact && !glass && !pixel && !chiikawaTheme && baseThemeConfig.id === "default";
+  const themeConfig = neonOn ? NEON_SIDEBAR_THEME : baseThemeConfig;
   const activeEffect = glass || pixel ? null : theme.activeEffect;
 
   // Nhóm Quản trị chỉ nối vào khi hồ sơ trên MÁY CHỦ nói vai trò là admin.
@@ -91,8 +95,6 @@ export function Sidebar({ compact = false, expanded = false, glass = false }: { 
   // Thanh bên nổi: bo góc, cách mép trái/trên/dưới FLOAT_GAP. Bề rộng trừ đi FLOAT_GAP nên cả khối
   // vẫn chiếm đúng `width`, vùng nội dung (lg:pl-[248px]) không phải đổi.
   const floating = !compact && !glass && !pixel;
-  // Lớp khối pastel theo hero chỉ cho theme mặc định; theme khác giữ nguyên.
-  const mosaic = !glass && !pixel && !chiikawaTheme && themeConfig.id === "default";
 
   return (
     <View
@@ -113,10 +115,10 @@ export function Sidebar({ compact = false, expanded = false, glass = false }: { 
       {/* Lớp hiệu ứng hạt khí quyển (Hoa anh đào, Bầu trời sao & mưa sao băng, Tuyết, Lá phong, Ma trận...) */}
       <SidebarAtmosphereOverlay effect={activeEffect} isDark={themeConfig.isDark} />
       {eaOn ? <EaSidebarArt skin={ea!.skin} /> : null}
-      {mosaic ? <SidebarMosaic /> : null}
+      {neonOn ? <NeonBackdrop dense={false} /> : null}
 
       <View className={collapsed ? "items-center pb-2 pt-5" : "px-5 pb-2 pt-5"}>
-        <Logo compact markOnly={collapsed} color={eaOn ? themeConfig.textPrimary : undefined} />
+        <Logo compact markOnly={collapsed} color={eaOn || neonOn ? themeConfig.textPrimary : undefined} />
       </View>
 
       {/* Cửa sổ sticker kiểu desktop; ẩn khi thu gọn để giữ chỗ cho điều hướng. */}

@@ -182,7 +182,8 @@ function EssayRunner({ essay }: { essay: Essay }) {
         <View style={{ height: 10, borderRadius: 999, width: `${(index / total) * 100}%`, backgroundColor: '#8B6CF0' }} />
       </View>
 
-      <View className="mt-4 gap-4 lg:flex-row">
+      {/* Trái: bài văn tiếng Việt. Phải: ô gõ bản dịch, nút, gợi ý, điểm và feedback — đọc và gõ song song. */}
+      <View className="mt-4 gap-4 lg:flex-row lg:items-start">
         <View className="lg:flex-1">
           <View className="rounded-card border border-brand-soft bg-white p-5">
             <View className="flex-row flex-wrap items-center gap-2">
@@ -210,7 +211,9 @@ function EssayRunner({ essay }: { essay: Essay }) {
               ))}
             </View>
           </View>
+        </View>
 
+        <View className="gap-3 lg:w-[40%]">
           <TextInput
             value={text}
             onChangeText={setText}
@@ -219,7 +222,7 @@ function EssayRunner({ essay }: { essay: Essay }) {
             placeholder={L('Nhập bản dịch tiếng Anh của câu được tô sáng…', 'Enter your English translation of the highlighted sentence…')}
             placeholderTextColor={paper.muted}
             accessibilityLabel={L('Bản dịch của bạn', 'Your translation')}
-            className="mt-3 min-h-[96px] rounded-panel border bg-white p-3.5 font-sans text-bodyLg text-paper-ink"
+            className="min-h-[96px] rounded-panel border bg-white p-3.5 font-sans text-bodyLg text-paper-ink"
             style={{ borderColor: passed ? '#16A34A' : last ? '#F59E0B' : '#F5C451', borderWidth: 2 }}
             onKeyPress={(e) => {
               const ne = e.nativeEvent as unknown as { key?: string; shiftKey?: boolean };
@@ -230,7 +233,7 @@ function EssayRunner({ essay }: { essay: Essay }) {
               }
             }}
           />
-          <View className="mt-3 flex-row flex-wrap items-center gap-2">
+          <View className="flex-row flex-wrap items-center gap-2">
             <Button label={L('Thoát', 'Quit')} variant="brandOutline" size="sm" iconLeft="arrow-right" onPress={() => router.replace('/sentence/essay' as never)} />
             <View className="flex-1" />
             {!finished ? (
@@ -244,7 +247,7 @@ function EssayRunner({ essay }: { essay: Essay }) {
             )}
           </View>
           {hints.length > 0 ? (
-            <View className="mt-3 gap-2">
+            <View className="gap-2">
               {hints.map((h) => (
                 <View key={h.level} className="rounded-panel p-3" style={{ backgroundColor: '#FFF7E0', borderWidth: 1, borderColor: '#F5C451' }}>
                   <Text className="font-strong" style={{ fontSize: 12, color: '#92400E' }}>{L(`Gợi ý ${h.level}`, `Hint ${h.level}`)} · {h.title}</Text>
@@ -253,9 +256,7 @@ function EssayRunner({ essay }: { essay: Essay }) {
               ))}
             </View>
           ) : null}
-        </View>
 
-        <View className="gap-3 lg:w-[40%]">
           <View className="flex-row gap-3">
             <View className="flex-1 items-center rounded-panel bg-white p-3" style={{ borderWidth: 1, borderColor: '#EEE9FF' }}>
               <Icon name="target" size={18} color="#16A34A" strokeWidth={2.4} />

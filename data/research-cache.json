@@ -1,6 +1,19 @@
 {
   "topics": [
     {
+      "topic": "Học từ vựng rời rạc: nhớ nghĩa nhưng không dùng được",
+      "pain_point": "Người tự học Việt Nam thường học từ vựng theo danh sách rời (app flashcard, sổ từ, 'học 3000 từ IELTS') và chỉ nhớ nghĩa tiếng Việt tương ứng. Khi gặp từ trong ngữ cảnh thật hoặc phải nói/viết, họ không biết dùng đúng collocation, sắc thái, giới từ đi kèm, nên vẫn không hiểu bài đọc và không diễn đạt được. Hiểu lầm phổ biến là 'biết nhiều từ = giỏi tiếng Anh'.",
+      "core_insight": "Từ vựng chỉ được ghi nhớ bền khi học theo cụm (collocation, chunk) trong câu thật, kèm ví dụ và ngữ cảnh, rồi ôn lặp ngắt quãng (spaced repetition) và tự tạo câu để chuyển từ 'nhận biết' sang 'sử dụng'. Mỗi từ nên có ít nhất một câu ví dụ tự viết và một collocation đi kèm, thay vì chỉ có nghĩa tiếng Việt.",
+      "keywords": [
+        "học từ vựng theo collocation",
+        "spaced repetition tự học tiếng Anh",
+        "từ vựng trong ngữ cảnh IELTS"
+      ],
+      "suggested_hook": "Bạn đã học 3000 từ IELTS nhưng vẫn không đọc nổi một bài báo đơn giản? Vấn đề không nằm ở số lượng từ bạn nhớ, mà ở cách bạn đang nhớ chúng.",
+      "category": "vocab",
+      "at": "2026-11-18T02:06:43.345Z"
+    },
+    {
       "topic": "Học vocab bằng list từ rời rạc vs. học theo collocation & ngữ cảnh",
       "pain_point": "Người tự học Việt Nam chép hàng nghìn từ vào Anki/Quizlet/sổ tay kèm nghĩa tiếng Việt, 'nhớ mặt chữ' nhưng không dùng được khi Speaking/Writing, đọc SAT/IELTS vẫn sai vì từ nhiều nghĩa, và vài tuần sau quên sạch. Họ tưởng mình thiếu từ vựng, thực ra thiếu cách dùng từ.",
       "core_insight": "Biết một từ ≠ dùng được từ đó. Từ vựng chỉ ở lại khi được học theo cụm (collocation), câu ví dụ và ngữ cảnh thật, với nghĩa tiếng Anh thay vì dịch 1-1. Giải pháp thực chiến: mỗi từ ghi 1 collocation + 1 câu tự đặt + 1 lần dùng thật (nói hoặc viết), rồi ôn lặp lại ngắt quãng (spaced repetition) cho cả cụm thay vì từ đơn. Ưu tiên 2.000-3.000 từ tần suất cao và từ học thuật (AWL) trước khi săn từ 'xịn'.",
@@ -31,5 +44,5 @@
     }
   ],
   "vocabStacks": [],
-  "lastUpdated": "2026-11-14T16:23:01.061Z"
+  "lastUpdated": "2026-11-18T02:06:43.345Z"
 }

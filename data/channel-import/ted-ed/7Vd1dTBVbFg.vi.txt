@@ -1,0 +1,33 @@
+Trong thế giới đen tối này, nhóm kháng chiến của bạn là hy vọng cuối cùng của nhân loại.
+Thật không may, tất cả các bạn đã bị những kẻ thống trị bạo tàn bắt giữ và đưa đến đấu trường cổ xưa để làm trò tiêu khiển chết người cho chúng.
+Trước khi bị ném vào ngục tối, bạn nhìn thấy nhiều dãy hành lang được đánh số dẫn ra bên ngoài.
+Nhưng mỗi lối thoát đều bị chặn bởi một hàng rào điện có bàn phím nhập mật mã.
+Bạn biết được rằng một người trong số các bạn sẽ được phép thử trốn thoát bằng cách vượt qua một thử thách, trong khi những người còn lại sẽ bị đem làm thức ăn cho lũ kỳ nhông đột biến vào sáng hôm sau.
+Với khả năng tư duy logic hoàn hảo, Zara là lựa chọn hiển nhiên.
+Bạn đưa cho cô ấy một máy phát âm thanh giấu kín để những người còn lại có thể lắng nghe theo.
+Khi Zara bị dẫn đi, bạn nghe thấy tiếng bước chân của cô ấy vang vọng qua một trong các hành lang, rồi dừng lại.
+Một giọng nói thông báo rằng cô ấy phải nhập một mật mã gồm ba số nguyên dương theo thứ tự tăng dần, nghĩa là số thứ hai lớn hơn hoặc bằng số thứ nhất, và số thứ ba lớn hơn hoặc bằng số thứ hai.
+Cô ấy có thể yêu cầu tối đa ba manh mối, nhưng nếu đoán sai hoặc nói bất kỳ điều gì khác, cô ấy sẽ bị ném trở lại ngục tối.
+Với manh mối đầu tiên, giọng nói cho biết tích của ba số là 36.
+Khi Zara xin manh mối thứ hai, giọng nói bảo rằng tổng của ba số bằng đúng số hiệu hành lang mà cô ấy vừa bước vào.
+Một sự im lặng kéo dài diễn ra.
+Bạn chắc chắn Zara nhớ số hành lang, nhưng bạn không có cách nào biết được con số đó, và cô ấy không thể nói to ra ngoài.
+Nếu lúc này Zara có thể nhập mật mã, cô ấy đã làm rồi, nhưng thay vào đó, cô ấy xin manh mối thứ ba, và giọng nói thông báo rằng số lớn nhất chỉ xuất hiện một lần duy nhất trong tổ hợp.
+Vài giây sau, tiếng vo ve của hàng rào điện dừng lại trong chốc lát, và bạn nhận ra Zara đã trốn thoát thành công.
+Thật không may, máy phát của cô ấy đã vượt khỏi tầm phủ sóng, nên đó là toàn bộ thông tin mà các bạn có được.
+Bạn có thể tìm ra lời giải không?
+Hãy tạm dừng ở màn hình tiếp theo để tự mình suy nghĩ lời giải.
+3... 2... 1... Bạn lo lắng về việc mình không biết số hành lang của Zara, nhưng bạn vẫn quyết định bắt đầu lại từ đầu.
+Từ manh mối đầu tiên, bạn tính ra tất cả tám tổ hợp có thể có với tích bằng 36.
+Một trong số này chắc chắn đúng, nhưng là tổ hợp nào?
+Bây giờ đến phần khó khăn nhất.
+Mặc dù không biết mình đang tìm con số nào, bạn vẫn quyết định tính tổng ba số của từng tổ hợp.
+Đó chính là lúc bạn vỡ lẽ ra điều mấu chốt.
+Hầu hết các tổng đều là duy nhất ngoại trừ hai tổng, và nếu số hành lang trùng với bất kỳ tổng nào trong số đó, Zara đã biết ngay tổ hợp chính xác tại chỗ mà không cần hỏi manh mối thứ ba.
+Vì cô ấy đã hỏi xin manh mối, nên số hành lang ắt hẳn phải trùng với tổng duy nhất xuất hiện nhiều hơn một lần trong danh sách: số 13.
+Nhưng tổ hợp nào trong hai tổ hợp có tổng bằng 13 là đúng: 1, 6, 6 hay 2, 2, 9?
+Đó chính là lúc manh mối thứ ba phát huy tác dụng.
+Vì nó cho biết số lớn nhất phải là số duy nhất, nên 2, 2, 9 chắc chắn là mật mã.
+Khi màn đêm buông xuống, bạn và những người khác cùng trốn thoát qua hành lang số 13 và hội ngộ cùng Zara ở bên ngoài.
+Các bạn đã tự giải cứu mình bằng toán học và tư duy logic.
+Giờ là lúc giải phóng phần còn lại của thế giới.

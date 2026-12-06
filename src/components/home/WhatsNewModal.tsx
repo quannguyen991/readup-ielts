@@ -11,7 +11,7 @@ import { useL } from '@/i18n/useL';
   một slide (khi đó chuyển thẳng tới tính năng).
 */
 
-export const WHATS_NEW_VERSION = '2026-10-18';
+export const WHATS_NEW_VERSION = '2026-11-18';
 const STORAGE_KEY = 'readup:whats-new';
 
 const GOLD = '#8B6CF0';
@@ -46,6 +46,21 @@ type Slide = {
 };
 
 const SLIDES: Slide[] = [
+  {
+    title: { vi: 'Tủ quà Band 9: 27 tài liệu miễn phí', en: 'Band 9 gift cabinet: 27 free guides' },
+    body: {
+      vi: 'Hơn 5.000 trang: bộ tài liệu Writing, Speaking, từ vựng Band 8–9 và 11 cuốn sách trọn bộ, có dịch tiếng Việt và bài tập kèm đáp án. Quà đầu tiên mở khi bạn đã học một ngày.',
+      en: 'Over 5,000 pages: Band 8–9 Writing, Speaking and vocabulary guides plus 11 full books, with Vietnamese translations and exercises with answers. The first gift opens after one day of study.',
+    },
+    bullets: [
+      { vi: 'Mời 3, 5, 10, 15, 20, 30, 50 bạn học cùng (mỗi bạn học đủ 3 ngày) để mở thêm', en: 'Invite 3, 5, 10, 15, 20, 30 or 50 friends (each studies 3 days) to unlock more' },
+      { vi: 'Giữ chuỗi ngày học, học đủ số giờ, hoặc lọt top bảng xếp hạng tháng', en: 'Keep your streak, reach study hours, or place in the monthly leaderboard' },
+      { vi: 'Quà đã mở không bị thu lại khi đứt chuỗi', en: 'Unlocked gifts stay yours even if your streak breaks' },
+    ],
+    cta: { vi: 'Mở Tủ quà', en: 'Open the gift cabinet' },
+    href: '/gifts',
+    covers: ['/books/covers-2d/gift-a.webp', '/books/covers-2d/gift-b.webp', '/books/covers-2d/gift-c.webp'],
+  },
   {
     title: { vi: 'Cambridge IELTS 12–20', en: 'Cambridge IELTS 12–20' },
     body: {

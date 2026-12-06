@@ -361,6 +361,10 @@ export default function LearnScreen() {
           ? 2
           : Math.max(current, 1);
       setStage(slug, word.word, next as 1 | 2);
+    } else {
+      // Sai thì từ này không còn "đã nhớ": hạ về "đang học" (1), kể cả khi trước đó đã xong.
+      // Nếu không hạ, thanh "đã nhớ" và bộ đếm vẫn tính từ vừa trả lời sai.
+      setStage(slug, word.word, 1);
     }
   };
 

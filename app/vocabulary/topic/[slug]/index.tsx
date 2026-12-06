@@ -359,17 +359,17 @@ export default function VocabTopicScreen() {
         <HeroShell radius={26} style={{ padding: 22 }}>
           <View className="flex-row flex-wrap items-center gap-4">
             <View className="min-w-0 flex-1" style={{ minWidth: 220 }}>
-              <Text className="font-strong text-label" style={{ color: 'rgba(27,17,64,0.75)', letterSpacing: 1.4 }}>
+              <Text className="font-strong text-label" style={{ color: 'rgba(255,255,255,0.8)', letterSpacing: 1.4 }}>
                 {L('BỘ TỪ', 'WORD SET')}
               </Text>
-              <Text className="mt-1 font-heavy text-pageTitle" style={{ color: '#1B1140' }}>
+              <Text className="mt-1 font-heavy text-pageTitle" style={{ color: '#FFFFFF' }}>
                 {en && (topic.kind === 'topic' || topic.kind === 'notebook') ? topic.name : topic.nameVi}
               </Text>
-              <Text className="font-sans text-body" style={{ color: 'rgba(27,17,64,0.85)' }}>
+              <Text className="font-sans text-body" style={{ color: 'rgba(255,255,255,0.9)' }}>
                 {!en && topic.name !== topic.nameVi ? `${topic.name} · ` : ''}
                 {L(`${topic.words.length} từ`, `${topic.words.length} words`)}
               </Text>
-              {topic.sourceNote ? <Text className="mt-1 font-sans text-label" style={{ color: 'rgba(27,17,64,0.78)' }}>{topic.sourceNote}</Text> : null}
+              {topic.sourceNote ? <Text className="mt-1 font-sans text-label" style={{ color: 'rgba(255,255,255,0.8)' }}>{topic.sourceNote}</Text> : null}
             </View>
             <View className="items-center justify-center rounded-full bg-white" style={{ width: 80, height: 80, boxShadow: '0 6px 16px rgba(27,17,64,0.12)' } as object}>
               <ProgressRing pct={pct} color={bg} size={62} />

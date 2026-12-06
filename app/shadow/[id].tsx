@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Platform, Pressable, ScrollView, Text, View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 
-import { Appear, CrossFade } from '@/components/motion/Motion';
+import { Appear } from '@/components/motion/Motion';
 import { Button } from '@/components/ui';
 import { Icon } from '@/components/ui/Icon';
 import { GREEN, RED, SpeakButton, StudyCard, StudyFrame, useHotkeys } from '@/components/vocab/study/StudyKit';
@@ -23,6 +23,7 @@ import {
 } from '@/services/shadow/align';
 import { canRecognize, speakSentence, startListening, type ListenEnd, type Listening } from '@/services/shadow/speech';
 import { useShadowStore } from '@/store/useShadowStore';
+import { NeonWindow } from '@/components/neon/Neon';
 import { CoachBubble, CoachToggle } from '@/components/speaking/CoachKit';
 import { playSfx } from '@/services/audio/sfx-ui';
 import { useVoiceCoach } from '@/services/audio/useVoiceCoach';
@@ -34,6 +35,8 @@ import { CuteMic, CuteTrophy, Motion } from '@/components/illust/CuteMore';
 import { bi, useL, type Bi } from '@/i18n/useL';
 
 const AMBER = '#6A4BD9';
+/** Chữ câu mẫu trên khung trắng, cùng bảng màu navy của trang SAT. */
+const INK = '#0F1D33';
 const RATES: readonly { value: number; label: Bi }[] = [
   { value: 0.7, label: { vi: 'Chậm', en: 'Slow' } },
   { value: 0.85, label: { vi: 'Vừa', en: 'Medium' } },
@@ -302,7 +305,9 @@ export default function ShadowLesson() {
     >
       <Dots scores={keys.map((k) => best?.[k])} index={index} onPick={go} />
 
-      <CrossFade swapKey={summary ? 'sum' : `s-${index}`}>
+      {/* Không dùng CrossFade ở đây: lớp của nó có flex:1 + min-height 0 nên trên web bị co
+          còn ~một nửa thẻ, khối gợi ý và nút "Tắt nền" đè lên thẻ. Appear giữ hiệu ứng hiện dần mà không co. */}
+      <Appear key={summary ? 'sum' : `s-${index}`}>
         {summary ? (
           <Summary
             title={meta.title}
@@ -316,33 +321,31 @@ export default function ShadowLesson() {
             }}
           />
         ) : (
-          <StudyCard>
-            <Text className="font-semi text-label uppercase tracking-[1.2px] text-muted" numberOfLines={1}>
-              {meta.title}
-            </Text>
-
-            <View className="mt-4">
+          <NeonWindow title={L('Đọc theo', 'Shadowing')} icon="speaker">
+            <View>
               <Karaoke sentence={sentence} tokens={tokens} marks={marks} karaoke={speaking ? karaoke : -1} />
             </View>
 
-            <View className="mt-6 flex-row flex-wrap items-center gap-2">
+            <View className="mt-7 flex-row flex-wrap items-center gap-3">
               <Button
-                variant={speaking ? 'brand' : 'outline'}
+                variant={speaking ? 'brand' : 'primary'}
                 iconLeft="volume"
                 label={speaking ? L('Đang đọc mẫu…', 'Playing model…') : L('Nghe mẫu', 'Hear model')}
                 onPress={speaking ? stopVoice : playModel}
               />
-              <View className="flex-row rounded-pill p-1" style={{ backgroundColor: '#F3F0FB' }}>
+              <View className="flex-row rounded-pill p-1" style={{ backgroundColor: '#EDE8FB' }}>
                 {RATES.map((r) => {
                   const on = r.value === rate;
                   return (
                     <Pressable
                       key={r.value}
                       onPress={() => setRate(r.value)}
-                      className="rounded-pill px-3 py-1.5"
-                      style={{ backgroundColor: on ? '#FFFFFF' : 'transparent' }}
+                      accessibilityRole="button"
+                      accessibilityState={{ selected: on }}
+                      className="rounded-pill px-4 py-2"
+                      style={{ backgroundColor: on ? '#FFFFFF' : 'transparent', boxShadow: on ? '0 2px 6px rgba(43,35,80,0.18)' : undefined } as object}
                     >
-                      <Text className="font-semi text-label" style={{ color: on ? color.primary : '#64748B' }}>
+                      <Text className="font-strong text-body" style={{ color: on ? color.primary : '#4B4670' }}>
                         {bi(r.label, locale)}
                       </Text>
                     </Pressable>
@@ -354,15 +357,15 @@ export default function ShadowLesson() {
             {supported ? <View className="mt-3 flex-row"><CoachToggle /></View> : null}
 
             {supported ? (
-              <View className="mt-6 items-center">
+              <View className="mt-7 items-center">
                 <MicButton listening={phase === 'listening'} onPress={phase === 'listening' ? stopMic : startMic} />
-                <Text className="mt-2 font-sans text-label text-muted">
+                <Text className="mt-3 font-semi text-body" style={{ color: INK }}>
                   {phase === 'listening'
                     ? L('Đang nghe… đọc xong máy tự dừng (hoặc bấm để dừng)', 'Listening… stops automatically when you finish (or tap to stop)')
                     : L('Bấm micro rồi đọc to câu trên · phím M', 'Tap the mic and read the sentence aloud · key M')}
                 </Text>
                 {phase === 'listening' && heard ? (
-                  <Text className="mt-2 text-center font-sans text-body" style={{ color: '#475569' }}>
+                  <Text className="mt-2 text-center font-sans text-body" style={{ color: INK }}>
                     “{heard}”
                   </Text>
                 ) : null}
@@ -390,35 +393,58 @@ export default function ShadowLesson() {
             ) : !supported ? (
               <Button className="mt-5 self-end" label={index + 1 >= sentences.length ? L('Xong bài', 'Finish') : L('Câu tiếp', 'Next sentence')} iconRight="arrow-right" onPress={next} />
             ) : null}
-          </StudyCard>
+          </NeonWindow>
         )}
-      </CrossFade>
+      </Appear>
 
-      <Text className="mt-4 text-center font-sans text-label text-muted">
-        {L(
-          'Space: nghe mẫu · M: đọc · Enter: câu tiếp · ← →: đổi câu',
-          'Space: hear model · M: read · Enter: next sentence · ← →: switch sentence',
-        )}
-      </Text>
-      <Text className="mt-2 text-center font-sans text-label text-muted" style={{ lineHeight: 19 }}>
+      {/* Phím tắt chỉ có ích với bàn phím: trên điện thoại ẩn đi để không đè lên nút micro và nút câu tiếp. */}
+      <View className="hidden md:flex">
+        <KeyHints
+          items={[
+            { k: 'Space', v: L('nghe mẫu', 'hear model') },
+            { k: 'M', v: L('đọc', 'read') },
+            { k: 'Enter', v: L('câu tiếp', 'next') },
+            { k: '← →', v: L('đổi câu', 'switch') },
+          ]}
+        />
+      </View>
+      <Text className="mt-4 text-center font-sans text-label" style={{ color: '#4B4670', lineHeight: 20 }}>
         {L(
           `Lời bài: ${AUDIO_NGUON.ten} (${AUDIO_NGUON.trang}), phạm vi công cộng.`,
           `Transcript: ${AUDIO_NGUON.ten} (${AUDIO_NGUON.trang}), public domain.`,
         )}{' '}
-        <Text className="font-semi text-primary-600" onPress={() => router.push(`/sentence/listen?a=${meta.id}` as never)}>
-          {L('Nghe cả bài gốc', 'Listen to the full original')}
+        <Text className="font-strong" style={{ color: '#6A4BD9' }} onPress={() => router.push(`/sentence/listen?a=${meta.id}` as never)}>
+          {L('Nghe cả bài gốc →', 'Listen to the full original →')}
         </Text>
       </Text>
     </StudyFrame>
   );
 }
 
-function markColor(m: WordMark | undefined): string {
+/** Hàng phím tắt dạng viên thuốc: phím đậm, nhãn rõ — đọc được trên nền trang sáng. */
+function KeyHints({ items }: { items: { k: string; v: string }[] }) {
+  return (
+    <View className="mt-4 flex-row flex-wrap justify-center gap-2">
+      {items.map((it) => (
+        <View key={it.k} className="flex-row items-center gap-1.5 rounded-pill bg-white px-3 py-1.5" style={{ borderWidth: 1, borderColor: '#DCD5F2' }}>
+          <Text className="font-strong text-label" style={{ color: '#2B2350' }}>
+            {it.k}
+          </Text>
+          <Text className="font-sans text-label" style={{ color: '#4B4670' }}>
+            {it.v}
+          </Text>
+        </View>
+      ))}
+    </View>
+  );
+}
+
+function markColor(m: WordMark | undefined, ink: string): string {
   if (m === 'hit') return GREEN;
   if (m === 'near') return AMBER;
   if (m === 'miss') return RED;
   if (m === 'pending' || m === 'skip') return '#94A3B8';
-  return color.ink;
+  return ink;
 }
 
 /** Câu hiển thị từng từ: chạy sáng theo giọng mẫu, hoặc tô màu theo kết quả đọc. */
@@ -434,7 +460,7 @@ function Karaoke({ sentence, tokens, marks, karaoke }: { sentence: string; token
       <Text
         key={i}
         style={{
-          color: current ? color.primary : ahead ? '#94A3B8' : markColor(m),
+          color: current ? color.primary : ahead ? '#94A3B8' : markColor(m, INK),
           backgroundColor: current ? '#F3F0FB' : m === 'miss' ? '#FFF1F2' : 'transparent',
           borderRadius: 8,
           textDecorationLine: m === 'miss' ? 'underline' : 'none',
@@ -449,7 +475,7 @@ function Karaoke({ sentence, tokens, marks, karaoke }: { sentence: string; token
   if (pos < sentence.length) parts.push(sentence.slice(pos));
   return (
     // Màn hẹp chữ nhỏ lại để câu dài không đẩy nút micro xuống khỏi màn hình.
-    <Text className="font-heavy text-[21px] leading-[33px] text-ink md:text-[27px] md:leading-[42px]">{parts}</Text>
+    <Text className="font-heavy text-[22px] leading-[36px] md:text-[27px] md:leading-[44px]" style={{ color: INK }}>{parts}</Text>
   );
 }
 
@@ -591,7 +617,8 @@ function Dots({ scores, index, onPick }: { scores: (number | undefined)[]; index
     <ScrollView horizontal showsHorizontalScrollIndicator={false} className="mb-4">
       <View className="flex-row items-center gap-1.5 py-1">
         {scores.map((s, i) => {
-          const fill = s === undefined ? 'rgba(255,255,255,0.75)' : s >= 85 ? GREEN : s >= 60 ? '#F59E0B' : '#FB7185';
+          // Câu chưa đọc: chấm xám đậm trên nền trang sáng (trước là trắng nên gần như biến mất).
+          const fill = s === undefined ? color.ink : s >= 85 ? GREEN : s >= 60 ? '#F59E0B' : '#FB7185';
           return (
             <Pressable
               key={i}
@@ -607,6 +634,7 @@ function Dots({ scores, index, onPick }: { scores: (number | undefined)[]; index
                 height: 12,
                 borderRadius: 6,
                 backgroundColor: fill,
+                opacity: s === undefined && i !== index ? 0.35 : 1,
                 borderWidth: i === index ? 2 : 0,
                 borderColor: color.primary,
                 ...(Platform.OS === 'web' ? ({ transition: 'width 200ms ease' } as object) : null),
@@ -640,10 +668,10 @@ function Summary({
     .sort((a, b) => b[1] - a[1])
     .slice(0, 10);
   return (
-    <StudyCard>
+    <NeonWindow title={L('Xong bài', 'Lesson done')} icon="trophy">
       <View className="flex-row items-center gap-3">
         <View className="min-w-0 flex-1">
-          <Text className="font-semi text-label uppercase tracking-[1.2px] text-muted">{L('Xong bài', 'Lesson done')}</Text>
+          <Text className="font-semi text-label uppercase tracking-[1.2px] text-muted">{L('Kết quả', 'Result')}</Text>
           <Text className="mt-1 font-heavy text-pageTitle text-ink">{title}</Text>
         </View>
         <View aria-hidden className="flex-row items-end">
@@ -702,7 +730,7 @@ function Summary({
         <Button iconLeft="refresh" label={L('Đọc lại từ đầu', 'Start over')} onPress={onRestart} />
         <Button variant="outline" label={L('Chọn bài khác', 'Pick another lesson')} onPress={() => router.replace('/shadow' as never)} />
       </View>
-    </StudyCard>
+    </NeonWindow>
   );
 }
 

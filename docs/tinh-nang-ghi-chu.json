@@ -1,0 +1,207 @@
+[
+  {
+    "item": "Khuyến mãi cuối tháng 9",
+    "marks": [{ "t": "hl", "text": "đã kết thúc" }],
+    "note": { "pen": "red", "text": "Bản 03/10 còn ghi \"đang chạy\". Hết hạn 30/10, đã sửa." }
+  },
+  {
+    "item": "Đồng bộ nhiều thiết bị",
+    "marks": [{ "t": "hlg", "text": "làm offline xong đồng bộ vẫn giữ" }],
+    "note": { "pen": "green", "text": "Học offline không mất tiến độ. Điểm cộng." }
+  },
+  {
+    "item": "Tra từ khi bôi đen.",
+    "marks": [{ "t": "hlg", "text": "Lưu vào sổ từ" }],
+    "note": { "pen": "green", "text": "Tra xong là lưu luôn: nối đọc với học từ." }
+  },
+  {
+    "item": "Điểm SAT dự đoán.",
+    "marks": [
+      { "t": "above", "text": "khoảng", "sup": "một dải điểm" },
+      { "t": "hlg", "text": "độ tin cậy 80%" }
+    ],
+    "note": { "pen": "green", "text": "Nói thật: đưa một khoảng, không đưa một con số." }
+  },
+  {
+    "item": "Hồ sơ lỗi.",
+    "marks": [
+      { "t": "above", "text": "Sửa ngay", "sup": "đúng loại lỗi" },
+      { "t": "hlg", "text": "dẫn tới bài sửa" }
+    ],
+    "note": { "pen": "green", "text": "Từ tên lỗi đến bài sửa chỉ một chạm." }
+  },
+  {
+    "item": "Sổ bằng chứng.",
+    "marks": [{ "t": "hlg", "text": "chỉ công nhận một kỹ năng khi bạn làm được ở một bài khác" }],
+    "note": { "pen": "green", "text": "Không chấm % bừa. Đúng nguyên tắc \"nói thật\"." }
+  },
+  {
+    "item": "Báo cáo tuần cho phụ huynh.",
+    "marks": [{ "t": "hlp", "text": "không có bài làm hay tin nhắn" }],
+    "note": { "pen": "blue", "text": "Chỉ số liệu, không lộ bài làm: giữ riêng tư cho học sinh." }
+  },
+  {
+    "item": "Kho bài đọc.",
+    "marks": [{ "t": "hl", "text": "1.917 bài đọc toàn văn" }],
+    "note": { "pen": "blue", "text": "Bản 03/10: 1.400. Tăng khoảng 37%." }
+  },
+  {
+    "item": "Luyện theo dạng bài (IELTS).",
+    "marks": [{ "t": "circle", "text": "140 bộ, 2.794 câu" }],
+    "note": { "pen": "blue", "text": "Mục mới hoàn toàn so với bản 03/10." }
+  },
+  {
+    "item": "Đề luyện IELTS (đề theo sách).",
+    "marks": [{ "t": "hl", "text": "100 mục" }],
+    "note": { "pen": "red", "text": "Bản quyền: chưa biết phần nào đang công khai. Kiểm trước khi quảng bá." }
+  },
+  {
+    "item": "ĐANG KIỂM:",
+    "marks": [{ "t": "hlp", "text": "phụ thuộc cấu hình triển khai" }]
+  },
+  {
+    "item": "Thư viện đề Listening:",
+    "marks": [{ "t": "hl", "text": "14 đề" }],
+    "note": { "pen": "red", "text": "Con số nhỏ: 10 đề Band 9 tự soạn và 4 đề đầu." }
+  },
+  {
+    "item": "Chấm bằng AI.",
+    "marks": [{ "t": "hlg", "text": "khoảng band" }],
+    "note": { "pen": "green", "text": "Cùng nguyên tắc: trả khoảng, không trả một số." }
+  },
+  {
+    "item": "ĐANG HOÀN THIỆN:** Dàn ý",
+    "marks": [{ "t": "ul", "text": "chưa nối chấm tự động" }],
+    "note": { "pen": "red", "text": "Nợ kỹ thuật: 3 phần chưa tự chấm." }
+  },
+  {
+    "item": "Khu Luyện nói AI (hub).",
+    "note": { "pen": "blue", "text": "Cả khu này chưa có trong bản 03/10." }
+  },
+  {
+    "item": "Gia sư AI:",
+    "marks": [{ "t": "hl", "text": "28 gia sư" }]
+  },
+  {
+    "item": "Phiếu điểm.",
+    "marks": [{ "t": "hlp", "text": "phát âm chỉ là ước lượng" }],
+    "note": { "pen": "red", "text": "AI chỉ thấy chữ máy nhận được. Đừng hứa chấm phát âm." }
+  },
+  {
+    "item": "mỗi chủ đề 170 từ",
+    "marks": [{ "t": "hl", "text": "8.500 từ" }],
+    "note": { "pen": "blue", "text": "Bản 03/10: 50 x 50 = 2.500. Gấp 3,4 lần." }
+  },
+  {
+    "item": "Ôn tập theo lịch.",
+    "marks": [
+      { "t": "ul", "text": "2, 4, 7, 15, 30, 60 ngày", "pen": "red" },
+      { "t": "hlg", "text": "không tính là đã nhớ" }
+    ],
+    "note": { "pen": "red", "text": "Lịch này khác nhật ký 30/10 (nói FSRS). Đối chiếu với thuật toán thật." }
+  },
+  {
+    "item": "Vườn từ.",
+    "marks": [{ "t": "above", "text": "nở hoa", "sup": "= đã nhớ sâu" }]
+  },
+  {
+    "item": "Lộ trình 5 chặng, 21 bài học",
+    "marks": [
+      { "t": "ul", "text": "khoảng 3.232 câu" },
+      { "t": "box", "text": "đáp án do máy tính ra, không do AI đoán", "pen": "green" }
+    ],
+    "note": { "pen": "red", "text": "Số câu chưa đếm lại 20/11. Câu khung xanh là nguyên tắc sản phẩm." }
+  },
+  {
+    "item": "Thi thử SAT Math.",
+    "marks": [{ "t": "hlg", "text": "Module 2 thích ứng" }],
+    "note": { "pen": "green", "text": "Chạy theo kiểu thi số của SAT: module 2 đổi độ khó." }
+  },
+  {
+    "item": "Tiếng Trung.** Lộ trình",
+    "marks": [{ "t": "hl", "text": "HSK 3.0 (11.000 từ)" }],
+    "note": { "pen": "blue", "text": "Mảng mới: HSK và JLPT chưa có trong bản 03/10." }
+  },
+  {
+    "item": "Nguồn và giới hạn.",
+    "marks": [{ "t": "hlp", "text": "JLPT không có danh sách từ chính thức" }],
+    "note": { "pen": "green", "text": "Ghi rõ như vậy để khỏi bị bắt bẻ nguồn." }
+  },
+  {
+    "item": "TOEIC và TOEFL:",
+    "marks": [{ "t": "circle", "text": "Đang cập nhật" }],
+    "note": { "pen": "red", "text": "Chưa nên quảng cáo phần này." }
+  },
+  {
+    "item": "Tủ quà** (từ 18/11/2026)",
+    "marks": [{ "t": "hl", "text": "27 tài liệu PDF" }],
+    "note": { "pen": "green", "text": "Quà mở dần theo ngày học: giữ chân người dùng." }
+  },
+  {
+    "item": "trong danh mục (Hà Nội 104",
+    "marks": [{ "t": "circle", "text": "291 địa điểm" }],
+    "note": { "pen": "red", "text": "Bản cũ: 127. Còn 11 thành phố mới, chưa biết đã mở chơi chưa." }
+  },
+  {
+    "item": "Game khi học.",
+    "marks": [{ "t": "hlg", "text": "tắt chế độ game" }],
+    "note": { "pen": "green", "text": "Ai không thích game vẫn học được, không bị ép." }
+  },
+  {
+    "item": "Sao.** Kiếm từ",
+    "marks": [{ "t": "hlg", "text": "Số dư luôn tính lại từ nhật ký học" }],
+    "note": { "pen": "blue", "text": "Không ai gian lận số sao bằng cách sửa số dư." }
+  },
+  {
+    "item": "Thành phố Tri thức**",
+    "marks": [{ "t": "hlp", "text": "chỉ trên máy tính" }],
+    "note": { "pen": "blue", "text": "Học sinh hay học trên điện thoại: mục này gần như vô hình." }
+  },
+  {
+    "item": "ĐANG HOÀN THIỆN, chưa mở cho mọi người.",
+    "marks": [{ "t": "hlp", "text": "chưa mở cho mọi người" }],
+    "note": { "pen": "red", "text": "Thực tế đang TẮT trong mã: HISTORY_LEARNING_ENABLED = false." }
+  },
+  {
+    "item": "Học sinh.** Gõ mã lớp",
+    "marks": [{ "t": "hlg", "text": "không thấy email hay bài làm" }],
+    "note": { "pen": "green", "text": "Giáo viên chỉ thấy số liệu học. Riêng tư cho học sinh." }
+  },
+  {
+    "item": "Free (0đ):",
+    "marks": [
+      { "t": "above", "text": "bản xem thử", "sup": "demo" },
+      { "t": "hlg", "text": "dùng thật" }
+    ],
+    "note": { "pen": "green", "text": "Free dùng thật. Đây là điểm bán hàng." }
+  },
+  {
+    "item": "Thanh toán.** Chuyển khoản",
+    "marks": [{ "t": "above", "text": "mã đối chiếu", "sup": "để khớp đơn" }]
+  },
+  {
+    "item": "Mời bạn, học miễn phí.",
+    "marks": [{ "t": "hl", "text": "ít nhất 3 ngày khác nhau" }],
+    "note": { "pen": "blue", "text": "Luật đổi: trước đây chỉ cần một bài trong 30 ngày đầu." }
+  },
+  {
+    "item": "Giới hạn gói Free",
+    "marks": [{ "t": "strike", "text": "5 bài, 100 từ", "pen": "red" }],
+    "note": { "pen": "red", "text": "Ghi trong bảng gói nhưng chưa chặn thật. Chặn thật hoặc sửa bảng." }
+  },
+  {
+    "item": "Trợ giảng AI.",
+    "marks": [{ "t": "hlp", "text": "chưa được áp dụng đồng đều" }],
+    "note": { "pen": "red", "text": "Nút nào chặn, nút nào không? Cần rà lại." }
+  },
+  {
+    "item": "Số liệu chưa đếm lại",
+    "marks": [{ "t": "hl", "text": "chưa đếm lại" }],
+    "note": { "pen": "red", "text": "Việc kế tiếp: đếm SAT, Writing, Quest." }
+  },
+  {
+    "item": "Điểm số là ước lượng.",
+    "marks": [{ "t": "hlg", "text": "đều chỉ là ước lượng" }],
+    "note": { "pen": "green", "text": "Giữ câu này. Thật thà là một phần thương hiệu." }
+  }
+]

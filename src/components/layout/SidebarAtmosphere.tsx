@@ -60,6 +60,26 @@ export const GLASS_SIDEBAR_THEME: SidebarThemeConfig = {
   defaultEffect: null,
 };
 
+/**
+ * Thử nghiệm: thanh bên mặc định theo bố cục neon của trang Hôm nay (xanh chàm, lưới, chữ trắng,
+ * mục đang chọn là nút vàng có bóng đặc). Chỉ dùng khi theme mặc định; xem `neonOn` trong Sidebar.tsx.
+ */
+export const NEON_SIDEBAR_THEME: SidebarThemeConfig = {
+  id: 'neon',
+  name: 'Neon (thử nghiệm)',
+  isDark: true,
+  bgStyle: { backgroundColor: '#1A1566', backgroundImage: 'linear-gradient(180deg, #2A22B5 0%, #1A1566 100%)' },
+  borderRightColor: 'rgba(160,150,255,0.35)',
+  textPrimary: '#FFFFFF',
+  textMuted: 'rgba(255,255,255,0.72)',
+  activeFill: '#FFD84A',
+  activeGradient: 'linear-gradient(100deg, #FFE680 0%, #FFD84A 100%)',
+  activeTextColor: '#2B1D00',
+  activeGlow: '0 5px 0 #B88A00, 0 0 18px rgba(255,216,74,0.45)',
+  hoverBg: 'rgba(255,255,255,0.14)',
+  defaultEffect: null,
+};
+
 export const SIDEBAR_THEMES: Record<string, SidebarThemeConfig> = {
   default: DEFAULT_SIDEBAR_THEME,
   'theme-chiikawa': {

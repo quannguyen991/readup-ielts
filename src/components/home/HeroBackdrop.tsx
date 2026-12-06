@@ -3,6 +3,7 @@ import { Platform, StyleSheet, View } from 'react-native';
 import Svg, { Circle, Defs, Ellipse, G, Path, Pattern, RadialGradient, Rect, Stop, LinearGradient as SvgLinear } from 'react-native-svg';
 
 import { chiikawaCard } from '@/theme/chiikawa-recolor';
+import { NeonBackdrop } from '@/components/neon/Neon';
 
 /**
  * Nền hero theo phong cách khối pastel, nhiều chi tiết: lưới khối gradient mờ, đường hầm kính phối cảnh
@@ -82,7 +83,16 @@ function rectAt(s: number): [number, number][] {
 const TUNNEL_SCALES = [1, 0.74, 0.5, 0.3];
 const TUNNEL_FILLS = ['#FFFFFF', '#FFB7D5', '#9AD8FF', '#FFE27A'];
 
+/**
+ * Nền hero dùng chung (LightHero, HeroShell, HeroBanner, các đầu trang Hôm nay…): đã đổi sang neon
+ * như trang Hôm nay. Bản pastel cũ vẫn giữ ở `PastelHeroBackdrop` để quay lại nếu cần.
+ */
 export function HeroBackdrop() {
+  return <NeonBackdrop dense={false} />;
+}
+
+/** Nền pastel cũ (không còn dùng mặc định). */
+export function PastelHeroBackdrop() {
   useEffect(() => {
     ensureBackdropCss();
   }, []);

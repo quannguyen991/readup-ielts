@@ -1,0 +1,237 @@
+{
+  "videoId": "s5CLtBaRIwY",
+  "title": "Can you solve the fortress riddle? - Henri Picciotto",
+  "channel": "TED-Ed",
+  "level": "B1",
+  "topic": "Kiến thức phổ thông",
+  "durationSeconds": 323,
+  "source": "manual",
+  "lang": "en",
+  "sentences": [
+    {
+      "start": 7.5,
+      "end": 11.42,
+      "text": "Bad news: your worst enemies are at the gate."
+    },
+    {
+      "start": 11.42,
+      "end": 17.76,
+      "text": "For your fledgling kingdom guards the world’s only herd of tiny dino creatures."
+    },
+    {
+      "start": 17.97,
+      "end": 19.6,
+      "text": "To you, they’re sacred."
+    },
+    {
+      "start": 19.6,
+      "end": 21.81,
+      "text": "To everyone else, they’re food."
+    },
+    {
+      "start": 21.85,
+      "end": 31.61,
+      "text": "The three closest nation-states have all teamed up in what they call an alliance of the hungry to smash open your walls and devour the herd."
+    },
+    {
+      "start": 32.11,
+      "end": 35.61,
+      "text": "Your fortifications will hold off their armies for now."
+    },
+    {
+      "start": 35.62,
+      "end": 40.04,
+      "text": "But when their siege weapons arrive tomorrow, you won’t stand a chance."
+    },
+    {
+      "start": 40.2,
+      "end": 48.59,
+      "text": "Luckily, you have a wall fabricator: if you run it all night, you may be able to reinforce your border before the weapons arrive."
+    },
+    {
+      "start": 48.71,
+      "end": 57.01,
+      "text": "However, it can only create wall segments of a specific, whole number size that you must determine ahead of time."
+    },
+    {
+      "start": 57.43,
+      "end": 61.56,
+      "text": "Your engineers have been in close consultation with your spymaster."
+    },
+    {
+      "start": 61.81,
+      "end": 67.06,
+      "text": "Each rival kingdom has wall-busters that come in one specific size."
+    },
+    {
+      "start": 67.23,
+      "end": 73.49,
+      "text": "The clowns’ are all 6 meters, the royals’ are 9, and the redheads’ are 20."
+    },
+    {
+      "start": 73.99,
+      "end": 78.53,
+      "text": "Each wall-buster can level a wall segment of the matching size."
+    },
+    {
+      "start": 78.62,
+      "end": 87.46,
+      "text": "And they can be combined as well; two 6′s can take out a 12 meter wall and a 6 and a 9 could break one that’s 15 meters."
+    },
+    {
+      "start": 87.62,
+      "end": 91.71,
+      "text": "But a 7 meter wall would hold fast against any of them."
+    },
+    {
+      "start": 92.38,
+      "end": 96.01,
+      "text": "Meanwhile, large walls aren't necessarily protected."
+    },
+    {
+      "start": 96.17,
+      "end": 101.3,
+      "text": "Here’s how they could take down 70, 71, and 72 meters."
+    },
+    {
+      "start": 101.64,
+      "end": 109.02,
+      "text": "Your fabricator takes the same amount of time to produce a wall segment no matter its length, and it’s not particularly fast."
+    },
+    {
+      "start": 109.19,
+      "end": 119.28,
+      "text": "So to finish the wall in time, you need the longest segment that can’t be destroyed by any combination of the siege weapons, which your enemies have hundreds of."
+    },
+    {
+      "start": 119.82,
+      "end": 122.53,
+      "text": "What wall length will save your kingdom?"
+    },
+    {
+      "start": 122.87,
+      "end": 134.21,
+      "text": "Pause here to figure it out yourself. Answer in 3 Answer in 2 Answer in 1 It's possible to solve this problem by trial and error."
+    },
+    {
+      "start": 134.21,
+      "end": 143.51,
+      "text": "But there’s also a remarkably quick and elegant solution inspired by an idea that’s thousands of years old: the sieve of Eratosthenes."
+    },
+    {
+      "start": 143.81,
+      "end": 156.69,
+      "text": "Eratosthenes of Cyrene was a 3rd century BCE mathematician from ancient Greece interested in prime numbers, that is numbers only divisible by 1 and themselves."
+    },
+    {
+      "start": 157.44,
+      "end": 165.29,
+      "text": "Presumably he grew bored of manually checking whether a given number was prime, so he came up with the following technique."
+    },
+    {
+      "start": 166.0,
+      "end": 168.16,
+      "text": "Make a giant list of numbers."
+    },
+    {
+      "start": 168.16,
+      "end": 172.0,
+      "text": "X out all of the multiples of 2, except 2 itself."
+    },
+    {
+      "start": 172.46,
+      "end": 174.92,
+      "text": "Now do the same with multiples of 3."
+    },
+    {
+      "start": 175.13,
+      "end": 181.68,
+      "text": "The even multiples have already been eliminated, and the odd multiples can all be found in this column."
+    },
+    {
+      "start": 182.05,
+      "end": 187.35,
+      "text": "4 was already accounted for when you did multiples of 2, so move on to 5."
+    },
+    {
+      "start": 187.52,
+      "end": 192.4,
+      "text": "The multiples of 5 and 7 show up conveniently in diagonals."
+    },
+    {
+      "start": 192.6,
+      "end": 198.82,
+      "text": "This method eliminates all possible composite numbers, leaving only primes behind."
+    },
+    {
+      "start": 199.19,
+      "end": 206.08,
+      "text": "We've already identified every prime less than 121, and it’s easy to go higher and higher this way."
+    },
+    {
+      "start": 206.62,
+      "end": 213.38,
+      "text": "We can use a similar technique with our wall problem to eliminate entire groups of numbers at once."
+    },
+    {
+      "start": 213.83,
+      "end": 218.71,
+      "text": "A first, critical step is to be deliberate about the number of columns."
+    },
+    {
+      "start": 218.84,
+      "end": 223.72,
+      "text": "If we use 6 again, the numbers in each column will be exactly 6 apart."
+    },
+    {
+      "start": 223.97,
+      "end": 232.1,
+      "text": "What that means is that if we identify a number vulnerable to the wall-busters, then all the rest of the column below it would also fall."
+    },
+    {
+      "start": 232.52,
+      "end": 242.91,
+      "text": "In other words, because your enemies can make 9, they can make 15, 21, 27, and so on by adding the clowns’ 6-meter machines."
+    },
+    {
+      "start": 243.03,
+      "end": 248.54,
+      "text": "So right away this eliminates 6, 9 and 20, and everything under them."
+    },
+    {
+      "start": 249.2,
+      "end": 257.17,
+      "text": "We’ve accounted for the 6′s with the columns, so we can focus on combinations of 20′s and 9′s to eliminate more options."
+    },
+    {
+      "start": 257.38,
+      "end": 263.26,
+      "text": "Your rivals can easily make 20 plus 9 and 20 plus 20 and everything below."
+    },
+    {
+      "start": 263.63,
+      "end": 273.77,
+      "text": "Using this approach, we could have eliminated the 70, 71, and 72, and infinitely many other options without having to do any calculations."
+    },
+    {
+      "start": 274.1,
+      "end": 281.99,
+      "text": "In the remaining column there are no multiples of 9 or 20, but 49 jumps out, as 2 times 20 plus 9."
+    },
+    {
+      "start": 282.24,
+      "end": 289.24,
+      "text": "There's no way to make 43, so that must be the largest wall segment that your enemies can’t destroy."
+    },
+    {
+      "start": 289.49,
+      "end": 290.87,
+      "text": "And there you have it."
+    },
+    {
+      "start": 290.87,
+      "end": 301.8,
+      "text": "You plug 43 into the wall fabricator, and after a tense night, the sun rises on your now impregnable fortress and a herd that won’t become unhappy meals."
+    }
+  ]
+}

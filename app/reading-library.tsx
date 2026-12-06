@@ -518,16 +518,16 @@ function PhoneHeroPanel({
       <View style={{ borderRadius: 26, overflow: 'hidden', backgroundColor: '#0B0520' }}>
         <HeroBackdrop />
         <View style={{ padding: 20 }}>
-      <Text className="font-strong" style={{ fontSize: 13, letterSpacing: 1.6, color: 'rgba(27,17,64,0.7)' }}>
+      <Text className="font-strong" style={{ fontSize: 13, letterSpacing: 1.6, color: 'rgba(255,255,255,0.8)' }}>
         {eyebrow}
       </Text>
-      <Text className="font-heavy" style={{ marginTop: 4, fontSize: 30, lineHeight: 36, color: '#1B1140' }}>
+      <Text className="font-heavy" style={{ marginTop: 4, fontSize: 30, lineHeight: 36, color: '#FFFFFF' }}>
         {title}
       </Text>
-      <Text className="font-strong" style={{ marginTop: 6, fontSize: 16, lineHeight: 22, color: '#1B1140' }}>
+      <Text className="font-strong" style={{ marginTop: 6, fontSize: 16, lineHeight: 22, color: '#FFE97A' }}>
         {line2}
       </Text>
-      <Text className="font-sans" style={{ marginTop: 4, fontSize: 13, lineHeight: 19, color: 'rgba(27,17,64,0.75)' }}>
+      <Text className="font-sans" style={{ marginTop: 4, fontSize: 13, lineHeight: 19, color: 'rgba(255,255,255,0.88)' }}>
         {subtitle}
       </Text>
 

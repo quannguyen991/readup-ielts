@@ -6,7 +6,7 @@
  * khai kênh nào thì trang chi tiết nói rõ là đang cập nhật, không bịa số hay link.
  */
 
-export type AnnouncementKind = 'tuyen-cong-tac-vien';
+export type AnnouncementKind = 'tuyen-cong-tac-vien' | 'qua-tang';
 
 export type AnnouncementSection = {
   heading: string;
@@ -26,6 +26,38 @@ export type Announcement = {
 };
 
 export const ANNOUNCEMENTS: Announcement[] = [
+  {
+    id: 'tu-qua-band9',
+    kind: 'qua-tang',
+    title: 'Tủ quà Band 9: 27 tài liệu miễn phí',
+    summary: 'Học đều, giữ chuỗi, rủ bạn cùng học để mở Writing, Speaking và từ vựng Band 8–9.',
+    postedAt: '2026-11-18',
+    sections: [
+      {
+        heading: 'Bạn nhận được gì',
+        items: [
+          '27 tài liệu PDF do Band 9 biên soạn, hơn 5.000 trang: 16 bộ tài liệu (bài mẫu Writing Task 1 và 2, Speaking Part 1, 2, 3, ý tưởng và từ vựng, paraphrase, 60 bài đọc ngắn, động lực 30 ngày) và 11 cuốn sách trọn bộ (IELTS bốn kỹ năng, từ vựng, SAT).',
+          'Có bản dịch tiếng Việt, bài tập kèm đáp án và vùng để tự viết.',
+          'Quà đầu tiên mở ngay khi bạn đã học thật một ngày.',
+        ],
+      },
+      {
+        heading: 'Cách mở thêm quà',
+        items: [
+          'Mời bạn bè: mỗi bạn được tính khi đã học đủ 3 ngày khác nhau. Các mốc 3, 5, 10, 15, 20, 30 và 50 bạn, kèm số ngày bạn tự học.',
+          'Giữ chuỗi ngày học (7, 14, 30, 60 ngày). Đã nhận thì đứt chuỗi cũng không mất.',
+          'Học đủ số giờ cộng dồn, hoặc lọt top bảng xếp hạng tháng.',
+        ],
+      },
+      {
+        heading: 'Lưu ý',
+        items: [
+          'Quà dùng cho việc học cá nhân, vui lòng không bán lại.',
+          'Nếu thấy lỗi nội dung, hãy báo qua trang Yêu cầu tính năng để chúng tôi sửa.',
+        ],
+      },
+    ],
+  },
   {
     id: 'tuyen-ctv-marketing',
     kind: 'tuyen-cong-tac-vien',

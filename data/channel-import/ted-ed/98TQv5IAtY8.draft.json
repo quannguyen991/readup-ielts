@@ -1,0 +1,197 @@
+{
+  "videoId": "98TQv5IAtY8",
+  "title": "Can you solve the famously difficult green-eyed logic puzzle? - Alex Gendler",
+  "channel": "TED-Ed",
+  "level": "B1",
+  "topic": "Kiến thức phổ thông",
+  "durationSeconds": 282,
+  "source": "manual",
+  "lang": "en",
+  "sentences": [
+    {
+      "start": 6.63,
+      "end": 14.15,
+      "text": "Imagine an island where 100 people, all perfect logicians, are imprisoned by a mad dictator."
+    },
+    {
+      "start": 14.15,
+      "end": 18.29,
+      "text": "There's no escape, except for one strange rule."
+    },
+    {
+      "start": 18.29,
+      "end": 23.05,
+      "text": "Any prisoner can approach the guards at night and ask to leave."
+    },
+    {
+      "start": 23.05,
+      "end": 26.39,
+      "text": "If they have green eyes, they'll be released."
+    },
+    {
+      "start": 26.39,
+      "end": 30.34,
+      "text": "If not, they'll be tossed into the volcano."
+    },
+    {
+      "start": 30.34,
+      "end": 41.49,
+      "text": "As it happens, all 100 prisoners have green eyes, but they've lived there since birth, and the dictator has ensured they can't learn their own eye color."
+    },
+    {
+      "start": 41.49,
+      "end": 50.78,
+      "text": "There are no reflective surfaces, all water is in opaque containers, and most importantly, they're not allowed to communicate among themselves."
+    },
+    {
+      "start": 50.78,
+      "end": 54.75,
+      "text": "Though they do see each other during each morning's head count."
+    },
+    {
+      "start": 54.75,
+      "end": 62.61,
+      "text": "Nevertheless, they all know no one would ever risk trying to leave without absolute certainty of success."
+    },
+    {
+      "start": 62.61,
+      "end": 77.86,
+      "text": "After much pressure from human rights groups, the dictator reluctantly agrees to let you visit the island and speak to the prisoners under the following conditions: you may only make one statement, and you cannot tell them any new information."
+    },
+    {
+      "start": 77.86,
+      "end": 84.25,
+      "text": "What can you say to help free the prisoners without incurring the dictator's wrath?"
+    },
+    {
+      "start": 84.25,
+      "end": 91.38,
+      "text": "After thinking long and hard, you tell the crowd, \"At least one of you has green eyes.\""
+    },
+    {
+      "start": 91.38,
+      "end": 97.65,
+      "text": "The dictator is suspicious but reassures himself that your statement couldn't have changed anything."
+    },
+    {
+      "start": 97.65,
+      "end": 102.4,
+      "text": "You leave, and life on the island seems to go on as before."
+    },
+    {
+      "start": 102.4,
+      "end": 110.88,
+      "text": "But on the hundredth morning after your visit, all the prisoners are gone, each having asked to leave the previous night."
+    },
+    {
+      "start": 110.88,
+      "end": 113.93,
+      "text": "So how did you outsmart the dictator?"
+    },
+    {
+      "start": 113.93,
+      "end": 119.11,
+      "text": "It might help to realize that the amount of prisoners is arbitrary."
+    },
+    {
+      "start": 119.11,
+      "end": 124.18,
+      "text": "Let's simplify things by imagining just two, Adria and Bill."
+    },
+    {
+      "start": 124.18,
+      "end": 129.74,
+      "text": "Each sees one person with green eyes, and for all they know, that could be the only one."
+    },
+    {
+      "start": 129.74,
+      "end": 132.31,
+      "text": "For the first night, each stays put."
+    },
+    {
+      "start": 132.31,
+      "end": 137.64,
+      "text": "But when they see each other still there in the morning, they gain new information."
+    },
+    {
+      "start": 137.64,
+      "end": 148.21,
+      "text": "Adria realizes that if Bill had seen a non-green-eyed person next to him, he would have left the first night after concluding the statement could only refer to himself."
+    },
+    {
+      "start": 148.21,
+      "end": 152.32,
+      "text": "Bill simultaneously realizes the same thing about Adria."
+    },
+    {
+      "start": 152.32,
+      "end": 159.12,
+      "text": "The fact that the other person waited tells each prisoner his or her own eyes must be green."
+    },
+    {
+      "start": 159.12,
+      "end": 162.28,
+      "text": "And on the second morning, they're both gone."
+    },
+    {
+      "start": 162.28,
+      "end": 164.53,
+      "text": "Now imagine a third prisoner."
+    },
+    {
+      "start": 164.53,
+      "end": 175.51,
+      "text": "Adria, Bill and Carl each see two green-eyed people, but aren't sure if each of the others is also seeing two green-eyed people, or just one."
+    },
+    {
+      "start": 175.51,
+      "end": 181.07,
+      "text": "They wait out the first night as before, but the next morning, they still can't be sure."
+    },
+    {
+      "start": 181.07,
+      "end": 189.7,
+      "text": "Carl thinks, \"If I have non-green eyes, Adria and Bill were just watching each other, and will now both leave on the second night.\""
+    },
+    {
+      "start": 189.7,
+      "end": 196.23,
+      "text": "But when he sees both of them the third morning, he realizes they must have been watching him, too."
+    },
+    {
+      "start": 196.23,
+      "end": 202.29,
+      "text": "Adria and Bill have each been going through the same process, and they all leave on the third night."
+    },
+    {
+      "start": 202.29,
+      "end": 208.88,
+      "text": "Using this sort of inductive reasoning, we can see that the pattern will repeat no matter how many prisoners you add."
+    },
+    {
+      "start": 208.88,
+      "end": 214.54,
+      "text": "The key is the concept of common knowledge, coined by philosopher David Lewis."
+    },
+    {
+      "start": 214.54,
+      "end": 222.95,
+      "text": "The new information was not contained in your statement itself, but in telling it to everyone simultaneously."
+    },
+    {
+      "start": 222.95,
+      "end": 238.79,
+      "text": "Now, besides knowing at least one of them has green eyes, each prisoner also knows that everyone else is keeping track of all the green-eyed people they can see, and that each of them also knows this, and so on."
+    },
+    {
+      "start": 238.79,
+      "end": 252.57,
+      "text": "What any given prisoner doesn't know is whether they themselves are one of the green-eyed people the others are keeping track of until as many nights have passed as the number of prisoners on the island."
+    },
+    {
+      "start": 252.57,
+      "end": 266.25,
+      "text": "Of course, you could have spared the prisoners 98 days on the island by telling them at least 99 of you have green eyes, but when mad dictators are involved, you're best off with a good headstart."
+    }
+  ]
+}

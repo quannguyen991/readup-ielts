@@ -176,7 +176,7 @@ const PAGE_META: Record<string, { exam?: SearchExam; skill?: SearchSkill; keywor
   duel: { keywords: ['đấu', 'thách đấu', 'duel', 'pvp'] },
   shop: { keywords: ['đổi quà', 'sao', 'shop', 'stars'] },
   me: { keywords: ['hồ sơ', 'profile', 'cá nhân'] },
-  invite: { keywords: ['mời bạn', 'giới thiệu', 'referral'] },
+  gifts: { keywords: ['quà', 'tủ quà', 'tặng', 'tài liệu', 'pdf', 'mời bạn', 'giới thiệu', 'referral', 'gift'] },
   upgrade: { keywords: ['nâng cấp', 'gói', 'premium', 'pro', 'giá'] },
   settings: { keywords: ['cài đặt', 'settings', 'ngôn ngữ'] },
   observatory: { keywords: ['chất lượng đề', 'ai'] },

@@ -4,6 +4,7 @@ import { router } from 'expo-router';
 
 import { B9 } from '@/components/practice/SkillBank';
 import { HeroShell } from '@/components/layout/HeroShell';
+import { TitleArtImage, titleArtFor } from '@/components/neon/TitleArt';
 import { Icon } from '@/components/ui/Icon';
 import { useL } from '@/i18n/useL';
 import type { HubLink } from '@/navigation/sat-hub';
@@ -57,19 +58,26 @@ export function MoreLink({ link }: { link: HubLink }) {
 }
 
 /** Tiêu đề trang: dòng nhỏ chữ vàng giãn rộng, tên trang xanh đêm, một câu phụ. */
-/** Đầu trang SAT: cùng khuôn hero với trang chủ (viền gradient, hoạ tiết pastel, chữ mực tối). */
+/** Đầu trang SAT: cùng khuôn hero với trang chủ (viền gradient, nền neon, chữ trắng). */
 export function HubTitle({ eyebrow, title, line }: { eyebrow: string; title: string; line?: string }) {
   const { width } = useWindowDimensions();
+  const titleArt = titleArtFor(title);
   return (
     <HeroShell radius={26} style={{ padding: width >= 900 ? 26 : 20 }}>
-      <Text className="font-strong" style={{ fontSize: 12, letterSpacing: 2.2, color: 'rgba(27,17,64,0.75)' }}>
+      <Text className="font-strong" style={{ fontSize: 12, letterSpacing: 2.2, color: 'rgba(255,255,255,0.8)' }}>
         {eyebrow}
       </Text>
-      <Text className="font-heavy" style={{ marginTop: 4, fontSize: width >= 900 ? 34 : 26, lineHeight: width >= 900 ? 40 : 32, color: '#1B1140' }}>
-        {title}
-      </Text>
+      {titleArt ? (
+        <View style={{ marginTop: 6 }}>
+          <TitleArtImage art={titleArt} height={width >= 900 ? 84 : 66} label={title} />
+        </View>
+      ) : (
+        <Text className="font-heavy" style={{ marginTop: 4, fontSize: width >= 900 ? 34 : 26, lineHeight: width >= 900 ? 40 : 32, color: '#FFFFFF' }}>
+          {title}
+        </Text>
+      )}
       {line ? (
-        <Text className="font-sans" style={{ marginTop: 6, fontSize: 15, lineHeight: 22, color: 'rgba(27,17,64,0.85)' }}>
+        <Text className="font-sans" style={{ marginTop: 6, fontSize: 15, lineHeight: 22, color: 'rgba(255,255,255,0.9)' }}>
           {line}
         </Text>
       ) : null}

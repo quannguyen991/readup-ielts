@@ -266,13 +266,13 @@ export default function QuizScreen() {
         <Button className="mb-3 self-start" label={L('Quay lại', 'Back')} variant="ghost" size="sm" iconLeft="chevron-left" onPress={() => router.back()} />
 
         <HeroShell radius={26} style={{ padding: 22 }}>
-          <Text className="font-strong text-label" style={{ color: 'rgba(27,17,64,0.75)', letterSpacing: 1.4 }}>
+          <Text className="font-strong text-label" style={{ color: 'rgba(255,255,255,0.8)', letterSpacing: 1.4 }}>
             {L('TRẮC NGHIỆM ABCD', 'ABCD QUIZ')}
           </Text>
-          <Text className="mt-1 font-heavy text-pageTitle" style={{ color: '#1B1140' }}>
+          <Text className="mt-1 font-heavy text-pageTitle" style={{ color: '#FFFFFF' }}>
             {L('Chọn đề của bạn', 'Set up your quiz')}
           </Text>
-          <Text className="font-sans text-body" style={{ color: 'rgba(27,17,64,0.85)' }}>
+          <Text className="font-sans text-body" style={{ color: 'rgba(255,255,255,0.9)' }}>
             {L(`Bộ này làm được ${available} câu.`, `This set can make ${available} questions.`)}
           </Text>
         </HeroShell>
