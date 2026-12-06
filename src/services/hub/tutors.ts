@@ -211,6 +211,78 @@ const TUTOR_LEARNING: Record<string, { level: string; focus: string[]; tasks: st
       'Trả lời câu hỏi tiếp theo của gia sư để viết thêm.',
     ],
   },
+  'daily-english': {
+    level: 'A1–B1',
+    focus: ['Hỏi đường và hiểu chỉ dẫn', 'Gọi món và thanh toán', 'Nhờ giúp đỡ lịch sự'],
+    tasks: [
+      'Gọi một ly cà phê ít đường với phục vụ quán.',
+      'Hỏi đường đến nhà ga gần nhất và nhắc lại chỉ dẫn.',
+      'Nhờ một người lạ giúp bạn xách hành lý một cách lịch sự.',
+    ],
+  },
+  'ielts-part1': {
+    level: 'B1–C1',
+    focus: ['Mở rộng câu trả lời 2–3 câu', 'Đưa lý do và ví dụ', 'Từ vựng chủ đề quen thuộc'],
+    tasks: [
+      'Trả lời câu hỏi về quê hương của bạn bằng 3 câu có lý do.',
+      'Nói về sở thích và thêm một ví dụ cụ thể.',
+      'Trả lời câu hỏi về công việc hoặc việc học mà không dừng lâu.',
+    ],
+  },
+  'ielts-part2': {
+    level: 'B2–C1',
+    focus: ['Lập dàn ý trong 1 phút', 'Nói liền mạch 1–2 phút', 'Cấu trúc và từ nối'],
+    tasks: [
+      'Lập dàn ý 1 phút cho một cue card về người bạn ngưỡng mộ.',
+      'Nói liền 2 phút về một chuyến đi đáng nhớ.',
+      'Nghe góp ý rồi nói lại phần mở đầu và kết thúc.',
+    ],
+  },
+  'ielts-part3': {
+    level: 'B2–C1',
+    focus: ['Nêu và bảo vệ quan điểm', 'So sánh và dự đoán', 'Phản biện lịch sự'],
+    tasks: [
+      'Nêu quan điểm về giáo dục ngày nay và đưa một lý do.',
+      'So sánh hai thế hệ về cách dùng công nghệ.',
+      'Dự đoán một thay đổi của xã hội trong 20 năm tới.',
+    ],
+  },
+  'band-upgrade': {
+    level: 'B2–C1',
+    focus: ['Nâng cấp từ vựng', 'Đa dạng cấu trúc câu', 'Nói lại bản nâng cấp'],
+    tasks: [
+      'Nói một câu trả lời, rồi xem bản band cao hơn được viết lại.',
+      'Chỉ ra ba từ hoặc cấu trúc đã được nâng cấp.',
+      'Nói lại câu trả lời bằng bản mới của bạn.',
+    ],
+  },
+  fluency: {
+    level: 'B1–C1',
+    focus: ['Trả lời nhanh trong thời gian giới hạn', 'Bỏ thói quen ậm ừ', 'Cụm nối ý giữ mạch nói'],
+    tasks: [
+      'Trả lời một câu hỏi trong 20 giây mà không dùng um hoặc uh.',
+      'Dùng hai cụm nối ý như what I mean is hoặc to be honest.',
+      'Kể lại một việc hôm qua liền mạch trong 1 phút.',
+    ],
+  },
+  idioms: {
+    level: 'B2–C1',
+    focus: ['Thành ngữ thông dụng', 'Collocation tự nhiên', 'Dùng lại trong hội thoại'],
+    tasks: [
+      'Học ba cụm mới và đặt một câu của riêng bạn cho mỗi cụm.',
+      'Dùng một thành ngữ trong câu trả lời về công việc.',
+      'Thay một cách nói chung chung bằng collocation tự nhiên hơn.',
+    ],
+  },
+  'small-talk': {
+    level: 'A2–B2',
+    focus: ['Mở đầu cuộc trò chuyện', 'Hỏi tiếp tự nhiên', 'Kết thúc lịch sự'],
+    tasks: [
+      'Mở đầu cuộc trò chuyện với một người mới gặp tại buổi tiệc.',
+      'Hỏi thêm hai câu hỏi tiếp nối về chủ đề họ vừa nói.',
+      'Kết thúc cuộc trò chuyện một cách lịch sự.',
+    ],
+  },
 };
 
 /** Gia sư hiện trên lưới chính của trang Luyện nói (theo thứ tự này). */

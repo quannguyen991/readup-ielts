@@ -207,6 +207,70 @@ const EN_LEARNING: Record<string, { focus: string[]; tasks: string[] }> = {
       'Answer the tutor’s follow-up question to keep writing.',
     ],
   },
+  'daily-english': {
+    focus: ['Asking for directions', 'Ordering and paying', 'Asking for help politely'],
+    tasks: [
+      'Order a coffee with less sugar from the café waiter.',
+      'Ask the way to the nearest station and repeat the directions.',
+      'Politely ask a stranger to help you with your luggage.',
+    ],
+  },
+  'ielts-part1': {
+    focus: ['Extending answers to 2–3 sentences', 'Giving reasons and examples', 'Everyday topic vocabulary'],
+    tasks: [
+      'Answer a question about your hometown in 3 sentences with a reason.',
+      'Talk about a hobby and add one specific example.',
+      'Answer a question about work or study without long pauses.',
+    ],
+  },
+  'ielts-part2': {
+    focus: ['Planning in 1 minute', 'Speaking for 1–2 minutes', 'Structure and linking words'],
+    tasks: [
+      'Plan a cue card about a person you admire in 1 minute.',
+      'Speak for 2 minutes about a memorable trip.',
+      'Get feedback, then redo your opening and closing.',
+    ],
+  },
+  'ielts-part3': {
+    focus: ['Stating and defending an opinion', 'Comparing and predicting', 'Polite disagreement'],
+    tasks: [
+      'Give your view on education today with one reason.',
+      "Compare two generations' use of technology.",
+      'Predict one change in society over the next 20 years.',
+    ],
+  },
+  'band-upgrade': {
+    focus: ['Upgrading vocabulary', 'Varying sentence structure', 'Re-speaking the upgraded answer'],
+    tasks: [
+      'Say an answer, then see a higher-band version of it.',
+      'Point out three words or structures that were upgraded.',
+      'Say the answer again using your new version.',
+    ],
+  },
+  fluency: {
+    focus: ['Answering fast under time limits', 'Dropping filler sounds', 'Linking phrases to keep going'],
+    tasks: [
+      'Answer one question in 20 seconds without saying um or uh.',
+      'Use two linking phrases such as what I mean is or to be honest.',
+      'Retell something from yesterday without stopping for 1 minute.',
+    ],
+  },
+  idioms: {
+    focus: ['Common idioms', 'Natural collocations', 'Reusing them in conversation'],
+    tasks: [
+      'Learn three new phrases and make your own sentence for each.',
+      'Use one idiom in an answer about work.',
+      'Replace a vague phrase with a more natural collocation.',
+    ],
+  },
+  'small-talk': {
+    focus: ['Starting a conversation', 'Natural follow-up questions', 'Ending politely'],
+    tasks: [
+      'Start a conversation with someone you just met at a party.',
+      'Ask two follow-up questions about what they just said.',
+      'End the conversation politely.',
+    ],
+  },
 };
 
 /** Tên, mô tả và dữ liệu học đúng ngôn ngữ đang bật. */
