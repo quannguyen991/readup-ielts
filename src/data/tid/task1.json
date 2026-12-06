@@ -9776,7 +9776,7 @@
             "Average intake of calories",
             "Ideal calorie intake"
           ],
-          "assetUrl": null,
+          "assetUrl": "https://media.theieltsdictionary.com/images/migrated/ielts-writing/bar-chart/bar-chart-047.webp",
           "originalImageControlAvailable": true,
           "dataTables": [],
           "dataNote": "The source page provides a chart image but no table control; numeric chart values are not transcribed from the image."
@@ -16070,7 +16070,7 @@
           "series": [
             "Hours per week"
           ],
-          "assetUrl": null,
+          "assetUrl": "https://media.theieltsdictionary.com/images/migrated/ielts-writing/line-graph/line-graph-005.webp",
           "originalImageControlAvailable": true,
           "dataTables": [],
           "dataNote": "The chart identifies housework as washing clothes, preparing meals and cleaning. The estimate-table control for this second chart did not return a table during capture; no values have been inferred from the image. The essay explicitly states 50 hours (1920), 20 (1960), 15 (1980), 15 (2000), and 10 (2019). Original image URL pending backfill.",

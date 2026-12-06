@@ -164,6 +164,12 @@ export default function BookshelfScreen() {
             `Finish tasks and lessons to open each book. You have ${shown.quests} tasks and ${shown.lessons} lessons.`,
           )}
         </Text>
+        <Text style={{ color: BODY_G, fontFamily: SANS_5, fontSize: 14, lineHeight: 20 }}>
+          {L(
+            'Nhiệm vụ: nhiệm vụ trong ngày ở trang Hôm nay, bấm Nhận thưởng sau khi xong. Bài học: bài học hoàn thành trong Ngữ pháp, SAT Math và SAT Reading & Writing. Bấm vào bìa sách đang khoá để xem còn thiếu bao nhiêu.',
+            'Tasks: the daily tasks on the Today page, tap Claim after finishing one. Lessons: lessons you complete in Grammar, SAT Math and SAT Reading & Writing. Tap a locked cover to see what is missing.',
+          )}
+        </Text>
         {nextBook && nextGap ? (
           <Text style={{ color: BODY_G, fontFamily: SANS_5, fontSize: 14, lineHeight: 20 }}>
             {L(
