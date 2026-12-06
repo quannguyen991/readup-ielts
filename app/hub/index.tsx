@@ -91,14 +91,14 @@ export default function HubToday() {
         <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}>
           <View style={{ flex: 1, gap: 2 }}>
             <Text style={{ color: '#6A4BD9', fontSize: 13, fontWeight: '400', letterSpacing: 1.6, alignSelf: 'flex-start', backgroundColor: 'rgba(255,255,255,0.85)', borderRadius: 999, paddingHorizontal: 10, paddingVertical: 3, marginBottom: 4, overflow: 'hidden' }}>IELTS · SPEAKING</Text>
-            <Text style={{ color: INK, fontSize: wide ? 42 : 29, fontWeight: '900', lineHeight: wide ? 48 : 35, letterSpacing: -0.4 }}>
+            <Text style={{ color: '#FFFFFF', fontSize: wide ? 42 : 29, fontWeight: '900', lineHeight: wide ? 48 : 35, letterSpacing: -0.4 }}>
               Luyện nói tự tin,
             </Text>
-            <Text style={{ color: '#E0862B', fontSize: wide ? 42 : 29, fontWeight: '900', lineHeight: wide ? 48 : 35, letterSpacing: -0.4 }}>
+            <Text style={{ color: '#FFE97A', fontSize: wide ? 42 : 29, fontWeight: '900', lineHeight: wide ? 48 : 35, letterSpacing: -0.4 }}>
               mỗi ngày một chút
             </Text>
             {wide ? (
-              <Text style={{ color: INK_SOFT, fontSize: 15, fontWeight: '600', marginTop: 6 }}>Thực hành với AI, nhận phản hồi chi tiết và cải thiện từng ngày.</Text>
+              <Text style={{ color: 'rgba(255,255,255,0.9)', fontSize: 15, fontWeight: '600', marginTop: 6 }}>Thực hành với AI, nhận phản hồi chi tiết và cải thiện từng ngày.</Text>
             ) : null}
           </View>
         </View>

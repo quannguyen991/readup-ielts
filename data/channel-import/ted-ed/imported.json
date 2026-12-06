@@ -1,0 +1,1550 @@
+[
+  {
+    "id": "7Vd1dTBVbFg",
+    "title": "Can you solve the passcode riddle? - Ganesh Pai",
+    "channel": "TED-Ed",
+    "level": "B1",
+    "topic": "Kiến thức phổ thông",
+    "durationSeconds": 248,
+    "sentences": [
+      {
+        "start": 10.22,
+        "end": 15.34,
+        "text": "In this dystopian world, your resistance group is humanity's last hope."
+      },
+      {
+        "start": 15.35,
+        "end": 23.53,
+        "text": "Unfortunately, you've all been captured by the tyrannical rulers and brought to the ancient colosseum for their deadly entertainment."
+      },
+      {
+        "start": 23.53,
+        "end": 28.96,
+        "text": "Before you're thrown into the dungeon, you see many numbered hallways leading outside."
+      },
+      {
+        "start": 28.96,
+        "end": 34.51,
+        "text": "But each exit is blocked by an electric barrier with a combination keypad."
+      },
+      {
+        "start": 34.51,
+        "end": 44.85,
+        "text": "You learn that one of you will be allowed to try to escape by passing a challenge while everyone else will be fed to the mutant salamanders the next morning."
+      },
+      {
+        "start": 44.85,
+        "end": 48.63,
+        "text": "With her perfect logical reasoning, Zara is the obvious choice."
+      },
+      {
+        "start": 48.63,
+        "end": 54.47,
+        "text": "You hand her a concealed audio transmitter so that the rest of you can listen along."
+      },
+      {
+        "start": 54.47,
+        "end": 60.69,
+        "text": "As Zara is led away, you hear her footsteps echo through one of the hallways, then stop."
+      },
+      {
+        "start": 60.69,
+        "end": 75.25,
+        "text": "A voice announces that she must enter a code consisting of three positive whole numbers in ascending order, so the second number is greater than or equal to the first, and the third is greater than or equal to the second."
+      },
+      {
+        "start": 75.25,
+        "end": 83.75,
+        "text": "She may ask for up to three clues, but if she makes a wrong guess, or says anything else, she'll be thrown back into the dungeon."
+      },
+      {
+        "start": 83.75,
+        "end": 90.85,
+        "text": "For the first clue, the voice says the product of the three numbers is 36."
+      },
+      {
+        "start": 90.85,
+        "end": 99.88,
+        "text": "When Zara asks for the second clue, it tells her the sum of the numbers is the same as the number of the hallway she entered."
+      },
+      {
+        "start": 99.88,
+        "end": 101.68,
+        "text": "There's a long silence."
+      },
+      {
+        "start": 101.68,
+        "end": 110.0,
+        "text": "You're sure Zara remembers the hallway number, but there's no way for you to know it, and she can't say it outloud."
+      },
+      {
+        "start": 110.0,
+        "end": 124.12,
+        "text": "If Zara could enter the passcode at this point, she would, but instead, she asks for the third clue, and the voice announces that the largest number appears only once in the combination."
+      },
+      {
+        "start": 124.12,
+        "end": 131.77,
+        "text": "Moments later, the buzz of the electric barrier stops for a few seconds, and you realize that Zara has escaped."
+      },
+      {
+        "start": 131.77,
+        "end": 137.51,
+        "text": "Unfortunately, her transmitter is no longer in range, so that's all the information you get."
+      },
+      {
+        "start": 137.51,
+        "end": 139.85,
+        "text": "Can you find the solution?"
+      },
+      {
+        "start": 139.85,
+        "end": 147.28,
+        "text": "Pause on the next screen to work out the solution."
+      },
+      {
+        "start": 147.28,
+        "end": 157.14,
+        "text": "3 2 1 You're worried about the fact that you don't know Zara's hallway number, but you decide to start from the beginning anyways."
+      },
+      {
+        "start": 157.14,
+        "end": 163.91,
+        "text": "From the first clue, you work out all of the eight possible combinations that come out to a product of 36."
+      },
+      {
+        "start": 163.91,
+        "end": 165.97,
+        "text": "One of these must be right, but which one?"
+      },
+      {
+        "start": 165.97,
+        "end": 168.37,
+        "text": "Now comes the hard part."
+      },
+      {
+        "start": 168.37,
+        "end": 175.78,
+        "text": "Even though you don't know which number you're looking for, you decide to work out the sum of each combination's three numbers."
+      },
+      {
+        "start": 175.78,
+        "end": 177.56,
+        "text": "That's when it hits you."
+      },
+      {
+        "start": 177.56,
+        "end": 189.69,
+        "text": "All but two of the sums are unique, and if the hallway number had matched any of these, Zara would have known the correct combination right then and there without asking for the third clue."
+      },
+      {
+        "start": 189.69,
+        "end": 198.48,
+        "text": "Since she did ask for the clue, the hallway number must have matched the only sum that appears more than once in the list: thirteen."
+      },
+      {
+        "start": 198.48,
+        "end": 205.43,
+        "text": "But which of the two combinations that add up to thirteen is correct: 1,6,6, or 2,2,9?"
+      },
+      {
+        "start": 205.43,
+        "end": 207.59,
+        "text": "That's where the third clue comes in."
+      },
+      {
+        "start": 207.59,
+        "end": 213.15,
+        "text": "Since it tells us that the largest number must be unique, 2,2,9 must be the code."
+      },
+      {
+        "start": 213.15,
+        "end": 219.79,
+        "text": "When night falls, you and the others escape through hallway thirteen and rejoin Zara outside."
+      },
+      {
+        "start": 219.78,
+        "end": 222.29,
+        "text": "You've freed yourselves through math and logic."
+      },
+      {
+        "start": 222.29,
+        "end": 224.7,
+        "text": "Now it's time to free the rest of the world."
+      }
+    ],
+    "vi": [
+      "Trong thế giới đen tối này, nhóm kháng chiến của bạn là hy vọng cuối cùng của nhân loại.",
+      "Thật không may, tất cả các bạn đã bị những kẻ thống trị bạo tàn bắt giữ và đưa đến đấu trường cổ xưa để làm trò tiêu khiển chết người cho chúng.",
+      "Trước khi bị ném vào ngục tối, bạn nhìn thấy nhiều dãy hành lang được đánh số dẫn ra bên ngoài.",
+      "Nhưng mỗi lối thoát đều bị chặn bởi một hàng rào điện có bàn phím nhập mật mã.",
+      "Bạn biết được rằng một người trong số các bạn sẽ được phép thử trốn thoát bằng cách vượt qua một thử thách, trong khi những người còn lại sẽ bị đem làm thức ăn cho lũ kỳ nhông đột biến vào sáng hôm sau.",
+      "Với khả năng tư duy logic hoàn hảo, Zara là lựa chọn hiển nhiên.",
+      "Bạn đưa cho cô ấy một máy phát âm thanh giấu kín để những người còn lại có thể lắng nghe theo.",
+      "Khi Zara bị dẫn đi, bạn nghe thấy tiếng bước chân của cô ấy vang vọng qua một trong các hành lang, rồi dừng lại.",
+      "Một giọng nói thông báo rằng cô ấy phải nhập một mật mã gồm ba số nguyên dương theo thứ tự tăng dần, nghĩa là số thứ hai lớn hơn hoặc bằng số thứ nhất, và số thứ ba lớn hơn hoặc bằng số thứ hai.",
+      "Cô ấy có thể yêu cầu tối đa ba manh mối, nhưng nếu đoán sai hoặc nói bất kỳ điều gì khác, cô ấy sẽ bị ném trở lại ngục tối.",
+      "Với manh mối đầu tiên, giọng nói cho biết tích của ba số là 36.",
+      "Khi Zara xin manh mối thứ hai, giọng nói bảo rằng tổng của ba số bằng đúng số hiệu hành lang mà cô ấy vừa bước vào.",
+      "Một sự im lặng kéo dài diễn ra.",
+      "Bạn chắc chắn Zara nhớ số hành lang, nhưng bạn không có cách nào biết được con số đó, và cô ấy không thể nói to ra ngoài.",
+      "Nếu lúc này Zara có thể nhập mật mã, cô ấy đã làm rồi, nhưng thay vào đó, cô ấy xin manh mối thứ ba, và giọng nói thông báo rằng số lớn nhất chỉ xuất hiện một lần duy nhất trong tổ hợp.",
+      "Vài giây sau, tiếng vo ve của hàng rào điện dừng lại trong chốc lát, và bạn nhận ra Zara đã trốn thoát thành công.",
+      "Thật không may, máy phát của cô ấy đã vượt khỏi tầm phủ sóng, nên đó là toàn bộ thông tin mà các bạn có được.",
+      "Bạn có thể tìm ra lời giải không?",
+      "Hãy tạm dừng ở màn hình tiếp theo để tự mình suy nghĩ lời giải.",
+      "3... 2... 1... Bạn lo lắng về việc mình không biết số hành lang của Zara, nhưng bạn vẫn quyết định bắt đầu lại từ đầu.",
+      "Từ manh mối đầu tiên, bạn tính ra tất cả tám tổ hợp có thể có với tích bằng 36.",
+      "Một trong số này chắc chắn đúng, nhưng là tổ hợp nào?",
+      "Bây giờ đến phần khó khăn nhất.",
+      "Mặc dù không biết mình đang tìm con số nào, bạn vẫn quyết định tính tổng ba số của từng tổ hợp.",
+      "Đó chính là lúc bạn vỡ lẽ ra điều mấu chốt.",
+      "Hầu hết các tổng đều là duy nhất ngoại trừ hai tổng, và nếu số hành lang trùng với bất kỳ tổng nào trong số đó, Zara đã biết ngay tổ hợp chính xác tại chỗ mà không cần hỏi manh mối thứ ba.",
+      "Vì cô ấy đã hỏi xin manh mối, nên số hành lang ắt hẳn phải trùng với tổng duy nhất xuất hiện nhiều hơn một lần trong danh sách: số 13.",
+      "Nhưng tổ hợp nào trong hai tổ hợp có tổng bằng 13 là đúng: 1, 6, 6 hay 2, 2, 9?",
+      "Đó chính là lúc manh mối thứ ba phát huy tác dụng.",
+      "Vì nó cho biết số lớn nhất phải là số duy nhất, nên 2, 2, 9 chắc chắn là mật mã.",
+      "Khi màn đêm buông xuống, bạn và những người khác cùng trốn thoát qua hành lang số 13 và hội ngộ cùng Zara ở bên ngoài.",
+      "Các bạn đã tự giải cứu mình bằng toán học và tư duy logic.",
+      "Giờ là lúc giải phóng phần còn lại của thế giới."
+    ]
+  },
+  {
+    "id": "98TQv5IAtY8",
+    "title": "Can you solve the famously difficult green-eyed logic puzzle? - Alex Gendler",
+    "channel": "TED-Ed",
+    "level": "B1",
+    "topic": "Kiến thức phổ thông",
+    "durationSeconds": 282,
+    "sentences": [
+      {
+        "start": 6.63,
+        "end": 14.15,
+        "text": "Imagine an island where 100 people, all perfect logicians, are imprisoned by a mad dictator."
+      },
+      {
+        "start": 14.15,
+        "end": 18.29,
+        "text": "There's no escape, except for one strange rule."
+      },
+      {
+        "start": 18.29,
+        "end": 23.05,
+        "text": "Any prisoner can approach the guards at night and ask to leave."
+      },
+      {
+        "start": 23.05,
+        "end": 26.39,
+        "text": "If they have green eyes, they'll be released."
+      },
+      {
+        "start": 26.39,
+        "end": 30.34,
+        "text": "If not, they'll be tossed into the volcano."
+      },
+      {
+        "start": 30.34,
+        "end": 41.49,
+        "text": "As it happens, all 100 prisoners have green eyes, but they've lived there since birth, and the dictator has ensured they can't learn their own eye color."
+      },
+      {
+        "start": 41.49,
+        "end": 50.78,
+        "text": "There are no reflective surfaces, all water is in opaque containers, and most importantly, they're not allowed to communicate among themselves."
+      },
+      {
+        "start": 50.78,
+        "end": 54.75,
+        "text": "Though they do see each other during each morning's head count."
+      },
+      {
+        "start": 54.75,
+        "end": 62.61,
+        "text": "Nevertheless, they all know no one would ever risk trying to leave without absolute certainty of success."
+      },
+      {
+        "start": 62.61,
+        "end": 77.86,
+        "text": "After much pressure from human rights groups, the dictator reluctantly agrees to let you visit the island and speak to the prisoners under the following conditions: you may only make one statement, and you cannot tell them any new information."
+      },
+      {
+        "start": 77.86,
+        "end": 84.25,
+        "text": "What can you say to help free the prisoners without incurring the dictator's wrath?"
+      },
+      {
+        "start": 84.25,
+        "end": 91.38,
+        "text": "After thinking long and hard, you tell the crowd, \"At least one of you has green eyes.\""
+      },
+      {
+        "start": 91.38,
+        "end": 97.65,
+        "text": "The dictator is suspicious but reassures himself that your statement couldn't have changed anything."
+      },
+      {
+        "start": 97.65,
+        "end": 102.4,
+        "text": "You leave, and life on the island seems to go on as before."
+      },
+      {
+        "start": 102.4,
+        "end": 110.88,
+        "text": "But on the hundredth morning after your visit, all the prisoners are gone, each having asked to leave the previous night."
+      },
+      {
+        "start": 110.88,
+        "end": 113.93,
+        "text": "So how did you outsmart the dictator?"
+      },
+      {
+        "start": 113.93,
+        "end": 119.11,
+        "text": "It might help to realize that the amount of prisoners is arbitrary."
+      },
+      {
+        "start": 119.11,
+        "end": 124.18,
+        "text": "Let's simplify things by imagining just two, Adria and Bill."
+      },
+      {
+        "start": 124.18,
+        "end": 129.74,
+        "text": "Each sees one person with green eyes, and for all they know, that could be the only one."
+      },
+      {
+        "start": 129.74,
+        "end": 132.31,
+        "text": "For the first night, each stays put."
+      },
+      {
+        "start": 132.31,
+        "end": 137.64,
+        "text": "But when they see each other still there in the morning, they gain new information."
+      },
+      {
+        "start": 137.64,
+        "end": 148.21,
+        "text": "Adria realizes that if Bill had seen a non-green-eyed person next to him, he would have left the first night after concluding the statement could only refer to himself."
+      },
+      {
+        "start": 148.21,
+        "end": 152.32,
+        "text": "Bill simultaneously realizes the same thing about Adria."
+      },
+      {
+        "start": 152.32,
+        "end": 159.12,
+        "text": "The fact that the other person waited tells each prisoner his or her own eyes must be green."
+      },
+      {
+        "start": 159.12,
+        "end": 162.28,
+        "text": "And on the second morning, they're both gone."
+      },
+      {
+        "start": 162.28,
+        "end": 164.53,
+        "text": "Now imagine a third prisoner."
+      },
+      {
+        "start": 164.53,
+        "end": 175.51,
+        "text": "Adria, Bill and Carl each see two green-eyed people, but aren't sure if each of the others is also seeing two green-eyed people, or just one."
+      },
+      {
+        "start": 175.51,
+        "end": 181.07,
+        "text": "They wait out the first night as before, but the next morning, they still can't be sure."
+      },
+      {
+        "start": 181.07,
+        "end": 189.7,
+        "text": "Carl thinks, \"If I have non-green eyes, Adria and Bill were just watching each other, and will now both leave on the second night.\""
+      },
+      {
+        "start": 189.7,
+        "end": 196.23,
+        "text": "But when he sees both of them the third morning, he realizes they must have been watching him, too."
+      },
+      {
+        "start": 196.23,
+        "end": 202.29,
+        "text": "Adria and Bill have each been going through the same process, and they all leave on the third night."
+      },
+      {
+        "start": 202.29,
+        "end": 208.88,
+        "text": "Using this sort of inductive reasoning, we can see that the pattern will repeat no matter how many prisoners you add."
+      },
+      {
+        "start": 208.88,
+        "end": 214.54,
+        "text": "The key is the concept of common knowledge, coined by philosopher David Lewis."
+      },
+      {
+        "start": 214.54,
+        "end": 222.95,
+        "text": "The new information was not contained in your statement itself, but in telling it to everyone simultaneously."
+      },
+      {
+        "start": 222.95,
+        "end": 238.79,
+        "text": "Now, besides knowing at least one of them has green eyes, each prisoner also knows that everyone else is keeping track of all the green-eyed people they can see, and that each of them also knows this, and so on."
+      },
+      {
+        "start": 238.79,
+        "end": 252.57,
+        "text": "What any given prisoner doesn't know is whether they themselves are one of the green-eyed people the others are keeping track of until as many nights have passed as the number of prisoners on the island."
+      },
+      {
+        "start": 252.57,
+        "end": 266.25,
+        "text": "Of course, you could have spared the prisoners 98 days on the island by telling them at least 99 of you have green eyes, but when mad dictators are involved, you're best off with a good headstart."
+      }
+    ],
+    "vi": [
+      "Hãy tưởng tượng một hòn đảo nơi 100 người, đều là những nhà logic học hoàn hảo, bị giam cầm bởi một kẻ độc tài điên rồ.",
+      "Không có lối thoát nào, ngoại trừ một quy tắc kỳ lạ.",
+      "Bất kỳ tù nhân nào cũng có thể đến gặp lính gác vào ban đêm và xin được rời đi.",
+      "Nếu họ có đôi mắt màu xanh lá cây, họ sẽ được trả tự do.",
+      "Nếu không, họ sẽ bị ném vào miệng núi lửa.",
+      "Trên thực tế, tất cả 100 tù nhân đều có mắt xanh lá cây, nhưng họ đã sống ở đó từ khi mới sinh ra, và tên độc tài đã bảo đảm rằng họ không thể biết được màu mắt của chính mình.",
+      "Ở đó không có bất kỳ bề mặt phản chiếu nào, mọi nguồn nước đều đựng trong các vật chứa mờ đục, và quan trọng nhất là họ không được phép giao tiếp với nhau.",
+      "Dù vậy, họ vẫn nhìn thấy nhau trong các buổi điểm danh mỗi sáng.",
+      "Dẫu vậy, tất cả họ đều biết rằng sẽ chẳng ai mạo hiểm xin rời đi nếu không nắm chắc thành công 100%.",
+      "Sau nhiều áp lực từ các tổ chức nhân quyền, tên độc tài miễn cưỡng đồng ý cho bạn đến thăm hòn đảo và nói chuyện với các tù nhân với các điều kiện: bạn chỉ được đưa ra một câu nói duy nhất, và không được tiết lộ bất kỳ thông tin mới nào cho họ.",
+      "Bạn có thể nói gì để giúp giải thoát các tù nhân mà không chuốc lấy cơn thịnh nộ của tên độc tài?",
+      "Sau khi suy nghĩ kỹ càng, bạn nói với đám đông: \"Ít nhất một người trong số các bạn có mắt màu xanh lá cây.\"",
+      "Tên độc tài tuy nghi ngờ nhưng tự trấn an rằng lời tuyên bố của bạn chẳng thể thay đổi được điều gì.",
+      "Bạn rời đi, và cuộc sống trên hòn đảo dường như vẫn tiếp diễn như trước.",
+      "Nhưng vào buổi sáng thứ một trăm sau chuyến thăm của bạn, tất cả các tù nhân đều đã biến mất, mỗi người trong số họ đều đã xin rời đi vào đêm hôm trước.",
+      "Vậy làm thế nào bạn đã đánh lừa được tên độc tài?",
+      "Sẽ rất hữu ích nếu nhận ra rằng số lượng tù nhân chỉ là một con số tùy ý.",
+      "Chúng ta hãy đơn giản hóa vấn đề bằng cách tưởng tượng chỉ có hai người, Adria và Bill.",
+      "Mỗi người nhìn thấy một người có mắt xanh lá cây, và theo những gì họ biết, đó có thể là người duy nhất.",
+      "Trong đêm đầu tiên, cả hai đều ở yên tại chỗ.",
+      "Nhưng khi nhìn thấy đối phương vẫn còn ở đó vào sáng hôm sau, họ thu được thông tin mới.",
+      "Adria nhận ra rằng nếu Bill nhìn thấy một người không có mắt xanh lá cây bên cạnh mình, anh ấy đã rời đi ngay trong đêm đầu tiên sau khi kết luận rằng lời nói kia chỉ có thể ám chỉ bản thân anh.",
+      "Đồng thời, Bill cũng nhận ra điều tương tự về Adria.",
+      "Việc người kia đã chờ đợi cho mỗi tù nhân biết rằng mắt của chính họ ắt hẳn phải có màu xanh lá cây.",
+      "Và vào sáng ngày thứ hai, cả hai người đều đã rời đi.",
+      "Bây giờ hãy tưởng tượng có thêm tù nhân thứ ba.",
+      "Adria, Bill và Carl mỗi người nhìn thấy hai người có mắt xanh lá cây, nhưng không chắc liệu những người khác cũng đang nhìn thấy hai người mắt xanh lá cây hay chỉ một người.",
+      "Họ chờ qua đêm đầu tiên như trước, nhưng vào sáng hôm sau, họ vẫn chưa thể chắc chắn.",
+      "Carl nghĩ: \"Nếu mắt mình không phải màu xanh lá cây, Adria và Bill lúc này chỉ đang quan sát nhau, và giờ cả hai sẽ cùng rời đi vào đêm thứ hai.\"",
+      "Nhưng khi nhìn thấy cả hai người vào sáng ngày thứ ba, anh nhận ra họ ắt hẳn cũng đã đang quan sát mình.",
+      "Adria và Bill cũng đều trải qua quá trình suy luận tương tự, và tất cả bọn họ đều rời đi vào đêm thứ ba.",
+      "Bằng cách sử dụng phương pháp quy nạp này, chúng ta có thể thấy mô hình sẽ lặp lại cho dù bạn thêm vào bao nhiêu tù nhân đi chăng nữa.",
+      "Chìa khóa ở đây là khái niệm \"tri thức chung\", do triết gia David Lewis đặt ra.",
+      "Thông tin mới không nằm ở bản thân câu nói của bạn, mà nằm ở việc tuyên bố điều đó với tất cả mọi người cùng một lúc.",
+      "Giờ đây, bên cạnh việc biết có ít nhất một người mắt xanh lá cây, mỗi tù nhân còn biết rằng mọi người khác cũng đang theo dõi những người mắt xanh lá mà họ nhìn thấy, và ai trong số họ cũng biết điều đó, cứ tiếp diễn như vậy.",
+      "Điều mà bất kỳ tù nhân nào chưa biết là liệu bản thân họ có phải là một trong những người mắt xanh lá cây mà người khác đang theo dõi hay không, cho tới khi số đêm trôi qua bằng đúng số tù nhân trên đảo.",
+      "Dĩ nhiên, bạn đã có thể giúp các tù nhân tiết kiệm 98 ngày trên đảo bằng cách nói với họ rằng có ít nhất 99 người mắt xanh lá cây, nhưng khi đối phó với những kẻ độc tài điên rồ, tốt nhất là bạn nên rời đi thật sớm."
+    ]
+  },
+  {
+    "id": "9uZ-jeZS8d0",
+    "title": "Can you solve the jail break riddle? - Dan Finkel",
+    "channel": "TED-Ed",
+    "level": "B1",
+    "topic": "Kiến thức phổ thông",
+    "durationSeconds": 205,
+    "sentences": [
+      {
+        "start": 6.64,
+        "end": 11.58,
+        "text": "Your timing made you and your partner the most infamous bank robbers in the west."
+      },
+      {
+        "start": 11.58,
+        "end": 15.77,
+        "text": "Now, you’ll need to use that timing to help you break out of jail."
+      },
+      {
+        "start": 15.77,
+        "end": 20.51,
+        "text": "At the appointed time, you’ll be walking in the yard near the electric fence."
+      },
+      {
+        "start": 20.51,
+        "end": 27.53,
+        "text": "Your partner will flash you the signal, and exactly 45 seconds later, short out the fence circuit."
+      },
+      {
+        "start": 27.53,
+        "end": 34.35,
+        "text": "It’ll automatically restart after a second or two, but as long as you move fast, you’ll be home free."
+      },
+      {
+        "start": 34.35,
+        "end": 40.16,
+        "text": "And then you notice, to your horror, that your watch is broken, and there’s no time to fix it."
+      },
+      {
+        "start": 40.16,
+        "end": 47.76,
+        "text": "The signal is coming, and if you make even a small mistake in counting off 45 seconds, you’ll get fried."
+      },
+      {
+        "start": 47.76,
+        "end": 56.32,
+        "text": "Searching your pockets, you find something that might help: a lighter and two fuses you made earlier in the prison work program."
+      },
+      {
+        "start": 56.32,
+        "end": 64.25,
+        "text": "Each fuse is a length of flammable twine, built to be lit on either end and burn for precisely one minute."
+      },
+      {
+        "start": 64.25,
+        "end": 75.2,
+        "text": "The problem is that even though the fuses look uniform, they don’t burn evenly, so if you cut one in half, for example, one side might burn longer than the other."
+      },
+      {
+        "start": 75.2,
+        "end": 79.43,
+        "text": "Your partner is going to give the signal any minute, and you’ll have to make your move."
+      },
+      {
+        "start": 79.43,
+        "end": 84.61,
+        "text": "How can you use the fuses and lighter to time exactly 45 seconds?"
+      },
+      {
+        "start": 84.61,
+        "end": 89.5,
+        "text": "Pause the video to figure it out yourself."
+      },
+      {
+        "start": 89.5,
+        "end": 103.05,
+        "text": "Answer in 3 Answer in 2 Answer in 1 The length of the fuse may not tell you anything, but you do know the fuses take exactly 60 seconds to burn from end to end."
+      },
+      {
+        "start": 103.05,
+        "end": 112.19,
+        "text": "Here’s the key insight: If you start a fuse on one side and it burns for 30 seconds, there’ll still be 30 seconds of fuse left."
+      },
+      {
+        "start": 112.19,
+        "end": 118.09,
+        "text": "If you had started it from the other end, it would’ve reached the exact same spot in thirty seconds."
+      },
+      {
+        "start": 118.09,
+        "end": 125.16,
+        "text": "That means that if you lit it from both ends simultaneously, it would burn out in precisely 30 seconds."
+      },
+      {
+        "start": 125.16,
+        "end": 128.02,
+        "text": "But how will you time the last fifteen?"
+      },
+      {
+        "start": 128.02,
+        "end": 130.66,
+        "text": "That’ll have to come from the second fuse."
+      },
+      {
+        "start": 130.66,
+        "end": 139.77,
+        "text": "If it were a 30 second fuse, you’d be able to use that same trick again to double the burning speed and make it last exactly 15 seconds."
+      },
+      {
+        "start": 139.77,
+        "end": 147.2,
+        "text": "And, you realize, you can shorten the second fuse by lighting one end of it at the same time as you light the first."
+      },
+      {
+        "start": 147.2,
+        "end": 153.17,
+        "text": "At the moment the first burns out, you’ll be left with 30 seconds on the second fuse."
+      },
+      {
+        "start": 153.17,
+        "end": 158.77,
+        "text": "Just when you’ve got this all figured out, you see the signal from your partner, and spring into action."
+      },
+      {
+        "start": 158.77,
+        "end": 163.04,
+        "text": "You gather the four ends of the two fuses and light three of them."
+      },
+      {
+        "start": 163.04,
+        "end": 167.88,
+        "text": "The moment the first burns out, you light the other end of the second fuse."
+      },
+      {
+        "start": 167.88,
+        "end": 175.5,
+        "text": "When it flickers and dies, you know that exactly 45 seconds have passed, and the electric fence is dead."
+      },
+      {
+        "start": 175.26,
+        "end": 180.52,
+        "text": "By the time it hiccups back to life, you’re over the fence and home free."
+      }
+    ],
+    "vi": [
+      "Khả năng căn thời gian chuẩn xác từng biến bạn và cộng sự thành những tên cướp ngân hàng khét tiếng nhất miền tây.",
+      "Giờ đây, bạn sẽ cần phải sử dụng khả năng căn thời gian đó để vượt ngục.",
+      "Vào đúng thời điểm đã hẹn, bạn sẽ đi dạo trong sân gần hàng rào điện.",
+      "Cộng sự của bạn sẽ phát tín hiệu bằng ánh sáng, và đúng 45 giây sau, sẽ làm đoản mạch hàng rào.",
+      "Hàng rào sẽ tự động khởi động lại sau một hoặc hai giây, nhưng miễn là bạn hành động nhanh chóng, bạn sẽ trốn thoát an toàn.",
+      "Và rồi bạn kinh hoàng nhận ra đồng hồ của mình đã hỏng, và chẳng còn thời gian để sửa nó nữa.",
+      "Tín hiệu sắp đến, và nếu bạn chỉ cần đếm sai 45 giây dù chỉ một chút, bạn sẽ bị điện giật cháy thành tro.",
+      "Lục lọi các túi áo quần, bạn tìm thấy vài thứ có thể giúp ích: một chiếc bật lửa và hai đoạn dây cháy chậm bạn đã làm trước đó trong chương trình lao động của nhà tù.",
+      "Mỗi sợi dây là một đoạn bấc dễ cháy, được thiết kế để có thể châm lửa ở hai đầu và cháy trong đúng một phút.",
+      "Vấn đề là mặc dù các sợi dây trông rất đồng đều, chúng lại không cháy với tốc độ đều nhau, nên chẳng hạn nếu bạn cắt đôi một sợi, một nửa có thể cháy lâu hơn nửa kia.",
+      "Cộng sự của bạn sắp phát tín hiệu bất cứ lúc nào, và bạn sẽ phải hành động.",
+      "Làm thế nào bạn có thể dùng các sợi dây cháy chậm và chiếc bật lửa để căn đúng 45 giây?",
+      "Hãy tạm dừng video để tự mình tìm ra câu trả lời.",
+      "Đáp án sau 3... 2... 1... Chiều dài sợi dây có thể không cho bạn biết điều gì, nhưng bạn biết chắc chắn rằng sợi dây mất đúng 60 giây để cháy hết từ đầu này sang đầu kia.",
+      "Đây là điểm mấu chốt: nếu bạn châm lửa sợi dây từ một đầu và nó cháy trong 30 giây, thì phần dây còn lại sẽ cháy tiếp trong đúng 30 giây nữa.",
+      "Nếu bạn châm lửa từ đầu bên kia, ngọn lửa cũng sẽ tới đúng điểm đó trong vòng 30 giây.",
+      "Điều đó có nghĩa là nếu bạn châm lửa từ cả hai đầu cùng một lúc, sợi dây sẽ cháy hết trong đúng 30 giây.",
+      "Nhưng làm sao bạn có thể căn được 15 giây còn lại?",
+      "Khoảng thời gian đó sẽ phải đến từ sợi dây thứ hai.",
+      "Nếu đó là một sợi dây cháy trong 30 giây, bạn có thể áp dụng lại mẹo tương tự để nhân đôi tốc độ cháy và khiến nó cháy hết trong đúng 15 giây.",
+      "Và bạn nhận ra rằng, bạn có thể rút ngắn sợi dây thứ hai bằng cách châm một đầu của nó cùng lúc với khi bạn châm sợi dây đầu tiên.",
+      "Đúng khoảnh khắc sợi thứ nhất cháy hết, sợi thứ hai sẽ còn lại đúng 30 giây thời gian cháy.",
+      "Ngay khi bạn vừa tính toán xong xuôi mọi chuyện, bạn nhìn thấy tín hiệu từ người cộng sự, và lập tức hành động.",
+      "Bạn gom 4 đầu của hai sợi dây lại và châm lửa vào 3 đầu trong số đó.",
+      "Khoảnh khắc sợi thứ nhất cháy hết hoàn toàn, bạn châm nốt đầu còn lại của sợi thứ hai.",
+      "Khi ngọn lửa bập bùng rồi tắt hẳn, bạn biết rằng đúng 45 giây đã trôi qua, và hàng rào điện đã bị vô hiệu hóa.",
+      "Đến khi hàng rào chập chờn hoạt động trở lại, bạn đã nhảy qua hàng rào và thoát thân an toàn."
+    ]
+  },
+  {
+    "id": "BSF9s0gbJ2M",
+    "title": "Can you solve the giant iron riddle? - Alex Gendler",
+    "channel": "TED-Ed",
+    "level": "B1",
+    "topic": "Kiến thức phổ thông",
+    "durationSeconds": 218,
+    "sentences": [
+      {
+        "start": 7.88,
+        "end": 14.75,
+        "text": "The family of giants you work for is throwing a fancy dinner party, and they all want to look their best."
+      },
+      {
+        "start": 14.75,
+        "end": 19.24,
+        "text": "But there’s a problem – the elder giant’s favorite shirt is wrinkled!"
+      },
+      {
+        "start": 19.24,
+        "end": 21.63,
+        "text": "To fix it, you’ll need to power up…"
+      },
+      {
+        "start": 21.63,
+        "end": 23.88,
+        "text": "the Giant Iron."
+      },
+      {
+        "start": 23.88,
+        "end": 26.92,
+        "text": "The iron needs two giant batteries to work."
+      },
+      {
+        "start": 26.92,
+        "end": 34.77,
+        "text": "You just had 4 working ones and 4 dead ones in separate piles, but it looks like the baby giant mixed them all up."
+      },
+      {
+        "start": 34.77,
+        "end": 41.75,
+        "text": "You need to get the iron working and press the giant shirt, fast – or you’ll end up being the main course tonight!"
+      },
+      {
+        "start": 41.75,
+        "end": 48.37,
+        "text": "How can you test the batteries so that you’re guaranteed to get a working pair in 7 tries or less?"
+      },
+      {
+        "start": 48.37,
+        "end": 61.16,
+        "text": "Pause the video now if you want to figure it out for yourself Answer in 3 Answer in 2 Answer in 1 You could, of course, take all eight batteries and begin testing the 28 possible combinations."
+      },
+      {
+        "start": 61.16,
+        "end": 63.78,
+        "text": "You might get lucky within the first few tries."
+      },
+      {
+        "start": 63.78,
+        "end": 68.89,
+        "text": "But if you don’t, moving the giant batteries that many times will take way too long."
+      },
+      {
+        "start": 68.89,
+        "end": 74.96,
+        "text": "You can’t rely on luck – you need to assume the worst possibility and plan accordingly."
+      },
+      {
+        "start": 74.96,
+        "end": 79.8,
+        "text": "However, you don’t actually need to test every possible combination."
+      },
+      {
+        "start": 79.8,
+        "end": 88.95,
+        "text": "Remember – there are four good batteries in total, meaning that any pile of six you choose will have at least two good batteries in it."
+      },
+      {
+        "start": 88.95,
+        "end": 95.2,
+        "text": "That doesn’t help you right away, since testing all six batteries could still take as many as 15 tries."
+      },
+      {
+        "start": 95.2,
+        "end": 103.71,
+        "text": "But it does give you a clue to the solution – dividing the batteries into smaller subsets narrows down the possible results."
+      },
+      {
+        "start": 103.72,
+        "end": 107.63,
+        "text": "So instead of six batteries, let’s take any three."
+      },
+      {
+        "start": 107.63,
+        "end": 111.3,
+        "text": "This group has a total of three possible combinations."
+      },
+      {
+        "start": 111.3,
+        "end": 119.66,
+        "text": "Since both batteries have to be working for the iron to power up, a single failure can’t tell you whether both batteries are dead, or just one."
+      },
+      {
+        "start": 119.66,
+        "end": 127.28,
+        "text": "But if all three combinations fail, then you’ll know this group has either one good battery, or none at all."
+      },
+      {
+        "start": 127.28,
+        "end": 132.76,
+        "text": "Now you can set those three aside and repeat the process for another three batteries."
+      },
+      {
+        "start": 132.76,
+        "end": 140.25,
+        "text": "You might get a match, but if every combination fails again, you’ll know this set can have no more than one good battery."
+      },
+      {
+        "start": 140.25,
+        "end": 143.15,
+        "text": "That would leave only two batteries untried."
+      },
+      {
+        "start": 143.15,
+        "end": 151.1,
+        "text": "Since there are four good batteries in total and you’ve only accounted for two so far, both of these remaining ones must be good."
+      },
+      {
+        "start": 151.1,
+        "end": 161.76,
+        "text": "Dividing the batteries into sets of 3, 3, and 2 is guaranteed to get a working result in 7 tries or less, no matter what order you test the piles in."
+      },
+      {
+        "start": 161.76,
+        "end": 167.76,
+        "text": "With no time to spare, the iron comes to life, and you manage to get the shirt flawlessly ironed."
+      },
+      {
+        "start": 167.76,
+        "end": 174.4,
+        "text": "The pleased elder and his family show up to the party dressed to the nines … well, almost."
+      }
+    ],
+    "vi": [
+      "Gia đình người khổng lồ mà bạn đang làm việc cho họ sắp tổ chức một bữa tiệc tối sang trọng, và ai cũng muốn mình trông bảnh bao nhất.",
+      "Nhưng có một rắc rối – chiếc áo sơ mi yêu thích của người khổng lồ lớn tuổi nhất lại bị nhăn nhúm!",
+      "Để ủi phẳng nó, bạn cần phải khởi động…",
+      "chiếc Bàn ủi Khổng lồ.",
+      "Chiếc bàn ủi cần hai viên pin khổng lồ để hoạt động.",
+      "Bạn vừa mới phân riêng 4 viên pin còn dùng được và 4 viên đã hết pin thành hai đống, nhưng có vẻ như đứa bé khổng lồ đã xáo trộn tất cả chúng lại.",
+      "Bạn cần làm cho bàn ủi hoạt động và là chiếc áo khổng lồ thật nhanh – nếu không bạn sẽ trở thành món ăn chính tối nay!",
+      "Làm thế nào bạn có thể kiểm tra các viên pin để chắc chắn tìm được một cặp hoạt động tốt trong tối đa 7 lần thử?",
+      "Hãy tạm dừng video ngay bây giờ nếu bạn muốn tự mình tìm ra câu trả lời. Đáp án có sau 3... 2... 1... Dĩ nhiên, bạn có thể lấy cả tám viên pin và bắt đầu thử nghiệm 28 tổ hợp có thể có.",
+      "Bạn có thể may mắn ngay trong vài lần thử đầu tiên.",
+      "Nhưng nếu không may mắn, việc di chuyển những viên pin khổng lồ nhiều lần như vậy sẽ mất quá nhiều thời gian.",
+      "Bạn không thể dựa vào may mắn – bạn cần phải giả định trường hợp xấu nhất và lên kế hoạch tương ứng.",
+      "Tuy nhiên, trên thực tế bạn không cần phải thử mọi tổ hợp có thể.",
+      "Hãy nhớ rằng – có tổng cộng bốn viên pin tốt, nghĩa là bất kỳ nhóm 6 viên nào bạn chọn cũng sẽ có ít nhất hai viên pin tốt trong đó.",
+      "Điều đó chưa giúp ích được ngay, vì việc kiểm tra cả sáu viên pin vẫn có thể mất tới 15 lần thử.",
+      "Nhưng nó cho bạn một manh mối để tìm ra giải pháp – chia các viên pin thành các nhóm nhỏ hơn sẽ thu hẹp các kết quả có thể xảy ra.",
+      "Vậy thay vì sáu viên pin, chúng ta hãy lấy 3 viên bất kỳ.",
+      "Nhóm này có tổng cộng ba tổ hợp có thể ghép.",
+      "Vì cả hai viên pin đều phải hoạt động thì bàn ủi mới chạy, nên một lần thử thất bại không thể cho bạn biết cả hai viên pin đều hỏng hay chỉ một viên hỏng.",
+      "Nhưng nếu cả ba tổ hợp đều thất bại, thì bạn sẽ biết nhóm này chỉ có tối đa một viên pin tốt, hoặc không có viên nào cả.",
+      "Giờ bạn có thể để 3 viên đó sang một bên và lặp lại quy trình với 3 viên pin khác.",
+      "Bạn có thể tìm thấy một cặp hoạt động, nhưng nếu mọi tổ hợp lại thất bại, bạn sẽ biết nhóm này cũng có không quá một viên pin tốt.",
+      "Như vậy sẽ chỉ còn lại hai viên pin chưa được thử.",
+      "Vì có tổng cộng bốn viên pin tốt mà cho đến nay bạn mới xác định được tối đa hai viên tốt ở hai nhóm kia, nên cả hai viên còn lại này chắc chắn phải là pin tốt.",
+      "Việc chia các viên pin thành các nhóm 3, 3 và 2 đảm bảo sẽ cho ra kết quả hoạt động tốt trong tối đa 7 lần thử, bất kể bạn kiểm tra các nhóm theo thứ tự nào.",
+      "Không còn một giây thừa thãi, chiếc bàn ủi bắt đầu hoạt động, và bạn kịp là phẳng chiếc áo một cách hoàn hảo.",
+      "Trưởng lão hài lòng cùng gia đình xuất hiện tại bữa tiệc trong trang phục lộng lẫy nhất... à thì, gần như vậy."
+    ]
+  },
+  {
+    "id": "P4-n0IMQSrQ",
+    "title": "Can you solve the vampire hunter riddle? - Dan Finkel",
+    "channel": "TED-Ed",
+    "level": "B1",
+    "topic": "Kiến thức phổ thông",
+    "durationSeconds": 232,
+    "sentences": [
+      {
+        "start": 7.74,
+        "end": 14.63,
+        "text": "The greatest challenge a vampire hunter can take on is to bring sunlight into a vampire's lair."
+      },
+      {
+        "start": 14.63,
+        "end": 22.3,
+        "text": "You’ve stealthily descended into the darkness of a vampire cave, setting a sequence of mirrors as you go."
+      },
+      {
+        "start": 22.3,
+        "end": 34.5,
+        "text": "When the sun reaches the right angle in the sky, a focused beam of light will ricochet along the mirrors, strike your diffuser, and illuminate the great chamber where the vampires sleep."
+      },
+      {
+        "start": 34.5,
+        "end": 40.01,
+        "text": "You set the final mirror and sneak through an opening in the corner of the great chamber."
+      },
+      {
+        "start": 40.01,
+        "end": 46.8,
+        "text": "The diffuser must be wall-mounted, but the walls are crowded with coffins, which you don’t dare disturb."
+      },
+      {
+        "start": 46.8,
+        "end": 51.55,
+        "text": "The only open spots are in the other three corners of the room."
+      },
+      {
+        "start": 51.55,
+        "end": 62.61,
+        "text": "The light will enter through the southwest corner at a 45 degree angle and bounce off the perfectly smooth metallic walls until it hits one of the other three corners."
+      },
+      {
+        "start": 62.6,
+        "end": 64.34,
+        "text": "But which corner will it hit?"
+      },
+      {
+        "start": 64.34,
+        "end": 70.84,
+        "text": "You know the room is a rectangle 49 meters wide and 78 meters long."
+      },
+      {
+        "start": 70.84,
+        "end": 82.51,
+        "text": "You could probably find the answer by drawing a scale model of the room and tracing the path of the light, but the sun will be in its place in just minutes, and you’ve got no time to spare."
+      },
+      {
+        "start": 82.51,
+        "end": 88.1,
+        "text": "Fortunately, there’s a different way to solve this puzzle that’s both simple and elegant."
+      },
+      {
+        "start": 88.1,
+        "end": 94.21,
+        "text": "So in which corner should you place the diffuser to flood the vampire lair with sunlight?"
+      },
+      {
+        "start": 94.21,
+        "end": 96.93,
+        "text": "Pause the video if you want to figure it out for yourself."
+      },
+      {
+        "start": 96.93,
+        "end": 108.22,
+        "text": "Answer in 2 Answer in 1 You could tackle this problem by examining smaller rooms, and you’d find a lot of interesting patterns."
+      },
+      {
+        "start": 108.22,
+        "end": 113.48,
+        "text": "But there’s one insight that can unravel this riddle in almost no time at all."
+      },
+      {
+        "start": 113.48,
+        "end": 119.06,
+        "text": "Let’s draw the chamber on a coordinate grid, with the Southwest corner at the point ."
+      },
+      {
+        "start": 119.06,
+        "end": 125.26,
+        "text": "The light passes through grid points with coordinates that are either both even or both odd."
+      },
+      {
+        "start": 125.26,
+        "end": 130.18,
+        "text": "This is true even after it bounces off one or more walls."
+      },
+      {
+        "start": 130.18,
+        "end": 139.76,
+        "text": "Another way of thinking about it is this: since the light travels at a 45 degree angle, it always crosses the diagonal of a unit square."
+      },
+      {
+        "start": 139.76,
+        "end": 146.32,
+        "text": "Traveling 1 meter horizontally changes the x coordinate from even to odd or vice versa."
+      },
+      {
+        "start": 146.32,
+        "end": 151.99,
+        "text": "Traveling 1 meter vertically changes the y coordinate from even to odd or vice versa."
+      },
+      {
+        "start": 151.99,
+        "end": 164.74,
+        "text": "Traveling diagonally – as the light does here – does both at once, so the x and y coordinates of any points the light passes through must be both even, or both odd."
+      },
+      {
+        "start": 164.74,
+        "end": 168.1,
+        "text": "This observation is more powerful than it seems."
+      },
+      {
+        "start": 168.1,
+        "end": 179.11,
+        "text": "In particular, it means that we have a way to identify the kinds of points the light won’t ever go through If one of the coordinates is even and the other is odd, the light will miss them."
+      },
+      {
+        "start": 179.11,
+        "end": 186.41,
+        "text": "That means it’ll miss the top two corners of the room, since those points have one even and one odd coordinate."
+      },
+      {
+        "start": 186.41,
+        "end": 190.73,
+        "text": "The Southeast corner is the only option for the diffuser."
+      },
+      {
+        "start": 190.73,
+        "end": 199.34,
+        "text": "And indeed, when that precious beam of sunlight enters the hall, it bounces between the walls and strikes the Southeast corner, spot on."
+      },
+      {
+        "start": 199.34,
+        "end": 205.28,
+        "text": "The vampires, sensing the intrusion, burst from their coffins and turn to dust in the light."
+      },
+      {
+        "start": 205.28,
+        "end": 211.13,
+        "text": "It was a “high stakes” test, and you passed with flying colors."
+      }
+    ],
+    "vi": [
+      "Thử thách lớn nhất mà một thợ săn ma cà rồng có thể đương đầu là đưa ánh sáng mặt trời vào hang ổ của ma cà rồng.",
+      "Bạn đã lén lút đi sâu vào bóng tối của một hang động ma cà rồng, vừa đi vừa lắp đặt một chuỗi các tấm gương.",
+      "Khi mặt trời đạt tới góc thích hợp trên bầu trời, một chùm sáng tập trung sẽ phản xạ liên tiếp qua các tấm gương, chiếu vào bộ khuếch tán của bạn và thắp sáng căn phòng lớn nơi ma cà rồng đang ngủ.",
+      "Bạn đặt tấm gương cuối cùng và lẻn qua một khe hở ở góc của căn phòng lớn.",
+      "Bộ khuếch tán phải được gắn lên tường, nhưng các bức tường lại chật kín quan tài mà bạn không dám làm kinh động.",
+      "Những vị trí trống duy nhất nằm ở ba góc còn lại của căn phòng.",
+      "Ánh sáng sẽ đi vào qua góc tây nam ở một góc 45 độ và bật nảy khỏi các bức tường kim loại phẳng tuyệt đối cho đến khi nó chạm vào một trong ba góc còn lại.",
+      "Nhưng nó sẽ chạm vào góc nào?",
+      "Bạn biết căn phòng là một hình chữ nhật rộng 49 mét và dài 78 mét.",
+      "Bạn có thể tìm ra câu trả lời bằng cách vẽ mô hình thu nhỏ của căn phòng và theo dấu đường đi của ánh sáng, nhưng mặt trời sẽ vào đúng vị trí chỉ trong vài phút nữa, và bạn không còn thời gian để chần chừ.",
+      "May mắn thay, có một cách khác để giải câu đố này vừa đơn giản lại vừa tao nhã.",
+      "Vậy bạn nên đặt bộ khuếch tán ở góc nào để ánh nắng tràn ngập khắp hang ổ ma cà rồng?",
+      "Hãy tạm dừng video nếu bạn muốn tự mình tìm ra lời giải.",
+      "Đáp án sau 2... 1... Bạn có thể tiếp cận bài toán này bằng cách xem xét các căn phòng nhỏ hơn, và bạn sẽ tìm thấy nhiều quy luật thú vị.",
+      "Nhưng có một hiểu biết sâu sắc có thể hóa giải câu đố này gần như ngay lập tức.",
+      "Hãy vẽ căn phòng trên một hệ tọa độ, với góc Tây Nam tại điểm gốc.",
+      "Ánh sáng đi qua các điểm lưới có tọa độ hoặc là cùng chẵn, hoặc là cùng lẻ.",
+      "Điều này vẫn đúng ngay cả sau khi nó phản xạ khỏi một hoặc nhiều bức tường.",
+      "Một cách khác để hình dung là: vì ánh sáng truyền đi ở góc 45 độ, nó luôn đi qua đường chéo của một ô vuông đơn vị.",
+      "Đi được 1 mét theo phương ngang sẽ làm thay đổi tọa độ x từ chẵn sang lẻ hoặc ngược lại.",
+      "Đi được 1 mét theo phương dọc sẽ làm thay đổi tọa độ y từ chẵn sang lẻ hoặc ngược lại.",
+      "Đi theo đường chéo – như ánh sáng ở đây – sẽ làm thay đổi cả hai cùng lúc, do đó tọa độ x và y của bất kỳ điểm nào ánh sáng đi qua đều phải cùng chẵn hoặc cùng lẻ.",
+      "Quan sát này mạnh mẽ hơn vẻ bề ngoài của nó rất nhiều.",
+      "Cụ thể, điều đó có nghĩa là chúng ta có cách để nhận biết những điểm mà ánh sáng sẽ không bao giờ đi qua: nếu một trong hai tọa độ là chẵn và tọa độ kia là lẻ, ánh sáng sẽ bỏ qua chúng.",
+      "Điều đó đồng nghĩa với việc nó sẽ trượt khỏi hai góc phía trên của căn phòng, vì những điểm đó có một tọa độ chẵn và một tọa độ lẻ.",
+      "Góc Đông Nam là lựa chọn khả dĩ duy nhất để đặt bộ khuếch tán.",
+      "Và quả thực, khi tia nắng mặt trời quý giá chiếu vào đại sảnh, nó nảy giữa các bức tường và bắn trúng ngay góc Đông Nam một cách chuẩn xác.",
+      "Lũ ma cà rồng cảm nhận được sự xâm nhập, vùng ra khỏi quan tài và tan thành tro bụi dưới ánh sáng.",
+      "Đó là một thử thách đầy cam go, và bạn đã vượt qua một cách xuất sắc."
+    ]
+  },
+  {
+    "id": "s5CLtBaRIwY",
+    "title": "Can you solve the fortress riddle? - Henri Picciotto",
+    "channel": "TED-Ed",
+    "level": "B1",
+    "topic": "Kiến thức phổ thông",
+    "durationSeconds": 323,
+    "sentences": [
+      {
+        "start": 7.5,
+        "end": 11.42,
+        "text": "Bad news: your worst enemies are at the gate."
+      },
+      {
+        "start": 11.42,
+        "end": 17.76,
+        "text": "For your fledgling kingdom guards the world’s only herd of tiny dino creatures."
+      },
+      {
+        "start": 17.97,
+        "end": 19.6,
+        "text": "To you, they’re sacred."
+      },
+      {
+        "start": 19.6,
+        "end": 21.81,
+        "text": "To everyone else, they’re food."
+      },
+      {
+        "start": 21.85,
+        "end": 31.61,
+        "text": "The three closest nation-states have all teamed up in what they call an alliance of the hungry to smash open your walls and devour the herd."
+      },
+      {
+        "start": 32.11,
+        "end": 35.61,
+        "text": "Your fortifications will hold off their armies for now."
+      },
+      {
+        "start": 35.62,
+        "end": 40.04,
+        "text": "But when their siege weapons arrive tomorrow, you won’t stand a chance."
+      },
+      {
+        "start": 40.2,
+        "end": 48.59,
+        "text": "Luckily, you have a wall fabricator: if you run it all night, you may be able to reinforce your border before the weapons arrive."
+      },
+      {
+        "start": 48.71,
+        "end": 57.01,
+        "text": "However, it can only create wall segments of a specific, whole number size that you must determine ahead of time."
+      },
+      {
+        "start": 57.43,
+        "end": 61.56,
+        "text": "Your engineers have been in close consultation with your spymaster."
+      },
+      {
+        "start": 61.81,
+        "end": 67.06,
+        "text": "Each rival kingdom has wall-busters that come in one specific size."
+      },
+      {
+        "start": 67.23,
+        "end": 73.49,
+        "text": "The clowns’ are all 6 meters, the royals’ are 9, and the redheads’ are 20."
+      },
+      {
+        "start": 73.99,
+        "end": 78.53,
+        "text": "Each wall-buster can level a wall segment of the matching size."
+      },
+      {
+        "start": 78.62,
+        "end": 87.46,
+        "text": "And they can be combined as well; two 6′s can take out a 12 meter wall and a 6 and a 9 could break one that’s 15 meters."
+      },
+      {
+        "start": 87.62,
+        "end": 91.71,
+        "text": "But a 7 meter wall would hold fast against any of them."
+      },
+      {
+        "start": 92.38,
+        "end": 96.01,
+        "text": "Meanwhile, large walls aren't necessarily protected."
+      },
+      {
+        "start": 96.17,
+        "end": 101.3,
+        "text": "Here’s how they could take down 70, 71, and 72 meters."
+      },
+      {
+        "start": 101.64,
+        "end": 109.02,
+        "text": "Your fabricator takes the same amount of time to produce a wall segment no matter its length, and it’s not particularly fast."
+      },
+      {
+        "start": 109.19,
+        "end": 119.28,
+        "text": "So to finish the wall in time, you need the longest segment that can’t be destroyed by any combination of the siege weapons, which your enemies have hundreds of."
+      },
+      {
+        "start": 119.82,
+        "end": 122.53,
+        "text": "What wall length will save your kingdom?"
+      },
+      {
+        "start": 122.87,
+        "end": 134.21,
+        "text": "Pause here to figure it out yourself. Answer in 3 Answer in 2 Answer in 1 It's possible to solve this problem by trial and error."
+      },
+      {
+        "start": 134.21,
+        "end": 143.51,
+        "text": "But there’s also a remarkably quick and elegant solution inspired by an idea that’s thousands of years old: the sieve of Eratosthenes."
+      },
+      {
+        "start": 143.81,
+        "end": 156.69,
+        "text": "Eratosthenes of Cyrene was a 3rd century BCE mathematician from ancient Greece interested in prime numbers, that is numbers only divisible by 1 and themselves."
+      },
+      {
+        "start": 157.44,
+        "end": 165.29,
+        "text": "Presumably he grew bored of manually checking whether a given number was prime, so he came up with the following technique."
+      },
+      {
+        "start": 166.0,
+        "end": 168.16,
+        "text": "Make a giant list of numbers."
+      },
+      {
+        "start": 168.16,
+        "end": 172.0,
+        "text": "X out all of the multiples of 2, except 2 itself."
+      },
+      {
+        "start": 172.46,
+        "end": 174.92,
+        "text": "Now do the same with multiples of 3."
+      },
+      {
+        "start": 175.13,
+        "end": 181.68,
+        "text": "The even multiples have already been eliminated, and the odd multiples can all be found in this column."
+      },
+      {
+        "start": 182.05,
+        "end": 187.35,
+        "text": "4 was already accounted for when you did multiples of 2, so move on to 5."
+      },
+      {
+        "start": 187.52,
+        "end": 192.4,
+        "text": "The multiples of 5 and 7 show up conveniently in diagonals."
+      },
+      {
+        "start": 192.6,
+        "end": 198.82,
+        "text": "This method eliminates all possible composite numbers, leaving only primes behind."
+      },
+      {
+        "start": 199.19,
+        "end": 206.08,
+        "text": "We've already identified every prime less than 121, and it’s easy to go higher and higher this way."
+      },
+      {
+        "start": 206.62,
+        "end": 213.38,
+        "text": "We can use a similar technique with our wall problem to eliminate entire groups of numbers at once."
+      },
+      {
+        "start": 213.83,
+        "end": 218.71,
+        "text": "A first, critical step is to be deliberate about the number of columns."
+      },
+      {
+        "start": 218.84,
+        "end": 223.72,
+        "text": "If we use 6 again, the numbers in each column will be exactly 6 apart."
+      },
+      {
+        "start": 223.97,
+        "end": 232.1,
+        "text": "What that means is that if we identify a number vulnerable to the wall-busters, then all the rest of the column below it would also fall."
+      },
+      {
+        "start": 232.52,
+        "end": 242.91,
+        "text": "In other words, because your enemies can make 9, they can make 15, 21, 27, and so on by adding the clowns’ 6-meter machines."
+      },
+      {
+        "start": 243.03,
+        "end": 248.54,
+        "text": "So right away this eliminates 6, 9 and 20, and everything under them."
+      },
+      {
+        "start": 249.2,
+        "end": 257.17,
+        "text": "We’ve accounted for the 6′s with the columns, so we can focus on combinations of 20′s and 9′s to eliminate more options."
+      },
+      {
+        "start": 257.38,
+        "end": 263.26,
+        "text": "Your rivals can easily make 20 plus 9 and 20 plus 20 and everything below."
+      },
+      {
+        "start": 263.63,
+        "end": 273.77,
+        "text": "Using this approach, we could have eliminated the 70, 71, and 72, and infinitely many other options without having to do any calculations."
+      },
+      {
+        "start": 274.1,
+        "end": 281.99,
+        "text": "In the remaining column there are no multiples of 9 or 20, but 49 jumps out, as 2 times 20 plus 9."
+      },
+      {
+        "start": 282.24,
+        "end": 289.24,
+        "text": "There's no way to make 43, so that must be the largest wall segment that your enemies can’t destroy."
+      },
+      {
+        "start": 289.49,
+        "end": 290.87,
+        "text": "And there you have it."
+      },
+      {
+        "start": 290.87,
+        "end": 301.8,
+        "text": "You plug 43 into the wall fabricator, and after a tense night, the sun rises on your now impregnable fortress and a herd that won’t become unhappy meals."
+      }
+    ],
+    "vi": [
+      "Tin xấu: kẻ thù nguy hiểm nhất của bạn đã áp sát ngay trước cổng.",
+      "Bởi vì vương quốc non trẻ của bạn đang canh giữ đàn khủng long tí hon duy nhất trên thế giới.",
+      "Đối với bạn, chúng là loài sinh vật thiêng liêng.",
+      "Còn đối với tất cả những kẻ khác, chúng là thức ăn.",
+      "Ba quốc gia lân cận gần nhất đã bắt tay thành lập cái gọi là \"liên minh kẻ đói khát\" nhằm phá tan các bức tường thành của bạn và ngấu nghiến cả đàn.",
+      "Hiện tại các công trình phòng thủ của bạn vẫn cầm chân được quân đội của chúng.",
+      "Nhưng khi vũ khí công thành của chúng tới vào ngày mai, bạn sẽ không còn cơ hội sống sót nào.",
+      "May mắn thay, bạn có một cỗ máy chế tạo tường: nếu bạn vận hành nó suốt đêm, bạn có thể kịp gia cố biên giới trước khi vũ khí của kẻ thù đến nơi.",
+      "Tuy nhiên, nó chỉ có thể tạo ra các đoạn tường có kích thước nguyên cụ thể mà bạn phải xác định trước.",
+      "Các kỹ sư của bạn đã tham vấn chặt chẽ với người đứng đầu mạng lưới điệp viên.",
+      "Mỗi vương quốc đối địch đều sở hữu loại vũ khí phá tường có kích thước cố định.",
+      "Của phe Chú hề đều là 6 mét, của Hoàng gia là 9 mét, và của phe Tóc đỏ là 20 mét.",
+      "Mỗi cỗ máy phá tường có thể san bằng một đoạn tường có chiều dài tương ứng.",
+      "Và chúng còn có thể kết hợp với nhau; hai máy 6 mét có thể phá hủy bức tường 12 mét, còn một máy 6 mét và một máy 9 mét có thể phá vỡ bức tường dài 15 mét.",
+      "Nhưng một bức tường dài 7 mét sẽ đứng vững trước bất kỳ loại nào trong số chúng.",
+      "Trong khi đó, những bức tường lớn chưa chắc đã an toàn.",
+      "Đây là cách chúng có thể phá tan các bức tường 70, 71 và 72 mét.",
+      "Cỗ máy chế tạo tường của bạn mất lượng thời gian như nhau để sản xuất một đoạn tường bất kể chiều dài, và tốc độ của nó cũng không quá nhanh.",
+      "Do đó, để hoàn thành bức tường kịp thời gian, bạn cần đoạn tường dài nhất mà không thể bị phá hủy bởi bất kỳ tổ hợp vũ khí công thành nào – thứ mà kẻ thù có tới hàng trăm chiếc.",
+      "Chiều dài bức tường là bao nhiêu thì có thể cứu được vương quốc của bạn?",
+      "Hãy tạm dừng ở đây để tự mình tìm ra câu trả lời. Đáp án có sau 3... 2... 1... Bạn hoàn toàn có thể giải bài toán này bằng phương pháp thử và sai.",
+      "Nhưng cũng có một giải pháp nhanh chóng và tao nhã đáng kinh ngạc lấy cảm hứng từ một ý tưởng có tuổi đời hàng nghìn năm: sàng Eratosthenes.",
+      "Eratosthenes xứ Cyrene là nhà toán học Hy Lạp cổ đại sống vào thế kỷ thứ 3 trước Công nguyên, người rất quan tâm đến số nguyên tố – tức là các số chỉ chia hết cho 1 và chính nó.",
+      "Có lẽ vì quá chán ngấy việc kiểm tra thủ công xem một số có phải là số nguyên tố hay không, ông đã nghĩ ra phương pháp sau.",
+      "Lập một danh sách dài các con số.",
+      "Gạch bỏ tất cả các bội số của 2, ngoại trừ chính số 2.",
+      "Giờ hãy làm tương tự với các bội số của 3.",
+      "Các bội số chẵn đã bị loại bỏ từ trước, còn các bội số lẻ đều có thể tìm thấy trong cột này.",
+      "Số 4 đã được xử lý khi bạn gạch các bội số của 2, vì vậy hãy chuyển sang số 5.",
+      "Các bội số của 5 và 7 xuất hiện thuận tiện theo các đường chéo.",
+      "Phương pháp này loại bỏ tất cả các hợp số có thể có, chỉ để lại các số nguyên tố.",
+      "Chúng ta đã xác định được mọi số nguyên tố nhỏ hơn 121, và thật dễ dàng để tiếp tục mở rộng lên cao hơn bằng cách này.",
+      "Chúng ta có thể sử dụng kỹ thuật tương tự cho bài toán bức tường để loại bỏ toàn bộ các nhóm số cùng một lúc.",
+      "Bước đầu tiên và then chốt là cân nhắc kỹ lưỡng về số lượng cột.",
+      "Nếu chúng ta tiếp tục dùng 6 cột, các số trong mỗi cột sẽ cách nhau đúng 6 đơn vị.",
+      "Điều đó có nghĩa là nếu chúng ta xác định được một số dễ bị vũ khí phá tường tấn công, thì toàn bộ các số còn lại bên dưới trong cột đó cũng sẽ bị đánh sập.",
+      "Nói cách khác, vì kẻ thù có thể tạo ra 9, chúng có thể tạo ra 15, 21, 27, v.v. bằng cách ghép thêm máy phá tường 6 mét của phe Chú hề.",
+      "Vậy nên ngay lập tức điều này loại bỏ 6, 9 và 20, cùng mọi thứ nằm phía dưới chúng.",
+      "Chúng ta đã xử lý các số 6 thông qua các cột, vì vậy chúng ta có thể tập trung vào sự kết hợp giữa 20 và 9 để loại bớt các khả năng.",
+      "Đối thủ của bạn có thể dễ dàng tạo ra 20 cộng 9, rồi 20 cộng 20 và mọi số bên dưới.",
+      "Sử dụng cách tiếp cận này, chúng ta đã có thể loại bỏ 70, 71, 72 và vô số các lựa chọn khác mà không cần phải thực hiện bất kỳ phép tính phức tạp nào.",
+      "Ở cột còn lại không có bội số nào của 9 hay 20, nhưng số 49 nổi bật lên, vì nó bằng 2 lần 20 cộng 9.",
+      "Không có cách nào để tạo ra số 43, vì vậy đó phải là đoạn tường lớn nhất mà kẻ thù của bạn không thể phá hủy.",
+      "Và thế là xong.",
+      "Bạn cài đặt con số 43 vào máy chế tạo tường, và sau một đêm căng thẳng, mặt trời mọc trên pháo đài bất khả xâm phạm cùng đàn thú cưng sẽ không bao giờ trở thành bữa ăn đáng thương."
+    ]
+  },
+  {
+    "id": "XkHJyqZqjxE",
+    "title": "Can you solve the secret assassin society riddle? - Alex Rosenthal",
+    "channel": "TED-Ed",
+    "level": "B1",
+    "topic": "Kiến thức phổ thông",
+    "durationSeconds": 301,
+    "sentences": [
+      {
+        "start": 7.25,
+        "end": 14.34,
+        "text": "Your agent is about to infiltrate a life or death poker game in a hidden back room of the grand casino."
+      },
+      {
+        "start": 14.38,
+        "end": 22.27,
+        "text": "You’re on the trail of an elite society of assassins, each of whom carries a signature playing card corresponding to their role."
+      },
+      {
+        "start": 22.64,
+        "end": 27.52,
+        "text": "You’ve received intel from a 100% reliable source about how they operate."
+      },
+      {
+        "start": 27.73,
+        "end": 33.36,
+        "text": "Their M.O. is to invite their victims to a high stakes game with one or more killers at the table."
+      },
+      {
+        "start": 33.74,
+        "end": 41.12,
+        "text": "The game is a variant of poker played with a single, fair deck where every player receives two cards in secret."
+      },
+      {
+        "start": 41.24,
+        "end": 48.84,
+        "text": "Each assassin immediately and covertly swaps one of the cards they’ve been fairly dealt with their signature card."
+      },
+      {
+        "start": 49.21,
+        "end": 53.38,
+        "text": "Then the robo-dealer reveals three shared cards on the table."
+      },
+      {
+        "start": 53.67,
+        "end": 58.85,
+        "text": "After betting, the assassins play their signature cards as a signal that they’re ready."
+      },
+      {
+        "start": 59.1,
+        "end": 63.23,
+        "text": "When the last one comes out, they go about their grim business."
+      },
+      {
+        "start": 63.35,
+        "end": 69.52,
+        "text": "Today's game is no different, and your mission is to identify the assassins and save all the victims."
+      },
+      {
+        "start": 69.65,
+        "end": 75.78,
+        "text": "Everyone at the table is either an assassin or a victim, and there must be at least one of each."
+      },
+      {
+        "start": 76.11,
+        "end": 82.87,
+        "text": "The game is about to begin when your agent finds the secret passage and talks her way into a seat at the table."
+      },
+      {
+        "start": 83.33,
+        "end": 87.25,
+        "text": "Meanwhile, you’re monitoring the proceedings with an insect drone."
+      },
+      {
+        "start": 87.42,
+        "end": 97.34,
+        "text": "If you can figure out who has swapped out a fairly dealt card with a new one, you can identify the assassins and alert your agent through her earpiece."
+      },
+      {
+        "start": 97.64,
+        "end": 98.89,
+        "text": "The game begins."
+      },
+      {
+        "start": 98.89,
+        "end": 105.77,
+        "text": "Your drone doesn’t catch anyone’s sleight of hand, but it does manage to get a look at the cards each player holds."
+      },
+      {
+        "start": 106.06,
+        "end": 107.85,
+        "text": "Suddenly — disaster."
+      },
+      {
+        "start": 107.94,
+        "end": 113.57,
+        "text": "Someone swats the drone, breaking your video feed before the reveal of the shared cards."
+      },
+      {
+        "start": 113.73,
+        "end": 123.54,
+        "text": "It goes into emergency mode and is just operational enough to send the following string of data about those three shared cards before shutting down for good."
+      },
+      {
+        "start": 123.66,
+        "end": 127.29,
+        "text": "And that’s it; you’ve lost your eyes and ears in the room."
+      },
+      {
+        "start": 127.42,
+        "end": 135.09,
+        "text": "Your spy can’t see anyone else’s cards or tell you anything, so it’s up to you to figure this out, and fast."
+      },
+      {
+        "start": 135.13,
+        "end": 136.92,
+        "text": "Who are the assassins?"
+      },
+      {
+        "start": 137.51,
+        "end": 139.3,
+        "text": "Pause here to figure it out yourself."
+      },
+      {
+        "start": 139.3,
+        "end": 147.48,
+        "text": "Answer in 3 Answer in 2 Answer in 1 You can start by combining the first two rules."
+      },
+      {
+        "start": 147.56,
+        "end": 153.57,
+        "text": "The second tells us that there are at least two queens, and the first that there's at least one king."
+      },
+      {
+        "start": 153.65,
+        "end": 156.32,
+        "text": "So we must have two queens and a king."
+      },
+      {
+        "start": 156.61,
+        "end": 161.16,
+        "text": "The first rule then tells us that the king is either in the middle or the left."
+      },
+      {
+        "start": 161.24,
+        "end": 164.66,
+        "text": "That’s all we can do for now, so let’s look at the suits."
+      },
+      {
+        "start": 164.7,
+        "end": 169.12,
+        "text": "By the same logic, we know that there must be two spades and one heart."
+      },
+      {
+        "start": 169.12,
+        "end": 174.17,
+        "text": "And by the third rule, that heart must be in the middle or on the right."
+      },
+      {
+        "start": 174.5,
+        "end": 177.63,
+        "text": "We can now make a table with our four possibilities."
+      },
+      {
+        "start": 177.63,
+        "end": 182.76,
+        "text": "We can eliminate this one, because it would require the deck having two queens of spades."
+      },
+      {
+        "start": 182.89,
+        "end": 194.86,
+        "text": "We can’t rule out any other options, but we don’t actually need to; in every case, the three cards are the king of spades, the queen of hearts, and the queen of spades, in different orders."
+      },
+      {
+        "start": 195.23,
+        "end": 199.44,
+        "text": "And it just so happens that each of these players holds one of those cards."
+      },
+      {
+        "start": 199.53,
+        "end": 201.28,
+        "text": "So, they’re the assassins, right?"
+      },
+      {
+        "start": 201.45,
+        "end": 203.74,
+        "text": "Well, hold on, there’s something odd."
+      },
+      {
+        "start": 203.74,
+        "end": 207.16,
+        "text": "Player 2 and the agent both hold the same card."
+      },
+      {
+        "start": 207.33,
+        "end": 211.33,
+        "text": "So, one of those must be a signature assassin card."
+      },
+      {
+        "start": 211.54,
+        "end": 216.34,
+        "text": "But you know from your Intel that there’s at least one victim who is not the agent."
+      },
+      {
+        "start": 216.42,
+        "end": 217.59,
+        "text": "How can that be?"
+      },
+      {
+        "start": 217.8,
+        "end": 227.31,
+        "text": "Oh, no. There’s only one possibility: your spy is the assassin known as the king of diamonds, and she’s been playing you this whole time."
+      },
+      {
+        "start": 227.39,
+        "end": 229.93,
+        "text": "The only victim is player 2."
+      },
+      {
+        "start": 230.06,
+        "end": 235.15,
+        "text": "You rush in, grab hold of player 2 just before the bidding ends, and make a run for it."
+      },
+      {
+        "start": 235.15,
+        "end": 238.57,
+        "text": "On your way out, you lock eyes with your backstabbing partner."
+      },
+      {
+        "start": 238.73,
+        "end": 243.03,
+        "text": "You search her features, desperate for any sign of remorse or apology."
+      },
+      {
+        "start": 243.11,
+        "end": 245.49,
+        "text": "All you get back is a poker face."
+      }
+    ],
+    "vi": [
+      "Điệp viên của bạn sắp thâm nhập vào một ván bài poker sinh tử trong căn phòng bí mật phía sau sòng bạc lớn.",
+      "Bạn đang lần theo dấu vết của một hội sát thủ tinh nhuệ, mỗi kẻ đều mang theo một lá bài đặc trưng tương ứng với vai trò của mình.",
+      "Bạn đã nhận được tin tình báo từ một nguồn đáng tin cậy 100% về cách thức hoạt động của chúng.",
+      "Thủ đoạn của chúng là dụ các nạn nhân vào một ván bài cược lớn với một hoặc nhiều sát thủ cùng ngồi tại bàn.",
+      "Trò chơi là một biến thể của poker sử dụng một bộ bài chuẩn duy nhất, nơi mỗi người chơi được chia bí mật hai lá bài.",
+      "Mỗi sát thủ sẽ lập tức lén lút tráo một trong hai lá bài được chia hợp lệ bằng lá bài đặc trưng của mình.",
+      "Sau đó, người chia bài tự động sẽ lật ba lá bài chung trên bàn.",
+      "Sau khi đặt cược, các sát thủ sẽ hạ lá bài đặc trưng của mình xuống làm tín hiệu cho thấy họ đã sẵn sàng.",
+      "Khi lá bài cuối cùng xuất hiện, chúng sẽ bắt đầu thực hiện phi vụ tàn độc của mình.",
+      "Ván bài hôm nay cũng không ngoại lệ, và nhiệm vụ của bạn là nhận diện những kẻ sát thủ để cứu sống tất cả các nạn nhân.",
+      "Mọi người tại bàn đều là sát thủ hoặc nạn nhân, và phải có ít nhất một người thuộc mỗi nhóm.",
+      "Ván bài sắp bắt đầu thì điệp viên của bạn tìm thấy lối đi bí mật và khéo léo giành được một chỗ ngồi tại bàn.",
+      "Trong khi đó, bạn theo dõi diễn biến thông qua một thiết bị bay không người lái siêu nhỏ hình côn trùng.",
+      "Nếu có thể tìm ra ai đã tráo lá bài được chia hợp lệ bằng một lá bài mới, bạn có thể nhận diện các sát thủ và cảnh báo điệp viên qua tai nghe của cô ấy.",
+      "Trò chơi bắt đầu.",
+      "Thiết bị bay không bắt được mánh khóe tráo bài của ai, nhưng nó đã kịp nhìn thấy các lá bài mà mỗi người chơi đang cầm.",
+      "Đột nhiên — thảm họa ập đến.",
+      "Ai đó đã đập trúng chiếc drone, làm gián đoạn tín hiệu hình ảnh ngay trước khi ba lá bài chung được lật mở.",
+      "Nó chuyển sang chế độ khẩn cấp và chỉ vừa đủ hoạt động để gửi về chuỗi dữ liệu sau đây về ba lá bài chung trước khi tắt ngúm hoàn toàn.",
+      "Và chỉ có vậy; bạn đã mất đi tai mắt trong căn phòng.",
+      "Điệp viên của bạn không thể nhìn thấy bài của người khác hay báo tin gì cho bạn, vì vậy nhiệm vụ giải mã này hoàn toàn phụ thuộc vào bạn, và phải thật nhanh chóng.",
+      "Ai là những kẻ sát thủ?",
+      "Hãy tạm dừng ở đây để tự mình tìm ra lời giải.",
+      "Đáp án sau 3... 2... 1... Bạn có thể bắt đầu bằng việc kết hợp hai quy tắc đầu tiên.",
+      "Quy tắc thứ hai cho biết có ít nhất hai lá Q, và quy tắc đầu tiên cho biết có ít nhất một lá K.",
+      "Do đó chúng ta chắc chắn có hai lá Q và một lá K.",
+      "Quy tắc thứ nhất tiếp tục cho biết lá K nằm ở giữa hoặc ở bên trái.",
+      "Đó là tất cả những gì chúng ta biết lúc này, vì vậy hãy xem xét các chất bài.",
+      "Theo cùng logic đó, chúng ta biết rằng phải có hai lá bích và một lá cơ.",
+      "Và theo quy tắc thứ ba, lá cơ đó phải nằm ở giữa hoặc bên phải.",
+      "Bây giờ chúng ta có thể lập một bảng với bốn khả năng xảy ra.",
+      "Chúng ta có thể loại bỏ trường hợp này, vì nó đòi hỏi bộ bài phải có hai lá Q bích.",
+      "Chúng ta không thể loại trừ các khả năng còn lại, nhưng trên thực tế ta cũng không cần thiết phải làm vậy; trong mọi trường hợp, ba lá bài luôn là K bích, Q cơ và Q bích, theo các thứ tự khác nhau.",
+      "Và thật trùng hợp là mỗi người chơi này đều đang cầm một trong những lá bài đó.",
+      "Vậy họ chính là những kẻ sát thủ, đúng không?",
+      "Khoan đã, có điều gì đó rất bất thường.",
+      "Người chơi số 2 và nữ điệp viên đều cầm cùng một lá bài giống nhau.",
+      "Vì vậy, một trong số đó ắt hẳn phải là lá bài đặc trưng của sát thủ.",
+      "Nhưng theo nguồn tin tình báo, có ít nhất một nạn nhân không phải là nữ điệp viên.",
+      "Làm sao điều đó có thể xảy ra?",
+      "Ôi không. Chỉ có một khả năng duy nhất: điệp viên của bạn chính là kẻ sát thủ mang biệt danh K rô, và cô ta đã thao túng bạn suốt thời gian qua.",
+      "Nạn nhân duy nhất chính là người chơi số 2.",
+      "Bạn lao vào, tóm lấy người chơi số 2 ngay trước khi vòng cược kết thúc, rồi cùng nhau chạy thoát.",
+      "Trên đường tháo chạy, ánh mắt bạn chạm phải ánh nhìn của người cộng sự phản bội.",
+      "Bạn chăm chú nhìn nét mặt cô ấy, tuyệt vọng tìm kiếm bất kỳ dấu hiệu nào của sự ân hận hay hối lỗi.",
+      "Tất cả những gì bạn nhận lại chỉ là một gương mặt lạnh như tiền."
+    ]
+  }
+]

@@ -1,0 +1,457 @@
+{
+  "videoId": "efOW5NUTYB8",
+  "title": "When Your Body Attacks Itself – Autoimmune",
+  "channel": "Kurzgesagt",
+  "level": "B2",
+  "topic": "Khoa học",
+  "durationSeconds": 655,
+  "source": "manual",
+  "lang": "en",
+  "sentences": [
+    {
+      "start": 0.56,
+      "end": 11.66,
+      "text": "Your immune system is an omnipresent, terrifying entity made of billions of nuclear weapons and kamikaze bombers, saturating every little tissue, bone and fluid in your body."
+    },
+    {
+      "start": 12.0,
+      "end": 16.24,
+      "text": "It scans, patrols, and when it finds an enemy — it kills."
+    },
+    {
+      "start": 16.78,
+      "end": 20.35,
+      "text": "But what if it suddenly decides that you are the enemy?"
+    },
+    {
+      "start": 21.0,
+      "end": 32.4,
+      "text": "This is the betrayal of autoimmunity – diseases like Type 1 diabetes, multiple sclerosis, celiac disease, lupus and Crohn's disease and many more."
+    },
+    {
+      "start": 32.88,
+      "end": 37.39,
+      "text": "Literally every tissue can be affected, from your nerves to your thyroid or joints."
+    },
+    {
+      "start": 37.77,
+      "end": 44.25,
+      "text": "They are all unique and different kinds of bad, from manageable to life changing to deadly."
+    },
+    {
+      "start": 44.79,
+      "end": 50.4,
+      "text": "All share one fundamental property: Your immune system thinks some healthy part of you is the enemy."
+    },
+    {
+      "start": 51.04,
+      "end": 60.41,
+      "text": "It’s like a country attacking itself: fighter jets bomb roads, snipers hunt doctors and baristas, artillery levels daycare centers."
+    },
+    {
+      "start": 60.96,
+      "end": 69.69,
+      "text": "While there is usually a certain amount of genetic risk for autoimmunity, to get an actual autoimmune disease you also need a colossal case of bad luck on top of that."
+    },
+    {
+      "start": 70.23,
+      "end": 71.47,
+      "text": "How does this work?"
+    },
+    {
+      "start": 72.16,
+      "end": 76.77,
+      "text": "The Shape Of Life The fundamental building blocks of life are proteins."
+    },
+    {
+      "start": 77.12,
+      "end": 86.71,
+      "text": "Like ultra complex lego blocks each of them has a precise shape, allowing them to perform highly specific tasks, like breaking down food or transcribing DNA."
+    },
+    {
+      "start": 87.35,
+      "end": 92.42,
+      "text": "In total your body produces about 100,000 different proteins, or shapes."
+    },
+    {
+      "start": 93.04,
+      "end": 102.34,
+      "text": "Your immune system evolved to constantly check the proteins of your cells and look for shapes that are not you – and to kill whatever is attached to them violently and brutally."
+    },
+    {
+      "start": 102.96,
+      "end": 110.26,
+      "text": "Autoimmunity is when your soldier cells suddenly think that your own healthy and natural proteins belong to an enemy."
+    },
+    {
+      "start": 110.64,
+      "end": 121.72,
+      "text": "We explained this in more detail in this video – but in a nutshell: This is such a critical danger to your survival that your body created an entire murder university to prevent this from happening."
+    },
+    {
+      "start": 122.13,
+      "end": 129.74,
+      "text": "Here, young immune cells go through ruthless training: if they recognize the shapes of your own proteins, they are executed immediately."
+    },
+    {
+      "start": 130.16,
+      "end": 133.75,
+      "text": "But sometimes through sheer, dumb luck one makes it through."
+    },
+    {
+      "start": 134.27,
+      "end": 140.9,
+      "text": "Right at this moment you probably have a few million cells patrolling your body with the potential to trigger an autoimmune disease."
+    },
+    {
+      "start": 141.44,
+      "end": 150.39,
+      "text": "Another way to trigger autoimmunity is through our enemies: Some bacteria and viruses have evolved proteins that are extremely similar to the ones in your own body."
+    },
+    {
+      "start": 150.89,
+      "end": 155.35,
+      "text": "Because they just have to if they want to interact with your cells – and to stay hidden."
+    },
+    {
+      "start": 155.63,
+      "end": 162.42,
+      "text": "We see this everywhere in nature, from moths that look like bark or crocodiles that disappear in muddy water."
+    },
+    {
+      "start": 162.88,
+      "end": 167.89,
+      "text": "For bacteria your tissue is a hostile jungle full of angry predators looking for them."
+    },
+    {
+      "start": 168.22,
+      "end": 172.54,
+      "text": "So they try to cover themselves in shapes that are very similar to your proteins."
+    },
+    {
+      "start": 172.89,
+      "end": 177.6,
+      "text": "But both of these things are not enough, the final ingredient is a trigger event."
+    },
+    {
+      "start": 177.82,
+      "end": 180.47,
+      "text": "And a colossal case of bad luck."
+    },
+    {
+      "start": 181.52,
+      "end": 187.08,
+      "text": "The War That Never Ends The trigger can be anything that activates your defenses."
+    },
+    {
+      "start": 187.31,
+      "end": 190.16,
+      "text": "A common cold, the flu, a tiny wound."
+    },
+    {
+      "start": 190.42,
+      "end": 200.0,
+      "text": "Any sort of infection floods your body with cytokines, signals that tell your body “this is a real fight, take this seriously” which truly wakes up your immune system."
+    },
+    {
+      "start": 200.58,
+      "end": 204.72,
+      "text": "Intelligence cells start to gather proteins – shapes – from the battlefield."
+    },
+    {
+      "start": 205.2,
+      "end": 211.7,
+      "text": "These shapes are the physical information of what is going on and are carried to your lymph nodes, information distribution centers."
+    },
+    {
+      "start": 212.03,
+      "end": 217.56,
+      "text": "Here, your heavy weapons – T cells – pass through, taking a look at the shapes that are being presented here."
+    },
+    {
+      "start": 218.04,
+      "end": 225.43,
+      "text": "If they recognize the shape of an invader they activate the whole immune system and a few days later the attacker will be wiped out."
+    },
+    {
+      "start": 225.92,
+      "end": 229.68,
+      "text": "But this time the worst things happen in the worst kind of way."
+    },
+    {
+      "start": 230.56,
+      "end": 246.97,
+      "text": "Maybe an intelligence officer picked up a piece of one of your healthy cells that died in the battle, or maybe a bacteria had a protein pretty similar to one of yours. And by sheer, extremely bad luck, a few months ago a single T cell that can recognize this shape survived the murder university."
+    },
+    {
+      "start": 247.29,
+      "end": 253.22,
+      "text": "And today exactly this T cell happened to pass exactly this lymph node and is activated."
+    },
+    {
+      "start": 254.0,
+      "end": 258.83,
+      "text": "This single T cell now starts a big immune reaction against your own body."
+    },
+    {
+      "start": 259.04,
+      "end": 264.66,
+      "text": "It clones itself thousands of times, gathers other cells for support and streams into your tissue."
+    },
+    {
+      "start": 265.28,
+      "end": 269.24,
+      "text": "When the misguided immune cells arrive they see nothing but enemies!"
+    },
+    {
+      "start": 269.67,
+      "end": 271.99,
+      "text": "The proteins they are looking for are everywhere!"
+    },
+    {
+      "start": 272.15,
+      "end": 274.81,
+      "text": "Which can only mean that there is a full on invasion going on!"
+    },
+    {
+      "start": 275.28,
+      "end": 278.01,
+      "text": "They spread out and start attacking and killing your tissue."
+    },
+    {
+      "start": 278.68,
+      "end": 279.83,
+      "text": "How bad is this?"
+    },
+    {
+      "start": 280.23,
+      "end": 281.51,
+      "text": "Well, it depends."
+    },
+    {
+      "start": 281.79,
+      "end": 287.15,
+      "text": "There are more than 100 different autoimmune diseases and basically any tissue can be affected."
+    },
+    {
+      "start": 287.52,
+      "end": 296.06,
+      "text": "In Multiple Sclerosis your immune cells are attacking the insulation of your nerve cells, making them sort of short circuit or slow down dramatically."
+    },
+    {
+      "start": 296.37,
+      "end": 301.01,
+      "text": "Causing numbness, muscle cramps, problems with your vision and concentration."
+    },
+    {
+      "start": 301.83,
+      "end": 310.48,
+      "text": "In Type 1 Diabetes your immune system kills the cells that produce your insulin in your pancreas, starving your cells of glucose and turning your blood into acid."
+    },
+    {
+      "start": 310.81,
+      "end": 316.99,
+      "text": "In Rheumatoid Arthritis angry cells invade your joints and literally start to dissolve cartilage and bone."
+    },
+    {
+      "start": 317.6,
+      "end": 327.92,
+      "text": "Lupus is a body-wide Blitzkrieg that attacks literally every part of your body causing painful, unpredictable and widespread destruction with a variety of bad symptoms."
+    },
+    {
+      "start": 328.24,
+      "end": 333.0,
+      "text": "And almost all autoimmune diseases come with crushing fatigue and exhaustion."
+    },
+    {
+      "start": 333.37,
+      "end": 337.43,
+      "text": "Because when you are sick, your immune system tells your body to shut down and rest."
+    },
+    {
+      "start": 337.84,
+      "end": 342.39,
+      "text": "Even if the immune system is itself the attacker, it still sends out the same orders."
+    },
+    {
+      "start": 342.83,
+      "end": 346.61,
+      "text": "It feels like you have the flu but the real enemy is your own body."
+    },
+    {
+      "start": 347.15,
+      "end": 350.65,
+      "text": "The worst part about autoimmunity is that it never stops."
+    },
+    {
+      "start": 351.0,
+      "end": 354.28,
+      "text": "Your immune system is a self enforcing machine of destruction."
+    },
+    {
+      "start": 354.72,
+      "end": 361.01,
+      "text": "The more “enemies” your initial autoimmunity cells encounter the more cells they clone and activate."
+    },
+    {
+      "start": 361.23,
+      "end": 364.52,
+      "text": "So its nature prevents lasting peace."
+    },
+    {
+      "start": 365.24,
+      "end": 367.27,
+      "text": "Why is your Body allowing this?"
+    },
+    {
+      "start": 368.16,
+      "end": 373.36,
+      "text": "Most, if not all, autoimmune diseases have a genetic component but this is kind of weird."
+    },
+    {
+      "start": 373.6,
+      "end": 379.21,
+      "text": "If some variants of genes are actively harmful to us, evolution should weed them out and make them less common."
+    },
+    {
+      "start": 379.86,
+      "end": 383.18,
+      "text": "But up to one in ten people in the industrialized world suffers from them."
+    },
+    {
+      "start": 383.76,
+      "end": 385.53,
+      "text": "So why did they stick around?"
+    },
+    {
+      "start": 385.98,
+      "end": 399.62,
+      "text": "Well when it comes to genes, we often have to work with trade offs – at their core autoimmune diseases always mean that your immune system is more aggressive – and while this is mostly bad, until recently in human history, this was pretty great."
+    },
+    {
+      "start": 400.0,
+      "end": 403.61,
+      "text": "In the past infectious diseases were the most common cause of death."
+    },
+    {
+      "start": 404.15,
+      "end": 409.29,
+      "text": "Terrible pandemics ravaged our cities regularly, sometimes decimating communities."
+    },
+    {
+      "start": 409.75,
+      "end": 417.76,
+      "text": "Researchers analyzed DNA samples from London cemeteries before, during, and after the Black Death pandemic that killed about half of the population."
+    },
+    {
+      "start": 418.24,
+      "end": 424.68,
+      "text": "They found that individuals with gene variants that increase the risk for Crohn’s disease, seemed to have died at a much lower rate."
+    },
+    {
+      "start": 425.24,
+      "end": 430.82,
+      "text": "What helped them against a deadly disease back then might make us vulnerable to autoimmunity today."
+    },
+    {
+      "start": 431.12,
+      "end": 435.67,
+      "text": "Evolution doesn’t care about perfect solutions, it is only looking for good enough."
+    },
+    {
+      "start": 436.15,
+      "end": 442.54,
+      "text": "If variants made it more likely to survive the deadliest diseases, why care if down the line this might lead to something else?"
+    },
+    {
+      "start": 443.13,
+      "end": 451.18,
+      "text": "If you have an autoimmune disease you may only be alive because your ancestors carried these genes and survived a pandemic that wiped out their neighbours."
+    },
+    {
+      "start": 451.61,
+      "end": 454.87,
+      "text": "And then a hot second ago we changed our world."
+    },
+    {
+      "start": 455.06,
+      "end": 461.35,
+      "text": "Hygiene, antibiotics, vaccines and modern medicine revolutionized our lives and how we die."
+    },
+    {
+      "start": 461.69,
+      "end": 468.06,
+      "text": "So much so that most of us don’t even think a lot about infectious diseases – and this is great."
+    },
+    {
+      "start": 468.64,
+      "end": 474.21,
+      "text": "But now we are left with genes that make our immune systems more aggressive for no good reason."
+    },
+    {
+      "start": 474.62,
+      "end": 483.08,
+      "text": "Add a bit of bad luck and all these billions of nuclear weapons and kamikaze bombers take aim at the wrong target: You."
+    },
+    {
+      "start": 486.52,
+      "end": 490.69,
+      "text": "Your immune system isn’t the only part of yourself that can be turned against you."
+    },
+    {
+      "start": 490.9,
+      "end": 497.19,
+      "text": "Data brokers are constantly collecting personal information like your name, address or information about your relatives."
+    },
+    {
+      "start": 497.44,
+      "end": 508.48,
+      "text": "This data is valuable and can be sold to companies who want to show you ads that are tailored to you – but also more nefarious buyers who want to dox you, harass you, or even steal your identity."
+    },
+    {
+      "start": 508.89,
+      "end": 515.06,
+      "text": "Today’s sponsor Delete Me can help you climb out of the shopping cart and claim back your privacy."
+    },
+    {
+      "start": 515.44,
+      "end": 523.82,
+      "text": "We found their sign-up process easy and intuitive: you just submit your info to their subscription service and let DeleteMe’s privacy experts get to work."
+    },
+    {
+      "start": 524.06,
+      "end": 528.15,
+      "text": "Once you join, they start scrubbing your data from hundreds of data broker sites."
+    },
+    {
+      "start": 528.32,
+      "end": 536.85,
+      "text": "After just seven days, you’ll get your first custom report showing you where your information was found and what was removed, allowing you to breathe more easily."
+    },
+    {
+      "start": 537.26,
+      "end": 544.47,
+      "text": "From then on, DeleteMe keeps monitoring sites all year round and repeats the removal process, again and again if necessary."
+    },
+    {
+      "start": 544.64,
+      "end": 549.07,
+      "text": "You can also make custom removal requests and get a real person to help you out."
+    },
+    {
+      "start": 549.34,
+      "end": 557.15,
+      "text": "And with a DeleteMe family plan, your relatives are protected as well – our favourite feature to take care of the whole flock."
+    },
+    {
+      "start": 557.52,
+      "end": 567.23,
+      "text": "Get 20% off DeleteMe consumer plans when you go to joindeleteme.com/NUTSHELL and use promocode NUTSHELL at checkout or scan this QR code."
+    },
+    {
+      "start": 567.46,
+      "end": 573.3,
+      "text": "Your data needs protection — join DeleteMe today to boost your digital immune system."
+    }
+  ]
+}

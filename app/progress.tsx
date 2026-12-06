@@ -23,6 +23,7 @@ import { filterArticles, getArticleWithBody } from '@/data/articles';
 import { ActivityList } from '@/components/progress/ActivityList';
 import { StreakRewardsCard } from '@/components/progress/StreakRewardsCard';
 import { BadgeShelf } from '@/components/gamify/BadgeShelf';
+import { FriendLinkCard } from '@/components/community/FriendLinkCard';
 import { useActivityFeed } from '@/services/activity/use-activity';
 import { isActiveDay } from '@/services/gamification/points';
 import { bandDelta, formatBand, latestBand } from '@/lib/band';
@@ -379,6 +380,8 @@ export default function ProgressScreen() {
       </View>
 
       <MathProgressCard />
+
+      <FriendLinkCard className="mt-4" />
 
       <NeonWindow title={L('Hoạt động', 'Activity')} icon="note" style={{ marginTop: 16 }}>
         <ActivityList items={activity.slice(0, 6)} emptyText={L('Chưa có hoạt động.', 'No activity yet.')} />

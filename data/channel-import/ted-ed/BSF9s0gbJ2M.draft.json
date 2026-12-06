@@ -1,0 +1,147 @@
+{
+  "videoId": "BSF9s0gbJ2M",
+  "title": "Can you solve the giant iron riddle? - Alex Gendler",
+  "channel": "TED-Ed",
+  "level": "B1",
+  "topic": "Kiến thức phổ thông",
+  "durationSeconds": 218,
+  "source": "manual",
+  "lang": "en",
+  "sentences": [
+    {
+      "start": 7.88,
+      "end": 14.75,
+      "text": "The family of giants you work for is throwing a fancy dinner party, and they all want to look their best."
+    },
+    {
+      "start": 14.75,
+      "end": 19.24,
+      "text": "But there’s a problem – the elder giant’s favorite shirt is wrinkled!"
+    },
+    {
+      "start": 19.24,
+      "end": 21.63,
+      "text": "To fix it, you’ll need to power up…"
+    },
+    {
+      "start": 21.63,
+      "end": 23.88,
+      "text": "the Giant Iron."
+    },
+    {
+      "start": 23.88,
+      "end": 26.92,
+      "text": "The iron needs two giant batteries to work."
+    },
+    {
+      "start": 26.92,
+      "end": 34.77,
+      "text": "You just had 4 working ones and 4 dead ones in separate piles, but it looks like the baby giant mixed them all up."
+    },
+    {
+      "start": 34.77,
+      "end": 41.75,
+      "text": "You need to get the iron working and press the giant shirt, fast – or you’ll end up being the main course tonight!"
+    },
+    {
+      "start": 41.75,
+      "end": 48.37,
+      "text": "How can you test the batteries so that you’re guaranteed to get a working pair in 7 tries or less?"
+    },
+    {
+      "start": 48.37,
+      "end": 61.16,
+      "text": "Pause the video now if you want to figure it out for yourself Answer in 3 Answer in 2 Answer in 1 You could, of course, take all eight batteries and begin testing the 28 possible combinations."
+    },
+    {
+      "start": 61.16,
+      "end": 63.78,
+      "text": "You might get lucky within the first few tries."
+    },
+    {
+      "start": 63.78,
+      "end": 68.89,
+      "text": "But if you don’t, moving the giant batteries that many times will take way too long."
+    },
+    {
+      "start": 68.89,
+      "end": 74.96,
+      "text": "You can’t rely on luck – you need to assume the worst possibility and plan accordingly."
+    },
+    {
+      "start": 74.96,
+      "end": 79.8,
+      "text": "However, you don’t actually need to test every possible combination."
+    },
+    {
+      "start": 79.8,
+      "end": 88.95,
+      "text": "Remember – there are four good batteries in total, meaning that any pile of six you choose will have at least two good batteries in it."
+    },
+    {
+      "start": 88.95,
+      "end": 95.2,
+      "text": "That doesn’t help you right away, since testing all six batteries could still take as many as 15 tries."
+    },
+    {
+      "start": 95.2,
+      "end": 103.71,
+      "text": "But it does give you a clue to the solution – dividing the batteries into smaller subsets narrows down the possible results."
+    },
+    {
+      "start": 103.72,
+      "end": 107.63,
+      "text": "So instead of six batteries, let’s take any three."
+    },
+    {
+      "start": 107.63,
+      "end": 111.3,
+      "text": "This group has a total of three possible combinations."
+    },
+    {
+      "start": 111.3,
+      "end": 119.66,
+      "text": "Since both batteries have to be working for the iron to power up, a single failure can’t tell you whether both batteries are dead, or just one."
+    },
+    {
+      "start": 119.66,
+      "end": 127.28,
+      "text": "But if all three combinations fail, then you’ll know this group has either one good battery, or none at all."
+    },
+    {
+      "start": 127.28,
+      "end": 132.76,
+      "text": "Now you can set those three aside and repeat the process for another three batteries."
+    },
+    {
+      "start": 132.76,
+      "end": 140.25,
+      "text": "You might get a match, but if every combination fails again, you’ll know this set can have no more than one good battery."
+    },
+    {
+      "start": 140.25,
+      "end": 143.15,
+      "text": "That would leave only two batteries untried."
+    },
+    {
+      "start": 143.15,
+      "end": 151.1,
+      "text": "Since there are four good batteries in total and you’ve only accounted for two so far, both of these remaining ones must be good."
+    },
+    {
+      "start": 151.1,
+      "end": 161.76,
+      "text": "Dividing the batteries into sets of 3, 3, and 2 is guaranteed to get a working result in 7 tries or less, no matter what order you test the piles in."
+    },
+    {
+      "start": 161.76,
+      "end": 167.76,
+      "text": "With no time to spare, the iron comes to life, and you manage to get the shirt flawlessly ironed."
+    },
+    {
+      "start": 167.76,
+      "end": 174.4,
+      "text": "The pleased elder and his family show up to the party dressed to the nines … well, almost."
+    }
+  ]
+}

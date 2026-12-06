@@ -1,0 +1,29 @@
+Thử thách lớn nhất mà một thợ săn ma cà rồng có thể đương đầu là đưa ánh sáng mặt trời vào hang ổ của ma cà rồng.
+Bạn đã lén lút đi sâu vào bóng tối của một hang động ma cà rồng, vừa đi vừa lắp đặt một chuỗi các tấm gương.
+Khi mặt trời đạt tới góc thích hợp trên bầu trời, một chùm sáng tập trung sẽ phản xạ liên tiếp qua các tấm gương, chiếu vào bộ khuếch tán của bạn và thắp sáng căn phòng lớn nơi ma cà rồng đang ngủ.
+Bạn đặt tấm gương cuối cùng và lẻn qua một khe hở ở góc của căn phòng lớn.
+Bộ khuếch tán phải được gắn lên tường, nhưng các bức tường lại chật kín quan tài mà bạn không dám làm kinh động.
+Những vị trí trống duy nhất nằm ở ba góc còn lại của căn phòng.
+Ánh sáng sẽ đi vào qua góc tây nam ở một góc 45 độ và bật nảy khỏi các bức tường kim loại phẳng tuyệt đối cho đến khi nó chạm vào một trong ba góc còn lại.
+Nhưng nó sẽ chạm vào góc nào?
+Bạn biết căn phòng là một hình chữ nhật rộng 49 mét và dài 78 mét.
+Bạn có thể tìm ra câu trả lời bằng cách vẽ mô hình thu nhỏ của căn phòng và theo dấu đường đi của ánh sáng, nhưng mặt trời sẽ vào đúng vị trí chỉ trong vài phút nữa, và bạn không còn thời gian để chần chừ.
+May mắn thay, có một cách khác để giải câu đố này vừa đơn giản lại vừa tao nhã.
+Vậy bạn nên đặt bộ khuếch tán ở góc nào để ánh nắng tràn ngập khắp hang ổ ma cà rồng?
+Hãy tạm dừng video nếu bạn muốn tự mình tìm ra lời giải.
+Đáp án sau 2... 1... Bạn có thể tiếp cận bài toán này bằng cách xem xét các căn phòng nhỏ hơn, và bạn sẽ tìm thấy nhiều quy luật thú vị.
+Nhưng có một hiểu biết sâu sắc có thể hóa giải câu đố này gần như ngay lập tức.
+Hãy vẽ căn phòng trên một hệ tọa độ, với góc Tây Nam tại điểm gốc.
+Ánh sáng đi qua các điểm lưới có tọa độ hoặc là cùng chẵn, hoặc là cùng lẻ.
+Điều này vẫn đúng ngay cả sau khi nó phản xạ khỏi một hoặc nhiều bức tường.
+Một cách khác để hình dung là: vì ánh sáng truyền đi ở góc 45 độ, nó luôn đi qua đường chéo của một ô vuông đơn vị.
+Đi được 1 mét theo phương ngang sẽ làm thay đổi tọa độ x từ chẵn sang lẻ hoặc ngược lại.
+Đi được 1 mét theo phương dọc sẽ làm thay đổi tọa độ y từ chẵn sang lẻ hoặc ngược lại.
+Đi theo đường chéo – như ánh sáng ở đây – sẽ làm thay đổi cả hai cùng lúc, do đó tọa độ x và y của bất kỳ điểm nào ánh sáng đi qua đều phải cùng chẵn hoặc cùng lẻ.
+Quan sát này mạnh mẽ hơn vẻ bề ngoài của nó rất nhiều.
+Cụ thể, điều đó có nghĩa là chúng ta có cách để nhận biết những điểm mà ánh sáng sẽ không bao giờ đi qua: nếu một trong hai tọa độ là chẵn và tọa độ kia là lẻ, ánh sáng sẽ bỏ qua chúng.
+Điều đó đồng nghĩa với việc nó sẽ trượt khỏi hai góc phía trên của căn phòng, vì những điểm đó có một tọa độ chẵn và một tọa độ lẻ.
+Góc Đông Nam là lựa chọn khả dĩ duy nhất để đặt bộ khuếch tán.
+Và quả thực, khi tia nắng mặt trời quý giá chiếu vào đại sảnh, nó nảy giữa các bức tường và bắn trúng ngay góc Đông Nam một cách chuẩn xác.
+Lũ ma cà rồng cảm nhận được sự xâm nhập, vùng ra khỏi quan tài và tan thành tro bụi dưới ánh sáng.
+Đó là một thử thách đầy cam go, và bạn đã vượt qua một cách xuất sắc.

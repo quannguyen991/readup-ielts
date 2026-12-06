@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Platform, Pressable, Text, View } from 'react-native';
+import { LinearGradient } from 'expo-linear-gradient';
 
 import { Icon, type IconName } from '@/components/ui';
 import { LearnSticker } from '@/components/sentence/LearnSticker';
@@ -56,13 +57,11 @@ export function LessonCard({
   blurb,
   meta,
   done,
-  visual,
-  visualHeight = 52,
+  visualHeight = 96,
   onPress,
   eyebrow,
   secondary,
   status,
-  bleed = false,
 }: {
   number: number;
   level: string;
@@ -110,27 +109,42 @@ export function LessonCard({
       className="h-full rounded-[20px] bg-white p-4"
       style={[{ borderWidth: 1, borderColor: hover ? tone.mid : '#F3F0FB' }, lift]}
     >
-      <View className="flex-row items-center gap-2.5">
-        <View className="h-10 w-10 items-center justify-center rounded-pill" style={{ backgroundColor: tone.mid }}>
-          <Icon name={icon} size={17} color="#FFFFFF" strokeWidth={2.2} />
-        </View>
-        <View className="min-w-0 flex-1">
-          <Text className="font-semi text-label text-muted" style={{ letterSpacing: 0.6, fontVariant: ['tabular-nums'] }}>
-            {eyebrow ?? L(`BÀI ${String(number).padStart(2, '0')}`, `LESSON ${String(number).padStart(2, '0')}`)}
-          </Text>
-          <Text className="font-heavy text-label" style={{ color: tone.ink }}>
-            {levelLabel}
-          </Text>
-        </View>
-        {done > 0 ? (
-          <View className="flex-row items-center gap-1 rounded-pill px-2 py-1" style={{ backgroundColor: '#ECFDF3' }}>
-            <Icon name="check" size={12} color="#16A34A" strokeWidth={2.6} />
-            <Text className="font-strong text-label" style={{ color: '#15803D' }}>
-              {done}
-            </Text>
+      {/* Bìa: một khối gradient đồng nhất theo trình độ, số bài to ở nền, huy hiệu trình độ và biểu tượng. */}
+      <LinearGradient
+        colors={[tone.mid, tone.ink]}
+        start={{ x: 0, y: 0 }}
+        end={{ x: 1, y: 1 }}
+        style={{ height: Math.max(visualHeight, 96), borderRadius: 16, overflow: 'hidden', padding: 12, justifyContent: 'space-between' }}
+      >
+        <Text
+          aria-hidden
+          pointerEvents="none"
+          style={{ position: 'absolute', right: 8, bottom: -26, fontFamily: 'Nunito_700Bold', fontSize: 110, lineHeight: 110, color: 'rgba(255,255,255,0.16)' }}
+        >
+          {String(number).padStart(2, '0')}
+        </Text>
+        <View className="flex-row items-center justify-between">
+          <View className="h-10 w-10 items-center justify-center rounded-pill bg-white">
+            <Icon name={icon} size={18} color={tone.ink} strokeWidth={2.2} />
           </View>
-        ) : null}
-      </View>
+          <View className="flex-row items-center gap-1.5">
+            {done > 0 ? (
+              <View className="flex-row items-center gap-1 rounded-pill bg-white px-2 py-1">
+                <Icon name="check" size={12} color="#16A34A" strokeWidth={2.6} />
+                <Text className="font-heavy text-label" style={{ color: '#15803D' }}>
+                  {done}
+                </Text>
+              </View>
+            ) : null}
+            <View className="rounded-pill px-2.5 py-1" style={{ backgroundColor: 'rgba(255,255,255,0.22)' }}>
+              <Text className="font-heavy text-label text-white">{levelLabel}</Text>
+            </View>
+          </View>
+        </View>
+        <Text className="font-heavy text-white" style={{ fontSize: 13, letterSpacing: 0.6 }}>
+          {eyebrow ?? L(`BÀI ${String(number).padStart(2, '0')}`, `LESSON ${String(number).padStart(2, '0')}`)}
+        </Text>
+      </LinearGradient>
 
       {status ? (
         <View className="mt-2.5">
@@ -138,11 +152,7 @@ export function LessonCard({
         </View>
       ) : null}
 
-      <View className={bleed ? 'mt-3 justify-center overflow-hidden rounded-2xl' : 'mt-3 justify-center overflow-hidden rounded-xl px-3'} style={{ height: visualHeight, backgroundColor: bleed ? 'transparent' : tone.soft }}>
-        {visual(tone, hover)}
-      </View>
-
-      <Text className="mt-3.5 font-heavy text-ink" style={{ fontSize: 17, lineHeight: 22 }} numberOfLines={2}>
+      <Text className="mt-3 font-heavy text-ink" style={{ fontSize: 19, lineHeight: 24 }} numberOfLines={2}>
         {title}
       </Text>
       <Text className="mt-1 font-sans text-label text-muted" style={{ lineHeight: 18 }} numberOfLines={2}>

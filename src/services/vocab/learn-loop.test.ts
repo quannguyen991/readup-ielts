@@ -69,12 +69,29 @@ test('không có câu điền chỗ trống khi từ không có câu ví dụ kh
   assert.deepEqual(asked.filter((x) => x.word === 'a').map((x) => x.kind), ['flash', 'mcq', 'type']);
 });
 
-test('từ mới mở bằng lật thẻ theo đúng thứ tự bộ, bắt đầu từ từ đầu tiên (như `academic`)', () => {
+test('xen kẽ: mọi từ chưa học được xáo trộn khi mở, không theo thứ tự bộ', () => {
   const { asked } = run(ALL);
+  const intros = asked.filter((x) => x.kind === 'flash').map((x) => x.word);
+  assert.deepEqual([...intros].sort(), ['a', 'b', 'c', 'd', 'e', 'f']);
+  assert.notDeepEqual(intros, ['a', 'b', 'c', 'd', 'e', 'f']);
+});
+
+test('tắt xen kẽ: từ mới mở đúng theo thứ tự bộ, bắt đầu từ từ đầu tiên (như `academic`)', () => {
+  const { asked } = run({ ...ALL, interleave: false });
   assert.equal(asked[0]!.word, 'a');
   assert.equal(asked[0]!.kind, 'flash');
   const intros = asked.filter((x) => x.kind === 'flash').map((x) => x.word);
   assert.deepEqual(intros, ['a', 'b', 'c', 'd', 'e', 'f']);
+});
+
+test('xen kẽ: sau mỗi từ học xong, từ kế tiếp vẫn là ngẫu nhiên trong các từ còn lại (không cố định)', () => {
+  // Mỗi lần mở từ mới phải có cơ hội khác nhau: qua nhiều hạt giống, từ mở đầu không luôn là 'a'.
+  const firsts = new Set<string>();
+  for (let seed = 1; seed <= 12; seed += 1) {
+    const { asked } = run(ALL, () => true, words, seed);
+    firsts.add(asked[0]!.word);
+  }
+  assert.ok(firsts.size > 1);
 });
 
 test('từ mới không chen lên trước câu đang đến hạn; câu đến hạn thì được hỏi ngay khi tới lượt', () => {

@@ -130,7 +130,8 @@ export function NeonTile({ title, sub, chip, index, icon, palette, onPress, minH
         </View>
       ) : null}
 
-      <View style={{ flex: 1, justifyContent: 'flex-end', padding: featured ? 20 : 14, paddingTop: 48, gap: 4 }}>
+      {/* Chừa lề phải cho nút mũi tên ở góc dưới, để tiêu đề trên ô nhỏ không đè lên mũi tên. */}
+      <View style={{ flex: 1, justifyContent: 'flex-end', padding: featured ? 20 : 14, paddingTop: 48, paddingRight: featured && cta ? (phone ? 20 : 28) : 56, gap: 4 }}>
         <Text
           className="font-nun-heavy"
           numberOfLines={3}

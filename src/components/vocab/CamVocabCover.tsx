@@ -1,5 +1,5 @@
 import React from 'react';
-import { View } from 'react-native';
+import { Pressable, Text, View } from 'react-native';
 import { router } from 'expo-router';
 
 import { Grid } from '@/components/layout/Grid';
@@ -13,14 +13,14 @@ import { BookCover } from './BookShelf';
  * Bìa một sách Cambridge trong phần từ vựng của đề Cam. Rê chuột (hoặc focus bàn phím) thì
  * sách nhảy lên, nghiêng nhẹ và đổ bóng đậm hơn; bấm xuống thì lún lại.
  */
-export function CamVocabCover({ n, words, onPress }: { n: number; words: number; onPress?: () => void }) {
+export function CamVocabCover({ n, words, onPress, maxWidth = 280 }: { n: number; words: number; onPress?: () => void; maxWidth?: number }) {
   const { L } = useL();
   return (
     <BookCover
       uri={camVocabCoverUri(n)}
       label={L(`Cambridge IELTS ${n}, ${words.toLocaleString('vi-VN')} mục từ`, `Cambridge IELTS ${n}, ${words.toLocaleString('en-US')} vocabulary items`)}
       onPress={onPress}
-      maxWidth={280}
+      maxWidth={maxWidth}
     />
   );
 }
@@ -38,11 +38,23 @@ export function CamVocabShelf() {
         )}
         icon="book"
       />
-      <View style={{ marginTop: 20, paddingTop: 6 }}>
-        <Grid columns={4} tabletColumns={3} mobileColumns={2} gap={26}>
-          {CAM_VOCAB_ALL_BOOKS.map((b) => (
-            <CamVocabCover key={b.n} n={b.n} words={camVocabBookCount(b.n)} onPress={() => router.push(`/vocabulary/cambridge/${b.n}` as never)} />
-          ))}
+      <View style={{ marginTop: 18 }}>
+        <Grid columns={6} tabletColumns={4} mobileColumns={3} gap={18}>
+          {CAM_VOCAB_ALL_BOOKS.map((b) => {
+            const open = () => router.push(`/vocabulary/cambridge/${b.n}` as never);
+            const words = camVocabBookCount(b.n);
+            return (
+              <View key={b.n} className="items-center">
+                <CamVocabCover n={b.n} words={words} maxWidth={150} onPress={open} />
+                <Pressable accessibilityRole="link" onPress={open} className="mt-3 w-full items-center">
+                  <Text numberOfLines={1} className="font-strong text-label text-ink">{`Cambridge ${b.n}`}</Text>
+                  <Text numberOfLines={1} className="mt-0.5 font-mid text-[11px] text-muted">
+                    {L(`${words.toLocaleString('vi-VN')} mục`, `${words.toLocaleString('en-US')} items`)}
+                  </Text>
+                </Pressable>
+              </View>
+            );
+          })}
         </Grid>
       </View>
     </Card>

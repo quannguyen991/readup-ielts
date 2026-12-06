@@ -2,7 +2,11 @@ import React, { useMemo } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { router } from 'expo-router';
 
+import { LinearGradient } from 'expo-linear-gradient';
+
 import { CatalogHub, type CatalogItem } from '@/components/catalog/CatalogHub';
+import { PixelText } from '@/components/neon/Neon';
+import { NEON_PALETTES } from '@/components/neon/NeonTile';
 import { groupOfTopic, normalizeLevel, type GroupKey } from '@/components/catalog/catalog-model';
 import { NightHero } from '@/components/catalog/NightHero';
 import { Screen } from '@/components/layout/Screen';
@@ -23,14 +27,6 @@ const TOPIC_GROUP: Record<string, GroupKey> = {
   'Kiến thức phổ thông': 'academic',
   'Khoa học': 'academic',
   'Bài nói': 'work',
-};
-
-/** Màu nhận diện theo trình độ — để lưới bài không là một mảng trắng đều. */
-const LEVEL_TONE: Record<string, { bg: string; fg: string }> = {
-  A2: { bg: '#DCFCE7', fg: '#15803D' },
-  B1: { bg: '#F3F0FB', fg: '#6A4BD9' },
-  B2: { bg: '#F3F0FB', fg: '#D9503E' },
-  C1: { bg: '#FFE4E6', fg: '#BE123C' },
 };
 
 /**
@@ -186,45 +182,62 @@ export default function ShadowHub() {
   );
 }
 
+/** Dải màu neon của từng trình độ — cùng bảng với các thẻ neon của SAT và IELTS. */
+const LEVEL_PALETTE: Record<string, string> = { A2: 'lime', B1: 'ocean', B2: 'grape', C1: 'berry' };
+
+/**
+ * Thẻ bài đọc theo: khung viền indigo có bóng khối như các nút neon của SAT, dải
+ * gradient mang màu trình độ với nhãn pixel, tên bài rõ, và nút "Đọc theo" nổi bật.
+ */
 function LessonCard({ item, read }: { item: LibraryAudio; read: number }) {
   const { L, en } = useL();
-  const tone = LEVEL_TONE[item.level] ?? { bg: '#F3F0FB', fg: '#475569' };
+  const pal = NEON_PALETTES[LEVEL_PALETTE[item.level] ?? 'ocean'] ?? NEON_PALETTES.ocean!;
   return (
     <Pressable
       accessibilityRole="link"
       onPress={() => router.push(`/shadow/${item.id}` as never)}
-      className="h-full rounded-[20px] bg-white p-4"
-      style={({ pressed }) => [CARD, pressed ? { opacity: 0.92, transform: [{ scale: 0.99 }] } : null]}
+      className="h-full"
+      style={({ pressed }: { pressed?: boolean }) =>
+        ({
+          borderRadius: 18,
+          overflow: 'hidden',
+          backgroundColor: '#FFFFFF',
+          borderWidth: 2,
+          borderColor: '#2A22B5',
+          transform: [{ translateY: pressed ? 3 : 0 }],
+          boxShadow: pressed ? '0 1px 0 #1A1566' : '0 4px 0 #1A1566',
+        }) as object
+      }
     >
-      <View className="flex-row items-center gap-2">
-        <View className="rounded-pill px-2.5 py-1" style={{ backgroundColor: tone.bg }}>
-          <Text className="font-strong text-label" style={{ color: tone.fg }}>
-            {item.level}
-          </Text>
-        </View>
-        <Text className="min-w-0 flex-1 font-sans text-label text-muted" numberOfLines={1}>
+      <LinearGradient colors={[pal[0]!, pal[1]!, pal[2]!]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 12, paddingVertical: 8 }}>
+        <PixelText size={22} color="#FFFFFF">
+          {item.level}
+        </PixelText>
+        <Text className="min-w-0 flex-1 font-strong" numberOfLines={1} style={{ fontSize: 12, color: '#FFFFFF' }}>
           {item.program}
         </Text>
-      </View>
-      <Text className="mt-3 font-strong text-bodyLg text-ink" numberOfLines={2}>
-        {item.title}
-      </Text>
-      <View className="mt-auto flex-row items-center justify-between pt-3">
-        <Text className="font-sans text-label text-muted">
-          {en ? `~${estimateMinutes(item.words)} min` : formatLength(item.words)}
+      </LinearGradient>
+      <View style={{ flex: 1, padding: 14, gap: 8 }}>
+        <Text numberOfLines={2} style={{ fontFamily: 'Nunito_700Bold', fontSize: 16, lineHeight: 22, color: '#0F1D33' }}>
+          {item.title}
         </Text>
-        {read ? (
-          <Text className="font-semi text-label" style={{ color: '#16A34A' }}>
-            {L(`đã đọc ${read} câu`, `${read} sentences read`)}
+        <View className="mt-auto flex-row items-center justify-between gap-2" style={{ paddingTop: 6 }}>
+          <Text className="font-semi" style={{ fontSize: 13, color: '#4B4670' }}>
+            {en ? `~${estimateMinutes(item.words)} min` : formatLength(item.words)}
           </Text>
-        ) : (
-          <View className="flex-row items-center gap-1">
-            <Icon name="mic" size={14} color={color.primary} />
-            <Text className="font-semi text-label" style={{ color: color.primary }}>
-              {L('Đọc theo', 'Shadow')}
+          {read ? (
+            <Text className="font-strong" style={{ fontSize: 13, color: '#15803D' }}>
+              {L(`đã đọc ${read} câu`, `${read} sentences read`)}
             </Text>
-          </View>
-        )}
+          ) : (
+            <View className="flex-row items-center gap-1.5 rounded-pill" style={{ backgroundColor: '#2A22B5', paddingHorizontal: 11, paddingVertical: 6 }}>
+              <Icon name="mic" size={14} color="#FFFFFF" />
+              <Text className="font-strong" style={{ fontSize: 13, color: '#FFFFFF' }}>
+                {L('Đọc theo', 'Shadow')}
+              </Text>
+            </View>
+          )}
+        </View>
       </View>
     </Pressable>
   );

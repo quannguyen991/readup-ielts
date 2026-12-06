@@ -1,5 +1,6 @@
+import { TapWordChips } from '@/components/lookup/TapChip';
 import React, { useMemo, useState } from 'react';
-import { Pressable, Text, TextInput, View } from 'react-native';
+import { Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 
 import { Screen } from '@/components/layout/Screen';
@@ -92,7 +93,7 @@ export default function CambridgeVocabBookScreen() {
         variant="ghost"
         size="sm"
         iconLeft="chevron-left"
-        onPress={() => router.push('/vocabulary/from-tests' as never)}
+        onPress={() => (router.canGoBack() ? router.back() : router.replace('/vocabulary/from-tests' as never))}
       />
 
       {!hasBook ? (
@@ -117,7 +118,7 @@ export default function CambridgeVocabBookScreen() {
             </View>
           </View>
 
-          <View className="mt-4 flex-row flex-wrap gap-2">
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginTop: 16 }} contentContainerStyle={{ gap: 8, paddingVertical: 2 }}>
             {CAM_VOCAB_ALL_BOOKS.map((b) => {
               const selected = b.n === n;
               return (
@@ -132,7 +133,7 @@ export default function CambridgeVocabBookScreen() {
                 </Pressable>
               );
             })}
-          </View>
+          </ScrollView>
 
           <Card className="mt-4">
             <TextInput
@@ -429,8 +430,18 @@ function AnkiTermCard({ entry, onPress, L }: {
       {entry.example ? <Text className="mt-3 font-sans text-label text-ink">{entry.example}</Text> : null}
       {entry.exampleVi ? <Text className="mt-1 font-sans text-label text-muted">{entry.exampleVi}</Text> : null}
       {entry.forms ? <Text className="mt-2 font-mid text-label text-primary-700">{L('Dạng từ', 'Forms')}: {entry.forms}</Text> : null}
-      {entry.synonyms.length ? <Text className="mt-2 font-mid text-label text-muted">{L('Đồng nghĩa', 'Synonyms')}: {entry.synonyms.join(' · ')}</Text> : null}
-      {entry.antonyms.length ? <Text className="mt-1 font-mid text-label text-muted">{L('Trái nghĩa', 'Antonyms')}: {entry.antonyms.join(' · ')}</Text> : null}
+      {entry.synonyms.length ? (
+        <View className="mt-2 flex-row flex-wrap items-center gap-1.5">
+          <Text className="font-mid text-label text-muted">{L('Đồng nghĩa', 'Synonyms')}:</Text>
+          <TapWordChips words={entry.synonyms} />
+        </View>
+      ) : null}
+      {entry.antonyms.length ? (
+        <View className="mt-1 flex-row flex-wrap items-center gap-1.5">
+          <Text className="font-mid text-label text-muted">{L('Trái nghĩa', 'Antonyms')}:</Text>
+          <TapWordChips words={entry.antonyms} />
+        </View>
+      ) : null}
       {entry.sourceTags.length ? <Text className="mt-2 font-mid text-[11px] text-subtle">{entry.sourceTags.join(' · ')}</Text> : null}
     </View>
   );

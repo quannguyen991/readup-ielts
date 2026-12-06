@@ -9,7 +9,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 
 import { Grid } from '@/components/layout/Grid';
 import { GridBackdrop } from '@/components/layout/GridBackdrop';
-import { BlueHero } from '@/components/home/BlueHero';
+import { OverviewHero } from '@/components/neon/OverviewHero';
 import { CUTE_PALETTES } from '@/components/layout/cute-palettes';
 import { HERO_FRAME, LightSweep } from '@/components/layout/LightHero';
 import { HistoryHomeCard } from '@/components/history/HistoryHomeCard';
@@ -292,14 +292,15 @@ export default function IntroScreen() {
 
       {/* ------------------------------------------------------------- hero */}
       <Appear>
-        <BlueHero
-          wide={wide}
-          eyebrow="IELTS · SAT · SPEAKING"
-          chip={L('Luyện thi', 'Practise')}
-          title={L('bằng đề thật.', 'with real tests.')}
+        {/* Thử nghiệm: hero dùng bố cục neon của trang Hôm nay (nền neon, chữ cầu vồng, nút vàng). */}
+        <OverviewHero
+          variant="neon"
+          pills={[{ icon: 'gem', label: 'IELTS · SAT · SPEAKING' }]}
+          text={L('Luyện thi', 'Practise')}
+          titleImage={require('../assets/neon/title-luyen-thi.png')}
           subtitle={L(
-            'Đề như phòng thi, chấm ngay, và từng lỗi được chỉ rõ để bạn biết mình sai ở đâu.',
-            'Exam-room tests, instant marking, and every mistake explained so you know exactly where you slipped.',
+            'bằng đề thật. Đề như phòng thi, chấm ngay, và từng lỗi được chỉ rõ để bạn biết mình sai ở đâu.',
+            'with real tests. Exam-room tests, instant marking, and every mistake explained so you know exactly where you slipped.',
           )}
           primary={{ label: L('Bắt đầu học', 'Start learning'), onPress: () => enterApp('/dashboard') }}
           secondary={{ label: L('Xem lộ trình SAT Math', 'See the SAT Math roadmap'), onPress: () => enterApp('/math') }}

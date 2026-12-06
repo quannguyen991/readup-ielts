@@ -1,0 +1,4 @@
+{"at":"2026-11-18T02:06:20.159Z","key":"reels:1","message":"Reels ca 1 không xác nhận hoàn tất; kiểm tra log."}
+{"at":"2026-11-18T02:06:39.232Z","key":"facebook:19","message":"Facebook nhóm ca 19 đang chờ QTV phê duyệt; đã lên lịch tự động kiểm tra sau."}
+{"at":"2026-11-18T02:07:00.043Z","key":"facebook:1","message":"Facebook nhóm ca 1 đang chờ QTV phê duyệt; đã lên lịch tự động kiểm tra sau."}
+{"at":"2026-11-18T02:07:06.111Z","key":"youtube:1","message":"YouTube ca 1 không xác nhận hoàn tất; kiểm tra log."}

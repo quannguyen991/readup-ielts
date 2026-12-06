@@ -4,6 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 
 import { NeonBackdrop, NeonIcon, NeonPill, usePixelFont, type NeonScene } from '@/components/neon/Neon';
 import type { NeonIconId } from '@/components/neon/neon-art';
+import { TitleArtImage, titleArtFor } from '@/components/neon/TitleArt';
 
 /**
  * ĐẦU TRANG KIỂU "HÔM NAY": nền đêm xanh tím có lưới, sao pixel và họa tiết trôi nhẹ (NeonBackdrop), vài viên số liệu có icon,
@@ -23,8 +24,17 @@ const LETTERS: [string, string][] = [
 ];
 
 /** Chữ pixel nhiều màu theo từng ký tự (bỏ qua khoảng trắng khi đếm màu), đổ khối bằng nhiều lớp bóng + vầng sáng. */
-export function PixelRainbowTitle({ text, size, align = 'center' }: { text: string; size: number; align?: 'center' | 'left' }) {
+export function PixelRainbowTitle({ text, size, align = 'center', depth }: { text: string; size: number; align?: 'center' | 'left'; /** Độ dày bóng đổ (px). Điện thoại dùng mỏng hơn để chữ pixel khỏi bị nhoè. */ depth?: number }) {
   const ok = usePixelFont();
+  // Tiêu đề đã có ảnh riêng (VI/EN) thì dùng ảnh; chữ động giữ nguyên là chữ pixel.
+  const art = titleArtFor(text);
+  if (art) {
+    return (
+      <View style={{ alignItems: align === 'center' ? 'center' : 'flex-start' }}>
+        <TitleArtImage art={art} height={size * 2.4} label={text} />
+      </View>
+    );
+  }
   let k = 0;
   return (
     <Text
@@ -35,7 +45,7 @@ export function PixelRainbowTitle({ text, size, align = 'center' }: { text: stri
       {Array.from(text).map((ch, i) => {
         if (ch === ' ') return <Text key={i}>{' '}</Text>;
         const [c, d] = LETTERS[k++ % LETTERS.length]!;
-        const e = Math.max(3, Math.round(size / 14));
+        const e = depth ?? Math.max(3, Math.round(size / 14));
         const shadow =
           Platform.OS === 'web'
             ? ({ textShadow: `${Array.from({ length: e }, (_, n) => `${n + 1}px ${n + 1}px 0 ${d}`).join(', ')}, ${e + 2}px ${e + 3}px 0 rgba(10,6,60,0.55), 0 0 22px ${c}` } as object)

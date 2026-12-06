@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Alert, Pressable, Text, TextInput, View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 
@@ -7,6 +7,8 @@ import { Screen } from '@/components/layout/Screen';
 import { useL } from '@/i18n/useL';
 import { CommunityApiError, communityApi } from '@/services/community/types';
 import { COMMUNITY_CATEGORIES } from '@/services/community/rules';
+import { parseFriendParam, signInThenFriendPath } from '@/services/community/friend-link';
+import { FriendLinkCard } from '@/components/community/FriendLinkCard';
 import type {
   CommunityCategory,
   CommunityComment,
@@ -38,7 +40,20 @@ export default function CommunityScreen() {
   const status = useAuthStore((s) => s.status);
   const token = useAuthStore((s) => s.session?.access_token ?? null);
   const userId = useAuthStore((s) => s.user?.id ?? null);
-  const [tab, setTab] = useState<Tab>('feed');
+  const params = useLocalSearchParams<{ friend?: string }>();
+  const friendParam = parseFriendParam(params.friend);
+  // Link kết bạn (`?friend=@tên`) mở thẳng tab Bạn bè; người chưa đăng nhập thấy lời mời và đăng nhập rồi quay lại.
+  const [incomingFriend, setIncomingFriend] = useState<string | null>(friendParam);
+  const [tab, setTab] = useState<Tab>(friendParam ? 'friends' : 'feed');
+  // Đổi link kết bạn khi màn đang mở: điều chỉnh state ngay lúc render (không dùng effect).
+  const [seenFriend, setSeenFriend] = useState<string | null>(friendParam);
+  if (friendParam !== seenFriend) {
+    setSeenFriend(friendParam);
+    if (friendParam) {
+      setIncomingFriend(friendParam);
+      setTab('friends');
+    }
+  }
 
   if (status === 'loading') return <Screen><ActivityIndicator /></Screen>;
   if (!token || !userId) {
@@ -46,9 +61,19 @@ export default function CommunityScreen() {
       <Screen>
         <Header L={L} />
         <Card className="mt-4 p-5">
-          <Text className="font-heavy text-sectionTitle text-ink">{L('Gặp bạn học cùng mục tiêu', 'Meet learners with the same goals')}</Text>
-          <Text className="mt-2 font-sans text-body text-muted">{L('Đăng nhập để đặt câu hỏi, kết bạn và nhắn tin riêng với bạn học.', 'Sign in to ask questions, connect with learners and send private messages.')}</Text>
-          <Button className="mt-4 self-start" label={L('Đăng nhập', 'Sign in')} iconRight="arrow-right" onPress={() => router.push('/auth/sign-in' as never)} />
+          {incomingFriend ? (
+            <>
+              <Text className="font-heavy text-sectionTitle text-ink">{L(`@${incomingFriend} muốn kết bạn với bạn`, `@${incomingFriend} wants to connect with you`)}</Text>
+              <Text className="mt-2 font-sans text-body text-muted">{L('Đăng nhập để gửi hoặc nhận lời kết bạn. Sau khi đăng nhập, bạn sẽ quay lại đây.', 'Sign in to send or accept the friend request. You will come back here afterwards.')}</Text>
+              <Button className="mt-4 self-start" label={L('Đăng nhập để kết bạn', 'Sign in to connect')} iconRight="arrow-right" onPress={() => router.push(signInThenFriendPath(incomingFriend) as never)} />
+            </>
+          ) : (
+            <>
+              <Text className="font-heavy text-sectionTitle text-ink">{L('Gặp bạn học cùng mục tiêu', 'Meet learners with the same goals')}</Text>
+              <Text className="mt-2 font-sans text-body text-muted">{L('Đăng nhập để đặt câu hỏi, kết bạn và nhắn tin riêng với bạn học.', 'Sign in to ask questions, connect with learners and send private messages.')}</Text>
+              <Button className="mt-4 self-start" label={L('Đăng nhập', 'Sign in')} iconRight="arrow-right" onPress={() => router.push('/auth/sign-in' as never)} />
+            </>
+          )}
         </Card>
       </Screen>
     );
@@ -77,7 +102,7 @@ export default function CommunityScreen() {
         })}
       </View>
       {tab === 'feed' ? <FeedPane token={token} userId={userId} /> : null}
-      {tab === 'friends' ? <FriendsPane token={token} /> : null}
+      {tab === 'friends' ? <FriendsPane token={token} incoming={incomingFriend} onIncomingHandled={() => setIncomingFriend(null)} /> : null}
       {tab === 'messages' ? <InboxPane token={token} /> : null}
     </Screen>
   );
@@ -275,7 +300,7 @@ function PostCard({ post, token, userId, onChanged }: { post: CommunityPost; tok
   );
 }
 
-function FriendsPane({ token }: { token: string }) {
+function FriendsPane({ token, incoming, onIncomingHandled }: { token: string; incoming?: string | null; onIncomingHandled?: () => void }) {
   const { L } = useL();
   const [connections, setConnections] = useState<CommunityConnectionsResponse>({ friends: [], incoming: [], outgoing: [], blocked: [] });
   const [query, setQuery] = useState('');
@@ -320,6 +345,41 @@ function FriendsPane({ token }: { token: string }) {
     return () => clearTimeout(timer);
   }, [refresh]);
 
+  // Mở từ link kết bạn của người khác: tìm đúng @tên rồi gửi lời mời, hoặc nhận luôn nếu họ đã mời trước.
+  const handledRef = useRef<string | null>(null);
+  useEffect(() => {
+    if (!incoming || handledRef.current === incoming) return;
+    handledRef.current = incoming;
+    const handle = incoming;
+    void (async () => {
+      setNotice('');
+      try {
+        const data = await communityApi<CommunityPeopleResponse>(`/api/community?view=people&q=${encodeURIComponent('@' + handle)}`, { token });
+        const person = data.people.find((p) => p.username === handle);
+        if (!person) {
+          setNotice(L(`Không tìm thấy @${handle}, hoặc đây là link của chính bạn.`, `Couldn't find @${handle}, or this is your own link.`));
+        } else if (person.relation === 'friend') {
+          setNotice(L(`Bạn và @${handle} đã là bạn bè.`, `You and @${handle} are already friends.`));
+        } else if (person.relation === 'outgoing') {
+          setNotice(L(`Bạn đã gửi lời kết bạn tới @${handle} rồi.`, `You already sent a request to @${handle}.`));
+        } else if (person.relation === 'incoming') {
+          await communityApi('/api/community', { token, method: 'POST', body: { action: 'respond_friend_request', userId: person.id, accept: true } });
+          setNotice(L(`Đã kết bạn với @${handle}.`, `You are now friends with @${handle}.`));
+        } else if (person.relation === 'none') {
+          await communityApi('/api/community', { token, method: 'POST', body: { action: 'friend_request', userId: person.id } });
+          setNotice(L(`Đã gửi lời kết bạn tới @${handle}.`, `Friend request sent to @${handle}.`));
+        } else {
+          setNotice(L('Không thể kết bạn với tài khoản này.', 'You cannot connect with this account.'));
+        }
+        await refresh();
+      } catch (err) {
+        setNotice(errorText(err, L));
+      } finally {
+        onIncomingHandled?.();
+      }
+    })();
+  }, [incoming, token, refresh, L, onIncomingHandled]);
+
   const search = async () => {
     setNotice('');
     if (query.trim().replace(/^@/, '').length < 2) { setNotice(L('Nhập ít nhất 2 ký tự tên hiển thị hoặc @tên người dùng.', 'Enter at least 2 characters of a display name or @username.')); return; }
@@ -356,6 +416,7 @@ function FriendsPane({ token }: { token: string }) {
         ) : <Text className="mt-2 font-sans text-label text-muted">{L('Tính năng này sẽ bật sau khi máy chủ cập nhật.', 'This turns on once the server is updated.')}</Text>}
         {nameNote ? <Text className="mt-2 font-sans text-label text-muted">{nameNote}</Text> : null}
       </Card>
+      <FriendLinkCard />
       <Card className="p-4">
         <Text className="font-heavy text-bodyLg text-ink">{L('Tìm bạn học', 'Find a study buddy')}</Text>
         <Text className="mt-1 font-sans text-label text-muted">{L('Gõ @tên người dùng để tìm chính xác, hoặc tên hiển thị. Email không được công khai.', 'Type @username for an exact match, or a display name. Email addresses are never shown.')}</Text>

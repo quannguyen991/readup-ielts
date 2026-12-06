@@ -55,13 +55,13 @@ export function SectionHeader({
         {icon ? <SealIcon name={icon} color={SEAL_COLOR[iconTone]} size={42} /> : null}
         <View className="min-w-0 flex-1">
           <View className="flex-row items-center gap-1.5">
-            <Text className={retro ? 'text-cardTitle' : 'font-strong text-cardTitle text-ink'} style={retro ? { fontFamily: RFONT.heavy, color: RINK } : undefined} numberOfLines={1}>
+            <Text className={retro ? 'text-cardTitle' : 'text-cardTitle text-ink'} style={retro ? { fontFamily: RFONT.heavy, color: RINK } : undefined} numberOfLines={2}>
               {title}
             </Text>
             {hint ? <Icon name="info" size={14} color={color.subtle} /> : null}
           </View>
           {subtitle ? (
-            <Text className="mt-0.5 font-sans text-label text-muted" numberOfLines={1}>
+            <Text className="mt-0.5 font-sans text-label text-muted" numberOfLines={2}>
               {subtitle}
             </Text>
           ) : null}

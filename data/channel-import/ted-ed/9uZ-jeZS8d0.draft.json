@@ -1,0 +1,147 @@
+{
+  "videoId": "9uZ-jeZS8d0",
+  "title": "Can you solve the jail break riddle? - Dan Finkel",
+  "channel": "TED-Ed",
+  "level": "B1",
+  "topic": "Kiến thức phổ thông",
+  "durationSeconds": 205,
+  "source": "manual",
+  "lang": "en",
+  "sentences": [
+    {
+      "start": 6.64,
+      "end": 11.58,
+      "text": "Your timing made you and your partner the most infamous bank robbers in the west."
+    },
+    {
+      "start": 11.58,
+      "end": 15.77,
+      "text": "Now, you’ll need to use that timing to help you break out of jail."
+    },
+    {
+      "start": 15.77,
+      "end": 20.51,
+      "text": "At the appointed time, you’ll be walking in the yard near the electric fence."
+    },
+    {
+      "start": 20.51,
+      "end": 27.53,
+      "text": "Your partner will flash you the signal, and exactly 45 seconds later, short out the fence circuit."
+    },
+    {
+      "start": 27.53,
+      "end": 34.35,
+      "text": "It’ll automatically restart after a second or two, but as long as you move fast, you’ll be home free."
+    },
+    {
+      "start": 34.35,
+      "end": 40.16,
+      "text": "And then you notice, to your horror, that your watch is broken, and there’s no time to fix it."
+    },
+    {
+      "start": 40.16,
+      "end": 47.76,
+      "text": "The signal is coming, and if you make even a small mistake in counting off 45 seconds, you’ll get fried."
+    },
+    {
+      "start": 47.76,
+      "end": 56.32,
+      "text": "Searching your pockets, you find something that might help: a lighter and two fuses you made earlier in the prison work program."
+    },
+    {
+      "start": 56.32,
+      "end": 64.25,
+      "text": "Each fuse is a length of flammable twine, built to be lit on either end and burn for precisely one minute."
+    },
+    {
+      "start": 64.25,
+      "end": 75.2,
+      "text": "The problem is that even though the fuses look uniform, they don’t burn evenly, so if you cut one in half, for example, one side might burn longer than the other."
+    },
+    {
+      "start": 75.2,
+      "end": 79.43,
+      "text": "Your partner is going to give the signal any minute, and you’ll have to make your move."
+    },
+    {
+      "start": 79.43,
+      "end": 84.61,
+      "text": "How can you use the fuses and lighter to time exactly 45 seconds?"
+    },
+    {
+      "start": 84.61,
+      "end": 89.5,
+      "text": "Pause the video to figure it out yourself."
+    },
+    {
+      "start": 89.5,
+      "end": 103.05,
+      "text": "Answer in 3 Answer in 2 Answer in 1 The length of the fuse may not tell you anything, but you do know the fuses take exactly 60 seconds to burn from end to end."
+    },
+    {
+      "start": 103.05,
+      "end": 112.19,
+      "text": "Here’s the key insight: If you start a fuse on one side and it burns for 30 seconds, there’ll still be 30 seconds of fuse left."
+    },
+    {
+      "start": 112.19,
+      "end": 118.09,
+      "text": "If you had started it from the other end, it would’ve reached the exact same spot in thirty seconds."
+    },
+    {
+      "start": 118.09,
+      "end": 125.16,
+      "text": "That means that if you lit it from both ends simultaneously, it would burn out in precisely 30 seconds."
+    },
+    {
+      "start": 125.16,
+      "end": 128.02,
+      "text": "But how will you time the last fifteen?"
+    },
+    {
+      "start": 128.02,
+      "end": 130.66,
+      "text": "That’ll have to come from the second fuse."
+    },
+    {
+      "start": 130.66,
+      "end": 139.77,
+      "text": "If it were a 30 second fuse, you’d be able to use that same trick again to double the burning speed and make it last exactly 15 seconds."
+    },
+    {
+      "start": 139.77,
+      "end": 147.2,
+      "text": "And, you realize, you can shorten the second fuse by lighting one end of it at the same time as you light the first."
+    },
+    {
+      "start": 147.2,
+      "end": 153.17,
+      "text": "At the moment the first burns out, you’ll be left with 30 seconds on the second fuse."
+    },
+    {
+      "start": 153.17,
+      "end": 158.77,
+      "text": "Just when you’ve got this all figured out, you see the signal from your partner, and spring into action."
+    },
+    {
+      "start": 158.77,
+      "end": 163.04,
+      "text": "You gather the four ends of the two fuses and light three of them."
+    },
+    {
+      "start": 163.04,
+      "end": 167.88,
+      "text": "The moment the first burns out, you light the other end of the second fuse."
+    },
+    {
+      "start": 167.88,
+      "end": 175.5,
+      "text": "When it flickers and dies, you know that exactly 45 seconds have passed, and the electric fence is dead."
+    },
+    {
+      "start": 175.26,
+      "end": 180.52,
+      "text": "By the time it hiccups back to life, you’re over the fence and home free."
+    }
+  ]
+}

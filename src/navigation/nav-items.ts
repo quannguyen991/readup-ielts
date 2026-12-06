@@ -199,7 +199,7 @@ export const NAV_GROUPS: NavGroup[] = [
         children: [
           { key: 'books', label: 'Tủ sách PDF', href: '/tu-sach', icon: 'book' },
           { key: 'feature-requests', label: 'Yêu cầu tính năng', href: '/feature-requests', icon: 'star' },
-          { key: 'invite', label: 'Mời bạn bè', href: '/invite', icon: 'star' },
+          { key: 'gifts', label: 'Tủ quà & mời bạn', href: '/gifts', icon: 'star' },
           { key: 'upgrade', label: 'Nâng cấp tài khoản', href: '/upgrade', icon: 'star' },
           { key: 'settings', label: 'Cài đặt', href: '/settings', icon: 'settings' },
           { key: 'teacher', label: 'Lớp học (giáo viên)', href: '/teacher', icon: 'clipboard' },

@@ -4,6 +4,7 @@ import { Pressable, Text, View, useWindowDimensions } from 'react-native';
 import { HeroShell } from '@/components/layout/HeroShell';
 import { NeonWindow } from '@/components/neon/Neon';
 import type { NeonIconId } from '@/components/neon/neon-art';
+import { TitleArtImage, titleArtFor } from '@/components/neon/TitleArt';
 
 /** Bảng màu khu Luyện nói — cùng bảng với Hôm nay và Lộ trình học. */
 export const HUB_UI = {
@@ -31,12 +32,17 @@ export type HubStat = { value: string; label: string };
 /** Đầu trang kiểu Hôm nay: nhãn nhỏ, tiêu đề hai dòng (dòng 2 màu cam), mô tả và hàng chỉ số. */
 export function HubHero({ eyebrow, title, accent, desc, stats }: { eyebrow: string; title: string; accent?: string; desc?: string; stats?: HubStat[] }) {
   const wide = useWindowDimensions().width >= 720;
+  const titleArt = titleArtFor(title);
   return (
     <HeroShell radius={28} style={{ padding: wide ? 26 : 18, gap: 6 }}>
       <Text style={{ color: HUB_UI.purple, fontSize: 13, ...nun('800'), letterSpacing: 1.6, alignSelf: 'flex-start', backgroundColor: 'rgba(255,255,255,0.88)', borderRadius: 999, paddingHorizontal: 10, paddingVertical: 3, marginBottom: 4, overflow: 'hidden' }}>{eyebrow}</Text>
-      <Text style={{ color: HUB_UI.navy, fontSize: wide ? 36 : 26, ...nun('900'), lineHeight: wide ? 42 : 32, letterSpacing: -0.4 }}>{title}</Text>
-      {accent ? <Text style={{ color: HUB_UI.orange, fontSize: wide ? 36 : 26, ...nun('900'), lineHeight: wide ? 42 : 32, letterSpacing: -0.4 }}>{accent}</Text> : null}
-      {desc ? <Text style={{ color: HUB_UI.muted, fontSize: 15, ...nun('600'), lineHeight: 22, marginTop: 4, maxWidth: 560 }}>{desc}</Text> : null}
+      {titleArt ? (
+        <TitleArtImage art={titleArt} height={wide ? 76 : 56} label={title} />
+      ) : (
+        <Text style={{ color: '#FFFFFF', fontSize: wide ? 36 : 26, ...nun('900'), lineHeight: wide ? 42 : 32, letterSpacing: -0.4 }}>{title}</Text>
+      )}
+      {accent ? <Text style={{ color: '#FFE97A', fontSize: wide ? 36 : 26, ...nun('900'), lineHeight: wide ? 42 : 32, letterSpacing: -0.4 }}>{accent}</Text> : null}
+      {desc ? <Text style={{ color: 'rgba(255,255,255,0.9)', fontSize: 15, ...nun('600'), lineHeight: 22, marginTop: 4, maxWidth: 560 }}>{desc}</Text> : null}
       {stats?.length ? (
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginTop: 14 }}>
           {stats.map((s) => (

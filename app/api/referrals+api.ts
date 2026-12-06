@@ -1,5 +1,6 @@
 import { generateInviteCode, isValidInviteCode } from '@/lib/payment/reference';
 import { getSupabaseAdmin } from '@/lib/supabase-admin';
+import { isQualifiedLearner } from '@/services/gifts/server';
 import { settleReferralRewards, type PlanState } from '@/services/referral/rewards';
 import { errorText, msg } from '@/lib/server-locale';
 
@@ -43,22 +44,12 @@ async function identify(request: Request): Promise<Identity> {
   return { ok: true, admin, userId: data.user.id, createdAt: data.user.created_at };
 }
 
-/** Người được mời đã học thật chưa: có ít nhất một lượt làm bài đã đồng bộ. */
+/** Người được mời đã học thật chưa: đủ số ngày học khác nhau (luật chung với Tủ quà). */
 async function hasStudied(
   admin: ReturnType<typeof getSupabaseAdmin>,
   userId: string,
 ): Promise<boolean> {
-  const { data } = await admin
-    .from('user_state')
-    .select('store_key, payload')
-    .eq('user_id', userId)
-    .in('store_key', ['study', 'math']);
-
-  for (const row of (data ?? []) as Array<{ payload: unknown }>) {
-    const sessions = (row.payload as { sessions?: unknown[] } | null)?.sessions;
-    if (Array.isArray(sessions) && sessions.length > 0) return true;
-  }
-  return false;
+  return isQualifiedLearner(admin, userId);
 }
 
 export async function GET(request: Request): Promise<Response> {

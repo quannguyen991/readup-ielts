@@ -16,7 +16,8 @@ import Animated, {
 
 import { GridBackdrop } from './GridBackdrop';
 import { CUTE_PALETTES } from './cute-palettes';
-import { HeroBackdrop } from '@/components/home/HeroBackdrop';
+import { NeonBackdrop } from '@/components/neon/Neon';
+import { PixelRainbowTitle } from '@/components/catalog/NightHero';
 import { useCuteAppearanceStore } from '@/store/useCuteAppearanceStore';
 import { useRewardStore } from '@/store/useRewardStore';
 import { Badge } from '@/components/ui/Badge';
@@ -31,7 +32,9 @@ import { CatPose, CatSticker } from '@/components/mascot/CatSticker';
 /** Màu khung và nền của hero theo phong cách trang chủ (viền gradient, nền đêm có hoạ tiết). */
 const INK = '#0B0520';
 const HERO_RING = ['#FF5FA2', '#FFD84A', '#3A8CFF', '#8A3FE0'] as unknown as [string, string, ...string[]];
-const MODERN_SUB = 'rgba(27,17,64,0.85)';
+const MODERN_SUB = 'rgba(255,255,255,0.9)';
+/** Tắt minh hoạ bên phải hero (cụm sticker tai nghe, micro, bong bóng chat). Đặt true để bật lại. */
+const SHOW_HERO_ART = false;
 
 /**
  * Hero dùng chung cho mọi trang. Giao diện mặc định dùng đúng phong cách của trang chủ: nền hoạ tiết
@@ -53,6 +56,7 @@ export function LightHero({
   accent = 'vivid',
   noCat = false,
   noArt = false,
+  plainTitle = false,
 }: {
   badge: string;
   line1: string;
@@ -64,6 +68,8 @@ export function LightHero({
   noCat?: boolean;
   /** Không vẽ hình minh hoạ bên phải (trang luyện tập). */
   noArt?: boolean;
+  /** Tiêu đề chữ thường (Nunito, hai dòng xếp chồng) thay vì chữ pixel nhiều màu. */
+  plainTitle?: boolean;
   /** Đoạn mô tả dưới tiêu đề. Bỏ trống thì không hiện. */
   subtitle?: string;
   /** Hàng nút. */
@@ -98,7 +104,7 @@ export function LightHero({
   // Cụm minh hoạ chỉ hiện khi màn đủ rộng; máy tính bảng dựng đứng / điện
   // thoại bỏ hẳn để tiêu đề không bị ép xuống dòng (người dùng 01/10/2026).
   // Trang luyện tập không cần hình minh hoạ: noArt tắt hẳn hình bên phải để chữ có chỗ.
-  const art = !noArt && width >= HEADER_ART_MIN;
+  const art = SHOW_HERO_ART && !noArt && width >= HEADER_ART_MIN;
   // Không còn mèo mặc định trên hero: chỉ hiện mèo khi trang truyền `cat` rõ ràng.
   const petCat: CatPose | undefined = noCat ? undefined : cat;
 
@@ -122,7 +128,29 @@ export function LightHero({
       >
         <Badge label={badge} tone="neutral" shape="tag" />
 
-        {chip ? (
+        {modern && plainTitle ? (
+          // Tiêu đề chữ thường: line1 trắng, line2 vàng nhạt; hai dòng xếp chồng, không ép thành một khối.
+          <View className="mt-4" style={{ maxWidth: 680 }}>
+            <Text style={{ fontFamily: 'Nunito_700Bold', fontSize: wide ? 46 : phone ? 28 : 36, lineHeight: wide ? 56 : phone ? 36 : 46, color: '#FFFFFF' }}>
+              {[chip, line1].filter(Boolean).join(' ')}
+            </Text>
+            {line2 ? (
+              <Text style={{ fontFamily: 'Nunito_700Bold', fontSize: wide ? 46 : phone ? 28 : 36, lineHeight: wide ? 56 : phone ? 36 : 46, color: '#FDE68A' }}>
+                {line2}
+              </Text>
+            ) : null}
+          </View>
+        ) : modern ? (
+          // Giao diện mặc định: tiêu đề pixel nhiều màu như đầu trang "Luyện câu" (NightHero), một khối chữ duy nhất.
+          <View className="mt-4">
+            <PixelRainbowTitle
+              text={[chip, line1, line2].filter(Boolean).join(' ')}
+              size={wide ? 56 : phone ? 38 : 42}
+              align="left"
+              depth={phone ? 2 : undefined}
+            />
+          </View>
+        ) : chip ? (
           <View className="mt-4 flex-row flex-wrap items-center" style={{ gap: size * 0.3 }}>
             <LinearGradient
               colors={CHIP_RAINBOW}
@@ -132,15 +160,15 @@ export function LightHero({
             >
               <Text style={{ fontFamily: 'Nunito_700Bold', fontSize: size, lineHeight: line, color: '#FFFFFF' }}>{chip}</Text>
             </LinearGradient>
-            <Text style={{ fontFamily: 'Nunito_700Bold', fontSize: size, lineHeight: line, color: retro ? RINK : modern ? '#1B1140' : '#2B2350' }}>{line1}</Text>
+            <Text style={{ fontFamily: 'Nunito_700Bold', fontSize: size, lineHeight: line, color: retro ? RINK : modern ? '#FFFFFF' : '#2B2350' }}>{line1}</Text>
           </View>
         ) : (
-          <Text className="mt-4 font-heavy text-paper-ink" style={{ fontSize: size, lineHeight: line, color: retro ? RINK : modern ? '#1B1140' : undefined }}>
+          <Text className="mt-4 font-heavy text-paper-ink" style={{ fontSize: size, lineHeight: line, color: retro ? RINK : modern ? '#FFFFFF' : undefined }}>
             {line1}
           </Text>
         )}
 
-        {line2 ? (
+        {line2 && !modern ? (
           <GoldHighlight fontSize={size} lineHeight={line} tone={accent}>
             {line2}
           </GoldHighlight>
@@ -168,7 +196,8 @@ export function LightHero({
   */
   const body = modern ? (
     <View>
-      <HeroBackdrop />
+      <NeonBackdrop dense={false} />
+      <LinearGradient colors={['rgba(14,8,60,0)', 'rgba(14,8,60,0.15)', 'rgba(14,8,60,0.55)']} locations={[0, 0.5, 1]} style={StyleSheet.absoluteFill} pointerEvents="none" />
       {content}
     </View>
   ) : (

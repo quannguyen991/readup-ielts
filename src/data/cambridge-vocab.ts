@@ -95,7 +95,7 @@ export function camAnkiCount(n: number): number {
 
 /** Ảnh bìa sinh bằng `node scripts/vocab/cam-vocab-covers/render.mjs`. */
 export function camVocabCoverUri(n: number): string {
-  return n === 9 ? '/books/covers/cam-9.webp' : `/books/cam-vocab/cam-${n}.webp`;
+  return `/books/cam-vocab/cam-${n}.webp`;
 }
 
 export const CAM_VOCAB_TOTAL = CAM_VOCAB_BOOKS.reduce((sum, b) => sum + camVocabCount(b), 0);

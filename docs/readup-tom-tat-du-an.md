@@ -1,18 +1,18 @@
-# ReadUp: tóm tắt dự án (để brainstorm)
+# Band 9 (trước là ReadUp): tóm tắt dự án (để brainstorm)
 
-> Cập nhật 24/09/2026. Mọi con số dưới đây đếm từ mã nguồn và dữ liệu thật của app, không ước lượng.
+> Cập nhật 20/11/2026. Con số về nội dung và mã nguồn đếm từ mã nguồn và dữ liệu thật của app, không ước lượng. **Mục 2 (người dùng) và mục 7–9 (đối thủ, hướng khác biệt) giữ nguyên từ bản 24/09, chưa cập nhật.**
 
-## 1. ReadUp là gì
+## 1. Band 9 là gì
 
-- App web luyện **IELTS và SAT** cho học sinh Việt Nam: https://readup-ielts.vercel.app
+- App web luyện **IELTS và SAT** cho học sinh Việt Nam, kèm từ vựng và ngữ pháp tiếng Trung (HSK) và tiếng Nhật (JLPT). Tên cũ ReadUp, đổi thành Band 9 ngày 01/10/2026 (logo và màu vàng kim). Tên miền: `band9-ielts.vercel.app`, `9band.com`.
 - Làm bằng Expo (React Native + web), dữ liệu tài khoản trên Supabase, deploy trên Vercel. Chạy được trên web, sau này có thể ra iOS/Android từ cùng mã nguồn.
 - Người làm là một học sinh THPT đang tự ôn IELTS và SAT để du học (dự kiến thi SAT 11/2027), nên cũng chính là người dùng mục tiêu.
-- Bắt đầu 09/08/2026. Đến nay có 226 commit, 92 màn hình, 29 API, khoảng 2.400 test tự động.
+- Bắt đầu 09/08/2026. Đến 20/11/2026 có 624 commit, khoảng 300 màn hình, 71 API, 433 tệp kiểm thử với hơn 3.300 ca.
 
 ## 2. Hiện trạng người dùng (quan trọng, nói thẳng)
 
 - **Chỉ có 2 tài khoản đăng ký, cả hai của người làm.** Chưa có người dùng thật.
-- Chưa đo được lượt truy cập: đã có sẵn mã Google Analytics và Vercel Analytics nhưng chưa bật.
+- Số liệu trong mục này là của ngày 24/09. Từ đó app đã thêm đếm lượt truy cập (Vercel Analytics, chỉ tải khi chạy trên vercel.app; ghi lượt xem theo nguồn UTM) nhưng bản tóm tắt này chưa có số người dùng mới.
 - Người dùng khách (không đăng nhập) học được mọi thứ, dữ liệu lưu trên máy; đăng nhập thì đồng bộ nhiều máy.
 - Nghĩa là **nút thắt hiện nay là có người dùng**, không phải thiếu tính năng.
 
@@ -24,10 +24,13 @@
 ## 4. App đang có gì
 
 ### IELTS
-- **Reading**: luyện theo dạng câu hỏi, thi thử Reading tính giờ, kho bài đọc, xem lại phiên làm bài.
-- **Đọc báo song ngữ**: 125 bài Anh–Việt đặt cạnh nhau, rê chuột vào từ để xem nghĩa, câu hỏi hiểu bài, danh sách từ vựng.
+- **Reading**: kho 1.917 bài đọc (1.081 IELTS, 836 SAT), luyện theo dạng (18 dạng, 140 bộ, 2.794 câu có lời giải), bài thi 40 câu, thi thử Reading tính giờ, xem lại phiên làm bài.
+- **Đề luyện theo sách**: danh mục Cambridge IELTS 8, 10–21, Actual Test Vol 7/8/10 với phòng thi kiểu máy và chấm band (174 mục; việc hiển thị nội dung có bản quyền trên bản chạy cần đối chiếu lại).
+- **Listening**: thư viện 14 đề Band 9 tự soạn (giọng Sarah/Adam), cộng đề Cambridge trong mục đề theo sách.
+- **Luyện nói AI**: 28 gia sư AI, lộ trình Speaking 20 bài, 64 chủ đề, 40 đề thi thử, 100 đề nói giao tiếp, phiếu chấm 4 tiêu chí.
+- **Đọc báo song ngữ**: 245 bài Anh–Việt đặt cạnh nhau, rê chuột vào từ để xem nghĩa, câu hỏi hiểu bài, danh sách từ vựng.
 - **Writing**: đề Task 1 và Task 2, chấm bằng AI theo band (có giới hạn lượt theo gói), bài mẫu, luyện dịch 5 bậc (câu Việt → Anh, phải khớp câu mẫu).
-- **Nghe & chép**: 50 bộ chép chính tả theo chủ đề, chép theo video YouTube, đọc theo bài VOA (251 bài công khai, máy nghe giọng và tô từng từ đọc đúng/hụt).
+- **Nghe & chép**: 120 bộ chép chính tả, 116 bộ dịch câu, thư viện 1.763 video từ 75 kênh có phụ đề dựng sẵn, chép theo video, đọc theo bài VOA (251 bài công khai, máy nghe giọng và tô từng từ đọc đúng/hụt).
 
 ### SAT
 - **SAT Math**: 19 bài lý thuyết, luyện từng dạng, bài chẩn đoán, thi thử tính giờ, từ vựng đề Toán.
@@ -35,8 +38,9 @@
 - **Thi thử SAT đầy đủ**: 98 câu đúng cấu trúc đề số hoá (Digital SAT) có chia module.
 
 ### Từ vựng
-- 50 chủ đề IELTS × 50 từ (2.500 từ, có phiên âm, nghĩa Việt, ví dụ, từ đồng nghĩa), 23 bài từ vựng SAT (185 từ), sổ từ cá nhân, bộ từ tự tạo từ bài báo bất kỳ.
-- Vào một bộ từ có 6 cách luyện: **Học xen kẽ** (lật thẻ, trắc nghiệm, điền chỗ trống kiểu đề THPT, gõ từ — trộn lẫn, từ sai gặp lại sau 2 câu bằng dạng dễ hơn, từ đúng vẫn gặp lại với khoảng cách giãn dần), Nghe chép, Điền vào câu, Phát âm (máy nghe và chấm), Kiểm tra 20 câu, trò chơi Bóng bay.
+- 50 chủ đề IELTS × 170 từ (8.500 từ, có phiên âm, nghĩa Việt, định nghĩa tiếng Anh, ví dụ, từ đồng nghĩa), Oxford 3000 + 2000 nâng cao, 144 bộ học Cambridge IELTS 10–21, 18 bộ theo giáo trình, từ vựng SAT, sổ từ cá nhân, bộ từ tự tạo từ bài báo bất kỳ. Nhiều giọng đọc (Aoede, Sarah, Adam, Emma).
+- **Tiếng Trung và tiếng Nhật**: lộ trình HSK 1–6 và JLPT N5–N1, 173 bài ngữ pháp và 60 hội thoại tiếng Trung, 127 mẫu ngữ pháp và 2.383 kanji tiếng Nhật, hình thứ tự nét chuyển động.
+- Vào một bộ từ có 7 cách luyện: **Học xen kẽ** (lật thẻ, trắc nghiệm, điền chỗ trống kiểu đề THPT, gõ từ — trộn lẫn, từ sai gặp lại sau 2 câu bằng dạng dễ hơn, từ đúng vẫn gặp lại với khoảng cách giãn dần), Nghe chép, Điền vào câu, Phát âm (máy nghe và chấm), Kiểm tra 20 câu, trò chơi Bóng bay.
 - Ôn tập dài hạn bằng thuật toán FSRS; "Vườn từ" 3D, mỗi từ là một cái cây héo dần nếu lâu không ôn.
 - Bôi đen bất kỳ chữ tiếng Anh nào trong app là tra được, lưu thẳng vào sổ từ.
 
@@ -53,8 +57,8 @@
 - **Game khi học**: mỗi câu đúng là một nhát chém vào quái (XP, combo, chí mạng, tim, boss, túi đồ, trợ lý "Hỏi Cú" gợi ý, nhiệm vụ ngày, huy hiệu, âm thanh). Có ở mọi màn luyện trừ Writing/Reading dài.
 - **Sao**: kiếm bằng thời gian học, số câu (trần 60/ngày) và thành tích trong game. Đổi ở trang **Đổi quà**: vé dùng gói Plus/Pro 7 ngày, linh vật có kỹ năng hỗ trợ, trang phục nhân vật, avatar động, bìa hồ sơ động, vật phẩm.
 - **Xếp hạng**: bảng vàng hằng ngày (sao, câu đúng, lượt ôn từ), bảng tháng có thưởng sao cho top 10, **Đề của tuần** cả nước cùng làm một đề, **Đấu 1–1** với bạn.
-- **Bản đồ ReadUp**: thế giới pixel 6 đảo, mỗi nhiệm vụ là một bài học thật.
-- **Mời bạn, học miễn phí**.
+- **Bản đồ Band 9**: thế giới pixel 6 đảo, mỗi nhiệm vụ là một bài học thật.
+- **Mời bạn, học miễn phí** và **Tủ quà** (27 tài liệu PDF mở dần theo ngày học, chuỗi, bạn được mời).
 
 ## 5. Nguyên tắc sản phẩm đã chốt
 
@@ -102,7 +106,7 @@ Hai hướng đưa ra cuối cùng, **chưa được thảo luận**:
 
 ## 9. Câu hỏi cần brainstorm
 
-1. Trong thị trường IELTS/SAT ở Việt Nam đang cạnh tranh gay gắt, ReadUp nên khác biệt ở **điều gì mà đối thủ không thể hoặc không muốn chép**? (Không phải thêm một tính năng nữa.)
+1. Trong thị trường IELTS/SAT ở Việt Nam đang cạnh tranh gay gắt, Band 9 nên khác biệt ở **điều gì mà đối thủ không thể hoặc không muốn chép**? (Không phải thêm một tính năng nữa.)
 2. Nên chọn **nhóm người dùng hẹp** nào để thắng trước?
 3. Làm sao có **100 người dùng thật đầu tiên** khi chưa có ngân sách quảng cáo?
 4. Mô hình thu tiền nào hợp với học sinh Việt Nam (và phụ huynh) mà vẫn bền?

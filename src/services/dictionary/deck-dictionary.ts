@@ -9,7 +9,7 @@ import { lemmaCandidates } from './lemma-candidates';
  * Dữ liệu các bộ nặng (vài MB JSON) KHÔNG nằm trong bundle khởi động: chỉ tải khi
  * có người thật sự tra từ lần đầu, rồi giữ lại cho các lần sau.
  */
-export type DeckEntry = { word: string; ipa: string; pos: string; meaningVi: string; definitionEn: string; example: string };
+export type DeckEntry = { word: string; ipa: string; pos: string; meaningVi: string; definitionEn: string; example: string; synonyms?: string[]; antonyms?: string[] };
 
 let index: Map<string, DeckEntry> | null = null;
 let loading: Promise<Map<string, DeckEntry>> | null = null;
@@ -26,7 +26,15 @@ async function build(): Promise<Map<string, DeckEntry>> {
   const map = new Map<string, DeckEntry>();
   const add = (w: DeckEntry) => {
     const key = w.word.trim().toLowerCase();
-    if (key && !map.has(key)) map.set(key, w);
+    if (!key) return;
+    const had = map.get(key);
+    if (!had) {
+      map.set(key, w);
+      return;
+    }
+    // Bản đầu thiếu đồng/trái nghĩa mà bộ sau có (cùng từ nằm ở nhiều bộ) thì bổ sung, đừng bỏ phí.
+    if (!had.synonyms?.length && w.synonyms?.length) map.set(key, { ...had, synonyms: w.synonyms });
+    if (!map.get(key)!.antonyms?.length && w.antonyms?.length) map.set(key, { ...map.get(key)!, antonyms: w.antonyms });
   };
   for (const t of topics.VOCAB_TOPICS) for (const w of t.words) add(w);
   for (const t of topics.BOOK_VOCAB_DECKS) for (const w of t.words) add(w);
@@ -73,4 +81,10 @@ export async function findDeckWord(text: string): Promise<DeckEntry | null> {
     if (hit) return hit;
   }
   return null;
+}
+
+/** Đồng nghĩa / trái nghĩa của một từ theo các bộ của app (khớp nguyên dạng hoặc dạng gốc). Không có thì cả hai rỗng. */
+export async function findDeckRelations(text: string): Promise<{ synonyms: string[]; antonyms: string[] }> {
+  const hit = await findDeckWord(text);
+  return { synonyms: hit?.synonyms ?? [], antonyms: hit?.antonyms ?? [] };
 }

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Platform, Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
+import { Image, Platform, Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 
 import { NeonIcon, NeonPill } from '@/components/neon/Neon';
@@ -55,12 +55,18 @@ export function RainbowTitle({ text, size }: { text: string; size: number }) {
 export function OverviewHero({
   variant,
   text,
+  titleImage,
+  subtitle,
   pills,
   primary,
   secondary,
 }: {
   variant: BackdropVariant;
   text: string;
+  /** Ảnh tiêu đề pixel 3D (PNG nền trong suốt, tỉ lệ 2.29:1) thay cho chữ cầu vồng. `text` vẫn là nhãn đọc cho trình đọc màn hình. */
+  titleImage?: number;
+  /** Dòng chữ trắng dưới tiêu đề cầu vồng (vd. "bằng đề thật."). Bỏ trống thì không hiện. */
+  subtitle?: string;
   pills: HeroPill[];
   primary: { label: string; onPress: () => void };
   secondary?: { label: string; onPress: () => void };
@@ -73,13 +79,29 @@ export function OverviewHero({
       <LinearGradient colors={['rgba(14,8,60,0)', 'rgba(14,8,60,0.1)', 'rgba(14,8,60,0.55)']} locations={[0, 0.5, 1]} style={StyleSheet.absoluteFill} pointerEvents="none" />
 
       <View style={{ flex: 1, padding: wide ? 28 : 16, gap: wide ? 12 : 8, justifyContent: 'space-between', minHeight }}>
-        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6, justifyContent: 'center' }}>
+        {/* Trên điện thoại chừa lề hai bên để các viên không đè lên hoạ tiết ngôi sao/kim cương ở góc hero. */}
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6, justifyContent: 'center', paddingHorizontal: wide ? 0 : 48 }}>
           {pills.map((p) => (
             <NeonPill key={p.label} icon={p.icon} label={p.label} />
           ))}
         </View>
 
-        <RainbowTitle text={text} size={wide ? (text.length <= 3 ? 176 : 128) : (text.length <= 3 ? 112 : 84)} />
+        <View style={{ alignItems: 'center', gap: wide ? 10 : 6 }}>
+          {titleImage ? (
+            <NeonBob amp={6} tilt={0} ms={2400}>
+              <View accessibilityRole="header" accessibilityLabel={text} style={{ width: wide ? 620 : 330, aspectRatio: 2.2917 }}>
+                <Image source={titleImage} accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={{ width: '100%', height: '100%' }} resizeMode="contain" />
+              </View>
+            </NeonBob>
+          ) : (
+            <RainbowTitle text={text} size={wide ? (text.length <= 3 ? 176 : 128) : (text.length <= 3 ? 112 : 84)} />
+          )}
+          {subtitle ? (
+            <Text className="font-nun-heavy" style={{ fontSize: wide ? 20 : 15, lineHeight: wide ? 28 : 21, color: '#FFFFFF', textAlign: 'center', maxWidth: 640, textShadowColor: 'rgba(10,6,60,0.45)', textShadowOffset: { width: 0, height: 2 }, textShadowRadius: 6 } as object}>
+              {subtitle}
+            </Text>
+          ) : null}
+        </View>
 
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10, justifyContent: 'center' }}>
           <Pressable
