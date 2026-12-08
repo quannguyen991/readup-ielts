@@ -45,7 +45,9 @@ import { AreaArt } from '@/components/home/AreaArt';
 import { WhatsNewModal } from '@/components/home/WhatsNewModal';
 import { stickerGradient } from '@/theme/tokens';
 import { bi, useL, type Bi } from '@/i18n/useL';
-import { VOCAB_TOPICS } from '@/data/vocab-topics';
+// Số bộ chủ đề (đồng bộ với seed/vocab-topics/index.json). Không import
+// '@/data/vocab-topics' ở đây để trang chủ không kéo ~47 MB dữ liệu từ vựng.
+const VOCAB_TOPIC_COUNT = 50;
 
 /**
  * Trang giới thiệu — thứ người mở app lần đầu nhìn thấy.
@@ -85,7 +87,7 @@ const AREAS: Area[] = [
     colors: stickerGradient.primary,
     title: { vi: 'Học từ vựng', en: 'Vocabulary' },
     lines: [{ vi: 'Học theo chủ đề, từ dễ đến khó, có phát âm', en: 'Topics from easy to hard, with pronunciation' }],
-    badge: { vi: `${VOCAB_TOPICS.length} CHỦ ĐỀ`, en: `${VOCAB_TOPICS.length} TOPICS` },
+    badge: { vi: `${VOCAB_TOPIC_COUNT} CHỦ ĐỀ`, en: `${VOCAB_TOPIC_COUNT} TOPICS` },
     href: '/vocabulary/topics',
   },
   {

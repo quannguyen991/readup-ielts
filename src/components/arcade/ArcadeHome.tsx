@@ -8,7 +8,8 @@ import { PixelBob, PixelSparkles, useFrameIndex } from '@/components/pixel-theme
 import { PixelSprite, type PixelSpriteKey } from '@/components/pixel-theme/pixel-ui';
 import { useL } from '@/i18n/useL';
 import { ARTICLES } from '@/data/articles';
-import { VOCAB_TOPICS } from '@/data/vocab-topics';
+// Số bộ chủ đề (đồng bộ seed/vocab-topics). Tránh import dữ liệu lớn vào trang chủ.
+const VOCAB_TOPIC_COUNT = 50;
 import { WRITING_PROMPTS } from '@/data/writing-repository';
 import { DICTATION_SENTENCES, TRANSLATION_SENTENCES } from '@/data/sentence-drills';
 import { bilingualStats } from '@/data/bilingual-repository';
@@ -137,7 +138,7 @@ export function ArcadeHome({ onEnter }: { onEnter: (href: string) => void }) {
 
   const stages: Stage[] = [
     { key: 'today', title: L('Hôm nay', 'Today'), sub: L(`${minutes} phút học hôm nay`, `${minutes} min studied today`), sprite: 'cheer', href: '/dashboard' },
-    { key: 'vocab', title: L('Từ vựng', 'Vocabulary'), sub: L(`${VOCAB_TOPICS.length} chủ đề`, `${VOCAB_TOPICS.length} topics`), sprite: 'vocabulary', href: '/vocabulary/topics' },
+    { key: 'vocab', title: L('Từ vựng', 'Vocabulary'), sub: L(`${VOCAB_TOPIC_COUNT} chủ đề`, `${VOCAB_TOPIC_COUNT} topics`), sprite: 'vocabulary', href: '/vocabulary/topics' },
     { key: 'write', title: 'Writing', sub: L(`${WRITING_PROMPTS.length} đề`, `${WRITING_PROMPTS.length} prompts`), sprite: 'writing', href: '/write' },
     { key: 'sat', title: 'SAT', sub: L(`${num(satTotal)} câu`, `${num(satTotal)} questions`), sprite: 'sat', href: '/sat' },
     { key: 'sentence', title: L('Luyện câu', 'Sentences'), sub: L(`${sentenceCount} câu`, `${sentenceCount} sentences`), sprite: 'listening', href: '/sentence' },
@@ -261,7 +262,7 @@ export function ArcadeHome({ onEnter }: { onEnter: (href: string) => void }) {
         streak={streak}
         stats={[
           L(`${num(readableCount)} bài đọc`, `${num(readableCount)} readings`),
-          L(`${VOCAB_TOPICS.length} chủ đề từ`, `${VOCAB_TOPICS.length} vocab topics`),
+          L(`${VOCAB_TOPIC_COUNT} chủ đề từ`, `${VOCAB_TOPIC_COUNT} vocab topics`),
           L(`${WRITING_PROMPTS.length} đề Writing`, `${WRITING_PROMPTS.length} Writing prompts`),
         ]}
         frameIndex={frame}
